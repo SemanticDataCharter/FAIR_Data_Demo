@@ -17,7 +17,30 @@ env:
   IMAGE: ghcr.io/semanticdatacharter/fair-data-demo
 
 jobs:
+  # A release starts only from a tag signed by the release key. Signing stays local; CI holds only the
+  # public key (.github/signing/) and checks the signature against the fingerprint pinned here.
+  verify-tag:
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_KEY_FINGERPRINT: CE4B0D05B3609F85DFAE0EB1F1CB92D8CFA30F3B
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: The tag is signed by the release key
+        run: |
+          # checkout may leave a lightweight copy of the ref; fetch the tag object itself.
+          git fetch --force origin "refs/tags/${GITHUB_REF_NAME}:refs/tags/${GITHUB_REF_NAME}"
+          test "$(git cat-file -t "${GITHUB_REF_NAME}")" = tag || { echo "::error::${GITHUB_REF_NAME} is not an annotated, signed tag"; exit 1; }
+          gpg --batch --import .github/signing/release-signing-key.asc
+          status=$(git verify-tag --raw "${GITHUB_REF_NAME}" 2>&1) || { echo "$status"; echo "::error::${GITHUB_REF_NAME} has no valid signature"; exit 1; }
+          # VALIDSIG's last field is the primary key's fingerprint, whichever of its keys signed.
+          primary=$(echo "$status" | awk '$1 == "[GNUPG:]" && $2 == "VALIDSIG" {print $NF}')
+          test "$primary" = "${RELEASE_KEY_FINGERPRINT}" \
+            || { echo "$status"; echo "::error::${GITHUB_REF_NAME} is not signed by the release key"; exit 1; }
+          echo "${GITHUB_REF_NAME} is signed by ${RELEASE_KEY_FINGERPRINT}."
+
   release:
+    needs: verify-tag
     name: Check, test, build, publish
     runs-on: ubuntu-latest
     steps:

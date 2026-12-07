@@ -7,7 +7,7 @@
 
 **Three federal health studies, one component library, and a cross-study question that is a join on the component.**
 
-![The FAIR Data Demo dashboard: seven study models, 84,352 records, one knowledge graph](docs/images/dashboard.png)
+![The FAIR Data Demo dashboard, captured before 4.3.0 at 84,352 records: seven study models, one knowledge graph](docs/images/dashboard.png)
 
 This is version 4.3.1 ([releases](https://github.com/SemanticDataCharter/FAIR_Data_Demo/releases)), the second build of the FAIR Data Demo and the first in which the studies actually share their components. It takes three real federal releases, the CDC's NHANES 2017-2018 and BRFSS 2022 surveys and the CMS DE-SynPUF Medicare claims sample, and models each as [SDC4](https://semanticdatacharter.com) data models composed from the published component libraries: the person, gender and money from the Default library, race, age, education, marital status and insurance from the NIH CDE library, blood pressure, vital signs, laboratory results, encounters, coverage and medication orders from the FHIR library, provenance and audit from the ProvGov library, each named by its identifier slot. What the studies share and no library holds, smoking status, twenty-one chronic-condition indicators with their SNOMED CT subjects, general health, veteran status, is authored once in this project with LOINC and SNOMED CT links, and every study that measures the concept composes the same one. What one study alone needs stays that study's, coded as it was recorded: ICD-9-CM, HCPCS and NDC for the 2008-2010 claims, the survey identifiers, weights, strata and the agencies' own codes beside every harmonized value.
 
@@ -50,9 +50,9 @@ The generators are seeded, so every run on every machine produces the same recor
 | Records loaded | **84,486** |
 | Named graphs in GraphDB | **84,486** (one per record, no drift; the loader prints the count per model, and a `COUNT(DISTINCT ?g)` over `GRAPH ?g` in the explorer confirms it) |
 | Models | **7** |
-| Records stating an absence | **0** |
+| Refused | **0** |
 
-That last row is different from the CordovaOS demonstration, and deliberately so. Every leaf in these seven models is optional, because a survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99, and CMS leaves the field blank. The generators leave those out of the record and count them, so no 7 is ever averaged as if it were an answer, and the counts are printed when the dataset is generated (`make generate`). Where a model requires a value and the row has none, the record would carry an ISO 21090 null flavor naming the reason and fail validation on purpose; no model here requires one, so no record does.
+None refused is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,812 Exceptional Values (BRFSS Respondent 1,659 records and 3,168 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,768, ASKR 1,947, UNK 97). The console lists some of them under "Records the platform refused" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
 
 ### Choose your dataset
 
@@ -60,7 +60,7 @@ Generation takes about three minutes; **loading is the cost**: each instance is 
 
 | Command | Dataset | Records | Load time |
 |---|---|---|---|
-| `make demo` (default) | every NHANES participant and medication row, a seeded sample of 5,000 BRFSS respondents, a seeded sample of 1,000 CMS beneficiaries with every one of their claims and prescription events | 84,352 | about 107 minutes on a laptop, on the batch path (measured: 106.6 minutes, 0 failed) |
+| `make demo` (default) | every NHANES participant and medication row, a seeded sample of 5,000 BRFSS respondents, a seeded sample of 1,000 CMS beneficiaries with every one of their claims and prescription events | 84,486 | about 107 minutes on a laptop, on the batch path (measured on the 84,352 records before 4.3.0 added 134: 106.6 minutes, 0 failed) |
 | `make demo-full` | every row of every file | about 7.0 million | days at the measured rate; it is there so a reader can see the generators handle every row, not as a target for a laptop |
 
 | Model | Source rows | Records in `make demo` |
@@ -73,7 +73,7 @@ Generation takes about three minutes; **loading is the cost**: each instance is 
 | CMS Outpatient Claim | 2008-2010 outpatient claims of the sampled beneficiaries | 6,933 |
 | CMS Prescription Drug Event | 2008-2010 Part D events of the sampled beneficiaries | 47,280 |
 
-The CMS sample is 1,000 beneficiaries rather than 5,000 because the claims and events come with them: 5,000 beneficiaries carry about 290,000 records, which loads for hours; 1,000 carry about 57,000. `SAMPLE` in `datagen/shared.py` sets both sample sizes.
+The CMS sample is 1,000 beneficiaries rather than 5,000 because the claims and events come with them: 5,000 beneficiaries carry about 290,000 records, which loads for hours; 1,000 carry 55,798. `SAMPLE` in `datagen/shared.py` sets both sample sizes.
 
 ## The seven models
 

@@ -2,6 +2,15 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
+## Unreleased
+
+**The record counts say 84,486 everywhere.** 4.3.0 added 134 NHANES Medication records (a medicine whose name is
+unknown, refused or not known is a record with an Exceptional Value), but the README's load table and dashboard
+caption, the Makefile, the two guides and the SPARQL README still said 84,352. The README's "Check it worked" table
+now shows the console's own third figure, Refused (0), in place of "Records stating an absence: 0", and says how
+many records carry an Exceptional Value: 3,118 records, 4,812 values. The CMS sample carries 55,798 claims and events.
+Nothing generated or loaded changes.
+
 ## 4.3.1 (2026-10-27)
 
 **No exact-match claim on a compound concept.** NIH describes most data elements with a compound concept: "State" is

@@ -1,7 +1,7 @@
 # Cross-study SPARQL queries
 
 Six queries against the knowledge graph the seven applications project, one named graph per
-record (84,352 graphs, 33 million triples in the `make demo` set). Each query anchors on a
+record (84,486 graphs in the `make demo` set; 33 million triples measured before 4.3.0 added 134 records). Each query anchors on a
 published component by its `ct_id`, and the join across studies is the component itself, composed
 by every study model that measures the concept.
 

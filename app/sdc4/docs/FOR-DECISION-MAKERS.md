@@ -45,7 +45,7 @@ argued after it.
 
 ### 1. Start at the front door, `/console/`
 
-Seven models, 84,352 records, every one generated from a row of the public
+Seven models, 84,486 records, every one generated from a row of the public
 files. Note the third figure: **zero records refused**, and it is
 not because the data is complete. A survey respondent who refused to answer is
 recorded as a refusal by the agency, coded 7 or 9 in the file. Most pipelines

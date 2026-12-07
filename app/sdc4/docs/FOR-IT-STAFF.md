@@ -38,8 +38,8 @@ schemas resolve through a local OASIS catalog at
 HTTP, and all CSS and JS are vendored under `app/sdc4/static/vendor/`.
 
 **A correct run is reproducible, so check the numbers before you trust
-anything else here:** 84,352 records across 7 models, 84,352 named graphs in
-GraphDB, 0 records stating an absence. Record count and graph count must
+anything else here:** 84,486 records across 7 models, 84,486 named graphs in
+GraphDB, 0 refused. Record count and graph count must
 match. If they do not, see the orphaned-graph note in section 6.
 
 ---

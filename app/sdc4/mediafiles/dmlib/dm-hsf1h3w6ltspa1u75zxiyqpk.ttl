@@ -1,0 +1,2173 @@
+@base <https://semanticdatacharter.com/ns/sdc4/dm-hsf1h3w6ltspa1u75zxiyqpk> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdc4: <https://semanticdatacharter.com/ns/sdc4/> .
+@prefix sdc4-meta: <https://semanticdatacharter.com/ontology/sdc4-meta/> .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn/xdstring-value/items> a rdfs:Class ;
+    rdfs:label "items" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/NUM" ;
+    rdfs:subPropertyOf sdc4:mc-c3ycqqk7ns1bvmsc0ricnsbn .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AED> a rdfs:Class ;
+    rdfs:label "AED" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200294" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AFN> a rdfs:Class ;
+    rdfs:label "AFN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q199471" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ALL> a rdfs:Class ;
+    rdfs:label "ALL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q125999" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AMD> a rdfs:Class ;
+    rdfs:label "AMD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q130498" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AOA> a rdfs:Class ;
+    rdfs:label "AOA" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200337" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ARS> a rdfs:Class ;
+    rdfs:label "ARS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q199578" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AUD> a rdfs:Class ;
+    rdfs:label "AUD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q259502" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AWG> a rdfs:Class ;
+    rdfs:label "AWG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q232270" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/AZN> a rdfs:Class ;
+    rdfs:label "AZN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q483725" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BAM> a rdfs:Class ;
+    rdfs:label "BAM" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q179620" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BBD> a rdfs:Class ;
+    rdfs:label "BBD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q194351" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BDT> a rdfs:Class ;
+    rdfs:label "BDT" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q194453" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BHD> a rdfs:Class ;
+    rdfs:label "BHD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q201871" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BIF> a rdfs:Class ;
+    rdfs:label "BIF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q238007" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BMD> a rdfs:Class ;
+    rdfs:label "BMD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q210478" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BND> a rdfs:Class ;
+    rdfs:label "BND" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q206319" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BOB> a rdfs:Class ;
+    rdfs:label "BOB" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200737" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BOV> a rdfs:Class ;
+    rdfs:label "BOV" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q5731551" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BRL> a rdfs:Class ;
+    rdfs:label "BRL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q173117" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BSD> a rdfs:Class ;
+    rdfs:label "BSD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q194339" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BTN> a rdfs:Class ;
+    rdfs:label "BTN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q201799" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BWP> a rdfs:Class ;
+    rdfs:label "BWP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q186794" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BYN> a rdfs:Class ;
+    rdfs:label "BYN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q21531507" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/BZD> a rdfs:Class ;
+    rdfs:label "BZD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q275112" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CAD> a rdfs:Class ;
+    rdfs:label "CAD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q1104069" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CDF> a rdfs:Class ;
+    rdfs:label "CDF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4734" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CHE> a rdfs:Class ;
+    rdfs:label "CHE" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115184017" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CHF> a rdfs:Class ;
+    rdfs:label "CHF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q25344" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CHW> a rdfs:Class ;
+    rdfs:label "CHW" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q107543281" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CLF> a rdfs:Class ;
+    rdfs:label "CLF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q1573250" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CLP> a rdfs:Class ;
+    rdfs:label "CLP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200050" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CNY> a rdfs:Class ;
+    rdfs:label "CNY" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q39099" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/COP> a rdfs:Class ;
+    rdfs:label "COP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q244819" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/COU> a rdfs:Class ;
+    rdfs:label "COU" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q73016560" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CRC> a rdfs:Class ;
+    rdfs:label "CRC" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q242915" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CUP> a rdfs:Class ;
+    rdfs:label "CUP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q201505" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CVE> a rdfs:Class ;
+    rdfs:label "CVE" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4591" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/CZK> a rdfs:Class ;
+    rdfs:label "CZK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q131016" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/DJF> a rdfs:Class ;
+    rdfs:label "DJF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4594" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/DKK> a rdfs:Class ;
+    rdfs:label "DKK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q25417" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/DOP> a rdfs:Class ;
+    rdfs:label "DOP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q242922" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/DZD> a rdfs:Class ;
+    rdfs:label "DZD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q199674" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/EGP> a rdfs:Class ;
+    rdfs:label "EGP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q199462" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ERN> a rdfs:Class ;
+    rdfs:label "ERN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q171503" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ETB> a rdfs:Class ;
+    rdfs:label "ETB" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q206243" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/EUR> a rdfs:Class ;
+    rdfs:label "EUR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4916" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/FJD> a rdfs:Class ;
+    rdfs:label "FJD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4592" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/FKP> a rdfs:Class ;
+    rdfs:label "FKP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q330044" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GBP> a rdfs:Class ;
+    rdfs:label "GBP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q323138" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GEL> a rdfs:Class ;
+    rdfs:label "GEL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4608" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GHS> a rdfs:Class ;
+    rdfs:label "GHS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q183530" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GIP> a rdfs:Class ;
+    rdfs:label "GIP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q41429" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GMD> a rdfs:Class ;
+    rdfs:label "GMD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q202885" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GNF> a rdfs:Class ;
+    rdfs:label "GNF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q213311" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GTQ> a rdfs:Class ;
+    rdfs:label "GTQ" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q207396" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/GYD> a rdfs:Class ;
+    rdfs:label "GYD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q213005" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/HKD> a rdfs:Class ;
+    rdfs:label "HKD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q31015" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/HNL> a rdfs:Class ;
+    rdfs:label "HNL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4719" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/HTG> a rdfs:Class ;
+    rdfs:label "HTG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q203955" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/HUF> a rdfs:Class ;
+    rdfs:label "HUF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q47190" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/IDR> a rdfs:Class ;
+    rdfs:label "IDR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q41588" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ILS> a rdfs:Class ;
+    rdfs:label "ILS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q131309" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/INR> a rdfs:Class ;
+    rdfs:label "INR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q80524" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/IQD> a rdfs:Class ;
+    rdfs:label "IQD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q193094" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/IRR> a rdfs:Class ;
+    rdfs:label "IRR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q188608" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ISK> a rdfs:Class ;
+    rdfs:label "ISK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q131473" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/JMD> a rdfs:Class ;
+    rdfs:label "JMD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q209792" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/JOD> a rdfs:Class ;
+    rdfs:label "JOD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q203722" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/JPY> a rdfs:Class ;
+    rdfs:label "JPY" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q8146" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KES> a rdfs:Class ;
+    rdfs:label "KES" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q202882" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KGS> a rdfs:Class ;
+    rdfs:label "KGS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q35881" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KHR> a rdfs:Class ;
+    rdfs:label "KHR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q204737" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KMF> a rdfs:Class ;
+    rdfs:label "KMF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q267264" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KPW> a rdfs:Class ;
+    rdfs:label "KPW" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q106720" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KRW> a rdfs:Class ;
+    rdfs:label "KRW" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q202040" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KWD> a rdfs:Class ;
+    rdfs:label "KWD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q193098" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KYD> a rdfs:Class ;
+    rdfs:label "KYD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q319885" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/KZT> a rdfs:Class ;
+    rdfs:label "KZT" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q173751" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/LAK> a rdfs:Class ;
+    rdfs:label "LAK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200055" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/LBP> a rdfs:Class ;
+    rdfs:label "LBP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q201880" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/LKR> a rdfs:Class ;
+    rdfs:label "LKR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4596" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/LRD> a rdfs:Class ;
+    rdfs:label "LRD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q242988" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/LSL> a rdfs:Class ;
+    rdfs:label "LSL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q208039" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/LYD> a rdfs:Class ;
+    rdfs:label "LYD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q190699" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MAD> a rdfs:Class ;
+    rdfs:label "MAD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200192" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MDL> a rdfs:Class ;
+    rdfs:label "MDL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q181129" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MGA> a rdfs:Class ;
+    rdfs:label "MGA" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4584" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MKD> a rdfs:Class ;
+    rdfs:label "MKD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q177875" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MMK> a rdfs:Class ;
+    rdfs:label "MMK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q201875" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MNT> a rdfs:Class ;
+    rdfs:label "MNT" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q183435" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MOP> a rdfs:Class ;
+    rdfs:label "MOP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q241214" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MRU> a rdfs:Class ;
+    rdfs:label "MRU" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q207024" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MUR> a rdfs:Class ;
+    rdfs:label "MUR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q212967" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MVR> a rdfs:Class ;
+    rdfs:label "MVR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q206600" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MWK> a rdfs:Class ;
+    rdfs:label "MWK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q211694" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MXN> a rdfs:Class ;
+    rdfs:label "MXN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4730" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MXV> a rdfs:Class ;
+    rdfs:label "MXV" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q6156187" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MYR> a rdfs:Class ;
+    rdfs:label "MYR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q163712" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/MZN> a rdfs:Class ;
+    rdfs:label "MZN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200753" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/NAD> a rdfs:Class ;
+    rdfs:label "NAD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q202462" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/NGN> a rdfs:Class ;
+    rdfs:label "NGN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q203567" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/NIO> a rdfs:Class ;
+    rdfs:label "NIO" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q207312" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/NOK> a rdfs:Class ;
+    rdfs:label "NOK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q132643" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/NPR> a rdfs:Class ;
+    rdfs:label "NPR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q202895" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/NZD> a rdfs:Class ;
+    rdfs:label "NZD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q1472704" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/OMR> a rdfs:Class ;
+    rdfs:label "OMR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q272290" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PAB> a rdfs:Class ;
+    rdfs:label "PAB" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q210472" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PEN> a rdfs:Class ;
+    rdfs:label "PEN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q204656" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PGK> a rdfs:Class ;
+    rdfs:label "PGK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q200759" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PHP> a rdfs:Class ;
+    rdfs:label "PHP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q17193" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PKR> a rdfs:Class ;
+    rdfs:label "PKR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q188289" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PLN> a rdfs:Class ;
+    rdfs:label "PLN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q123213" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/PYG> a rdfs:Class ;
+    rdfs:label "PYG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q207514" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/QAR> a rdfs:Class ;
+    rdfs:label "QAR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q206386" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/RON> a rdfs:Class ;
+    rdfs:label "RON" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q131645" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/RSD> a rdfs:Class ;
+    rdfs:label "RSD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q172524" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/RUB> a rdfs:Class ;
+    rdfs:label "RUB" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q41044" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/RWF> a rdfs:Class ;
+    rdfs:label "RWF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4741" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SAR> a rdfs:Class ;
+    rdfs:label "SAR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q199857" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SBD> a rdfs:Class ;
+    rdfs:label "SBD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4597" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SCR> a rdfs:Class ;
+    rdfs:label "SCR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4595" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SDG> a rdfs:Class ;
+    rdfs:label "SDG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q271206" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SEK> a rdfs:Class ;
+    rdfs:label "SEK" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q122922" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SGD> a rdfs:Class ;
+    rdfs:label "SGD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q190951" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SHP> a rdfs:Class ;
+    rdfs:label "SHP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q374453" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SLE> a rdfs:Class ;
+    rdfs:label "SLE" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4587" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SOS> a rdfs:Class ;
+    rdfs:label "SOS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4603" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SRD> a rdfs:Class ;
+    rdfs:label "SRD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q202036" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SSP> a rdfs:Class ;
+    rdfs:label "SSP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q244366" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/STN> a rdfs:Class ;
+    rdfs:label "STN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q193712" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SVC> a rdfs:Class ;
+    rdfs:label "SVC" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q829043" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SYP> a rdfs:Class ;
+    rdfs:label "SYP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q240468" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/SZL> a rdfs:Class ;
+    rdfs:label "SZL" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4823" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/THB> a rdfs:Class ;
+    rdfs:label "THB" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q177882" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TJS> a rdfs:Class ;
+    rdfs:label "TJS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q199886" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TMT> a rdfs:Class ;
+    rdfs:label "TMT" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q486637" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TND> a rdfs:Class ;
+    rdfs:label "TND" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4602" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TOP> a rdfs:Class ;
+    rdfs:label "TOP" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4613" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TRY> a rdfs:Class ;
+    rdfs:label "TRY" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q172872" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TTD> a rdfs:Class ;
+    rdfs:label "TTD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q242890" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TWD> a rdfs:Class ;
+    rdfs:label "TWD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q208526" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/TZS> a rdfs:Class ;
+    rdfs:label "TZS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4589" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/UAH> a rdfs:Class ;
+    rdfs:label "UAH" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q81893" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/UGX> a rdfs:Class ;
+    rdfs:label "UGX" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4598" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/USD> a rdfs:Class ;
+    rdfs:label "USD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4917" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/USN> a rdfs:Class ;
+    rdfs:label "USN" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q114778501" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/UYI> a rdfs:Class ;
+    rdfs:label "UYI" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115124969" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/UYU> a rdfs:Class ;
+    rdfs:label "UYU" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q209272" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/UYW> a rdfs:Class ;
+    rdfs:label "UYW" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q107631325" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/UZS> a rdfs:Class ;
+    rdfs:label "UZS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q487888" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/VED> a rdfs:Class ;
+    rdfs:label "VED" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q123493742" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/VES> a rdfs:Class ;
+    rdfs:label "VES" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q56349362" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/VND> a rdfs:Class ;
+    rdfs:label "VND" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q192090" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/VUV> a rdfs:Class ;
+    rdfs:label "VUV" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q207523" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/WST> a rdfs:Class ;
+    rdfs:label "WST" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q4588" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XAD> a rdfs:Class ;
+    rdfs:label "XAD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q134441291" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XAF> a rdfs:Class ;
+    rdfs:label "XAF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q847739" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XAG> a rdfs:Class ;
+    rdfs:label "XAG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q1584286" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XAU> a rdfs:Class ;
+    rdfs:label "XAU" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q791975" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XBA> a rdfs:Class ;
+    rdfs:label "XBA" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115123957" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XBB> a rdfs:Class ;
+    rdfs:label "XBB" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115124012" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XBC> a rdfs:Class ;
+    rdfs:label "XBC" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115124154" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XBD> a rdfs:Class ;
+    rdfs:label "XBD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115124340" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XCD> a rdfs:Class ;
+    rdfs:label "XCD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q26365" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XCG> a rdfs:Class ;
+    rdfs:label "XCG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q737779" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XDR> a rdfs:Class ;
+    rdfs:label "XDR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q363958" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XOF> a rdfs:Class ;
+    rdfs:label "XOF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q861690" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XPD> a rdfs:Class ;
+    rdfs:label "XPD" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q1669450" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XPF> a rdfs:Class ;
+    rdfs:label "XPF" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q214393" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XPT> a rdfs:Class ;
+    rdfs:label "XPT" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q691671" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XSU> a rdfs:Class ;
+    rdfs:label "XSU" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q1148329" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XTS> a rdfs:Class ;
+    rdfs:label "XTS" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115189115" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XUA> a rdfs:Class ;
+    rdfs:label "XUA" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q112107910" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/XXX> a rdfs:Class ;
+    rdfs:label "XXX" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q115153509" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/YER> a rdfs:Class ;
+    rdfs:label "YER" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q240512" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ZAR> a rdfs:Class ;
+    rdfs:label "ZAR" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q181907" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ZMW> a rdfs:Class ;
+    rdfs:label "ZMW" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q73408" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-hjjou19np3pohe63fxmqtkoi/xdstring-value/ZWG> a rdfs:Class ;
+    rdfs:label "ZWG" ;
+    rdfs:isDefinedBy "http://www.wikidata.org/entity/Q125352135" ;
+    rdfs:subPropertyOf sdc4:mc-hjjou19np3pohe63fxmqtkoi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityCompleted> a rdfs:Class ;
+    rdfs:label "ActivityCompleted" ;
+    rdfs:isDefinedBy "https://w3id.org/dpv#ActivityCompleted" ;
+    rdfs:subPropertyOf sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityHalted> a rdfs:Class ;
+    rdfs:label "ActivityHalted" ;
+    rdfs:isDefinedBy "https://w3id.org/dpv#ActivityHalted" ;
+    rdfs:subPropertyOf sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityNotCompleted> a rdfs:Class ;
+    rdfs:label "ActivityNotCompleted" ;
+    rdfs:isDefinedBy "https://w3id.org/dpv#ActivityNotCompleted" ;
+    rdfs:subPropertyOf sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityOngoing> a rdfs:Class ;
+    rdfs:label "ActivityOngoing" ;
+    rdfs:isDefinedBy "https://w3id.org/dpv#ActivityOngoing" ;
+    rdfs:subPropertyOf sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityPlanned> a rdfs:Class ;
+    rdfs:label "ActivityPlanned" ;
+    rdfs:isDefinedBy "https://w3id.org/dpv#ActivityPlanned" ;
+    rdfs:subPropertyOf sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityProposed> a rdfs:Class ;
+    rdfs:label "ActivityProposed" ;
+    rdfs:isDefinedBy "https://w3id.org/dpv#ActivityProposed" ;
+    rdfs:subPropertyOf sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Bundle> a rdfs:Class ;
+    rdfs:label "Bundle" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Bundle" ;
+    rdfs:subPropertyOf sdc4:mc-nl0mwmfibpkq2gbworew99fb .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Collection> a rdfs:Class ;
+    rdfs:label "Collection" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Collection" ;
+    rdfs:subPropertyOf sdc4:mc-nl0mwmfibpkq2gbworew99fb .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/EmptyCollection> a rdfs:Class ;
+    rdfs:label "EmptyCollection" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#EmptyCollection" ;
+    rdfs:subPropertyOf sdc4:mc-nl0mwmfibpkq2gbworew99fb .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Entity> a rdfs:Class ;
+    rdfs:label "Entity" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Entity" ;
+    rdfs:subPropertyOf sdc4:mc-nl0mwmfibpkq2gbworew99fb .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Plan> a rdfs:Class ;
+    rdfs:label "Plan" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Plan" ;
+    rdfs:subPropertyOf sdc4:mc-nl0mwmfibpkq2gbworew99fb .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/aadvice> a rdfs:Class ;
+    rdfs:label "aadvice" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#aadvice" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/alt-home> a rdfs:Class ;
+    rdfs:label "alt-home" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#alt-home" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/exp> a rdfs:Class ;
+    rdfs:label "exp" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#exp" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/home> a rdfs:Class ;
+    rdfs:label "home" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#home" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/hosp> a rdfs:Class ;
+    rdfs:label "hosp" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#hosp" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/long> a rdfs:Class ;
+    rdfs:label "long" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#long" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/oth> a rdfs:Class ;
+    rdfs:label "oth" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#oth" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/other-hcf> a rdfs:Class ;
+    rdfs:label "other-hcf" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#other-hcf" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/psy> a rdfs:Class ;
+    rdfs:label "psy" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#psy" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/rehab> a rdfs:Class ;
+    rdfs:label "rehab" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#rehab" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-nm8yg8qx4qq13sqw8ai1hf78/xdtoken-value/snf> a rdfs:Class ;
+    rdfs:label "snf" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/discharge-disposition#snf" ;
+    rdfs:subPropertyOf sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/C> a rdfs:Class ;
+    rdfs:label "C" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-action#C" ;
+    rdfs:subPropertyOf sdc4:mc-o77vwg7rktjazt7tdxhx7juk .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/D> a rdfs:Class ;
+    rdfs:label "D" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-action#D" ;
+    rdfs:subPropertyOf sdc4:mc-o77vwg7rktjazt7tdxhx7juk .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/E> a rdfs:Class ;
+    rdfs:label "E" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-action#E" ;
+    rdfs:subPropertyOf sdc4:mc-o77vwg7rktjazt7tdxhx7juk .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/R> a rdfs:Class ;
+    rdfs:label "R" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-action#R" ;
+    rdfs:subPropertyOf sdc4:mc-o77vwg7rktjazt7tdxhx7juk .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/U> a rdfs:Class ;
+    rdfs:label "U" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-action#U" ;
+    rdfs:subPropertyOf sdc4:mc-o77vwg7rktjazt7tdxhx7juk .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/0> a rdfs:Class ;
+    rdfs:label "0" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-outcome#0" ;
+    rdfs:subPropertyOf sdc4:mc-orfh3fk40nv9ofmsosafgp1v .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/12> a rdfs:Class ;
+    rdfs:label "12" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-outcome#12" ;
+    rdfs:subPropertyOf sdc4:mc-orfh3fk40nv9ofmsosafgp1v .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/4> a rdfs:Class ;
+    rdfs:label "4" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-outcome#4" ;
+    rdfs:subPropertyOf sdc4:mc-orfh3fk40nv9ofmsosafgp1v .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/8> a rdfs:Class ;
+    rdfs:label "8" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/audit-event-outcome#8" ;
+    rdfs:subPropertyOf sdc4:mc-orfh3fk40nv9ofmsosafgp1v .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/days> a rdfs:Class ;
+    rdfs:label "days" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/DAY" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/hours> a rdfs:Class ;
+    rdfs:label "hours" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/HR" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/minutes> a rdfs:Class ;
+    rdfs:label "minutes" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/MIN" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/months> a rdfs:Class ;
+    rdfs:label "months" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/MO" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/seconds> a rdfs:Class ;
+    rdfs:label "seconds" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/SEC" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/weeks> a rdfs:Class ;
+    rdfs:label "weeks" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/WK" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-pcnnug0ctyr0nhjjj5cn49mi/xdstring-value/years> a rdfs:Class ;
+    rdfs:label "years" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/YR" ;
+    rdfs:subPropertyOf sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/CLINTRCH> a rdfs:Class ;
+    rdfs:label "CLINTRCH" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#CLINTRCH" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/COC> a rdfs:Class ;
+    rdfs:label "COC" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#COC" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/ETREAT> a rdfs:Class ;
+    rdfs:label "ETREAT" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#ETREAT" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HLEGAL> a rdfs:Class ;
+    rdfs:label "HLEGAL" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#HLEGAL" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HMARKT> a rdfs:Class ;
+    rdfs:label "HMARKT" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#HMARKT" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HOPERAT> a rdfs:Class ;
+    rdfs:label "HOPERAT" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#HOPERAT" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HPAYMT> a rdfs:Class ;
+    rdfs:label "HPAYMT" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#HPAYMT" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HRESCH> a rdfs:Class ;
+    rdfs:label "HRESCH" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#HRESCH" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PATRQT> a rdfs:Class ;
+    rdfs:label "PATRQT" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#PATRQT" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PUBHLTH> a rdfs:Class ;
+    rdfs:label "PUBHLTH" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#PUBHLTH" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/TREAT> a rdfs:Class ;
+    rdfs:label "TREAT" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActReason#TREAT" ;
+    rdfs:subPropertyOf sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Organization> a rdfs:Class ;
+    rdfs:label "Organization" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Organization" ;
+    rdfs:subPropertyOf sdc4:mc-qnu4571wlhiqe1w451vjqix2 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Person> a rdfs:Class ;
+    rdfs:label "Person" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Person" ;
+    rdfs:subPropertyOf sdc4:mc-qnu4571wlhiqe1w451vjqix2 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/SoftwareAgent> a rdfs:Class ;
+    rdfs:label "SoftwareAgent" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#SoftwareAgent" ;
+    rdfs:subPropertyOf sdc4:mc-qnu4571wlhiqe1w451vjqix2 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Derivation> a rdfs:Class ;
+    rdfs:label "Derivation" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Derivation" ;
+    rdfs:subPropertyOf sdc4:mc-quojfccbkk4sp20pdk76vsgn .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/PrimarySource> a rdfs:Class ;
+    rdfs:label "PrimarySource" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#PrimarySource" ;
+    rdfs:subPropertyOf sdc4:mc-quojfccbkk4sp20pdk76vsgn .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Quotation> a rdfs:Class ;
+    rdfs:label "Quotation" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Quotation" ;
+    rdfs:subPropertyOf sdc4:mc-quojfccbkk4sp20pdk76vsgn .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Revision> a rdfs:Class ;
+    rdfs:label "Revision" ;
+    rdfs:isDefinedBy "http://www.w3.org/ns/prov#Revision" ;
+    rdfs:subPropertyOf sdc4:mc-quojfccbkk4sp20pdk76vsgn .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/A> a rdfs:Class ;
+    rdfs:label "A" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#A" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/CR> a rdfs:Class ;
+    rdfs:label "CR" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#CR" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/CS> a rdfs:Class ;
+    rdfs:label "CS" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#CS" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/CSP> a rdfs:Class ;
+    rdfs:label "CSP" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#CSP" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/CSR> a rdfs:Class ;
+    rdfs:label "CSR" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#CSR" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/EL> a rdfs:Class ;
+    rdfs:label "EL" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#EL" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/EM> a rdfs:Class ;
+    rdfs:label "EM" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#EM" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/P> a rdfs:Class ;
+    rdfs:label "P" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#P" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/PRN> a rdfs:Class ;
+    rdfs:label "PRN" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#PRN" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/R> a rdfs:Class ;
+    rdfs:label "R" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#R" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/RR> a rdfs:Class ;
+    rdfs:label "RR" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#RR" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/S> a rdfs:Class ;
+    rdfs:label "S" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#S" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/T> a rdfs:Class ;
+    rdfs:label "T" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#T" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/UD> a rdfs:Class ;
+    rdfs:label "UD" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#UD" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-r7876qa31zpfpzk7a966fuat/xdtoken-value/UR> a rdfs:Class ;
+    rdfs:label "UR" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActPriority#UR" ;
+    rdfs:subPropertyOf sdc4:mc-r7876qa31zpfpzk7a966fuat .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/born> a rdfs:Class ;
+    rdfs:label "born" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#born" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/emd> a rdfs:Class ;
+    rdfs:label "emd" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#emd" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/gp> a rdfs:Class ;
+    rdfs:label "gp" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#gp" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/hosp-trans> a rdfs:Class ;
+    rdfs:label "hosp-trans" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#hosp-trans" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/mp> a rdfs:Class ;
+    rdfs:label "mp" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#mp" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/nursing> a rdfs:Class ;
+    rdfs:label "nursing" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#nursing" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/other> a rdfs:Class ;
+    rdfs:label "other" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#other" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/outp> a rdfs:Class ;
+    rdfs:label "outp" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#outp" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/psych> a rdfs:Class ;
+    rdfs:label "psych" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#psych" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-sa3198of9to2b5dtp9xerw3l/xdtoken-value/rehab> a rdfs:Class ;
+    rdfs:label "rehab" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/admit-source#rehab" ;
+    rdfs:subPropertyOf sdc4:mc-sa3198of9to2b5dtp9xerw3l .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/arrived> a rdfs:Class ;
+    rdfs:label "arrived" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#arrived" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/cancelled> a rdfs:Class ;
+    rdfs:label "cancelled" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#cancelled" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/entered-in-error> a rdfs:Class ;
+    rdfs:label "entered-in-error" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#entered-in-error" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/finished> a rdfs:Class ;
+    rdfs:label "finished" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#finished" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/in-progress> a rdfs:Class ;
+    rdfs:label "in-progress" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#in-progress" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/onleave> a rdfs:Class ;
+    rdfs:label "onleave" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#onleave" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/planned> a rdfs:Class ;
+    rdfs:label "planned" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#planned" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/triaged> a rdfs:Class ;
+    rdfs:label "triaged" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#triaged" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-urtvnis12g5m8a2avy55grgt/xdtoken-value/unknown> a rdfs:Class ;
+    rdfs:label "unknown" ;
+    rdfs:isDefinedBy "http://hl7.org/fhir/encounter-status#unknown" ;
+    rdfs:subPropertyOf sdc4:mc-urtvnis12g5m8a2avy55grgt .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/L> a rdfs:Class ;
+    rdfs:label "L" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#L" ;
+    rdfs:subPropertyOf sdc4:mc-x5axon2x8uymw61i9npwjry9 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/M> a rdfs:Class ;
+    rdfs:label "M" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#M" ;
+    rdfs:subPropertyOf sdc4:mc-x5axon2x8uymw61i9npwjry9 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/N> a rdfs:Class ;
+    rdfs:label "N" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N" ;
+    rdfs:subPropertyOf sdc4:mc-x5axon2x8uymw61i9npwjry9 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/R> a rdfs:Class ;
+    rdfs:label "R" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#R" ;
+    rdfs:subPropertyOf sdc4:mc-x5axon2x8uymw61i9npwjry9 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/U> a rdfs:Class ;
+    rdfs:label "U" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#U" ;
+    rdfs:subPropertyOf sdc4:mc-x5axon2x8uymw61i9npwjry9 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/V> a rdfs:Class ;
+    rdfs:label "V" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#V" ;
+    rdfs:subPropertyOf sdc4:mc-x5axon2x8uymw61i9npwjry9 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo/xdstring-value/days> a rdfs:Class ;
+    rdfs:label "days" ;
+    rdfs:isDefinedBy "http://qudt.org/vocab/unit/DAY" ;
+    rdfs:subPropertyOf sdc4:mc-yht0x4rmqyu32sd90jl0rzbo .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/assembler> a rdfs:Class ;
+    rdfs:label "assembler" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#assembler" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/attester> a rdfs:Class ;
+    rdfs:label "attester" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#attester" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/author> a rdfs:Class ;
+    rdfs:label "author" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#author" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/composer> a rdfs:Class ;
+    rdfs:label "composer" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#composer" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/custodian> a rdfs:Class ;
+    rdfs:label "custodian" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#custodian" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/editor> a rdfs:Class ;
+    rdfs:label "editor" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#editor" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/enterer> a rdfs:Class ;
+    rdfs:label "enterer" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#enterer" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/informant> a rdfs:Class ;
+    rdfs:label "informant" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#informant" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/legal> a rdfs:Class ;
+    rdfs:label "legal" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#legal" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/performer> a rdfs:Class ;
+    rdfs:label "performer" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#performer" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transformer> a rdfs:Class ;
+    rdfs:label "transformer" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#transformer" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transmitter> a rdfs:Class ;
+    rdfs:label "transmitter" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#transmitter" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/verifier> a rdfs:Class ;
+    rdfs:label "verifier" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/provenance-participant-type#verifier" ;
+    rdfs:subPropertyOf sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/ACUTE> a rdfs:Class ;
+    rdfs:label "ACUTE" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#ACUTE" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/AMB> a rdfs:Class ;
+    rdfs:label "AMB" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#AMB" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/EMER> a rdfs:Class ;
+    rdfs:label "EMER" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#EMER" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/FLD> a rdfs:Class ;
+    rdfs:label "FLD" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#FLD" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/HH> a rdfs:Class ;
+    rdfs:label "HH" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#HH" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/IMP> a rdfs:Class ;
+    rdfs:label "IMP" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#IMP" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/NONAC> a rdfs:Class ;
+    rdfs:label "NONAC" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#NONAC" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/OBSENC> a rdfs:Class ;
+    rdfs:label "OBSENC" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#OBSENC" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/PRENC> a rdfs:Class ;
+    rdfs:label "PRENC" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#PRENC" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/SS> a rdfs:Class ;
+    rdfs:label "SS" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#SS" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<https://semanticdatacharter.com/ns/sdc4/mc-ztoixcgq6p7iqcm4ueviwmv4/xdtoken-value/VR> a rdfs:Class ;
+    rdfs:label "VR" ;
+    rdfs:isDefinedBy "http://terminology.hl7.org/CodeSystem/v3-ActCode#VR" ;
+    rdfs:subPropertyOf sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 .
+
+<> dc:coverage "Universal" ;
+    dc:creator "Timothy Cook" ;
+    dc:date "2026-12-08 17:53:28.005908+00:00" ;
+    dc:description "SDC4 data model for CMS DE-SynPUF (Medicare Claims Synthetic Data) (cms_inpatient) — FAIR Data Demo" ;
+    dc:format "text/xml" ;
+    dc:identifier "dm-hsf1h3w6ltspa1u75zxiyqpk" ;
+    dc:language "en-US" ;
+    dc:relation "None" ;
+    dc:rights "CC-BY http://creativecommons.org/licenses/by/3.0/" ;
+    dc:title "CMS Inpatient Claim 4.5.0" ;
+    dc:type "SDC Data Model (DM)" .
+
+sdc4:mc-al0lsyg6oex5jhmuh8zvoi3a a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 2" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-ap28gmkpaudhgotuoug0ufzv a sdc4-meta:ModelComponent ;
+    rdfs:label "Activity Location" ;
+    rdfs:comment "Where the activity took place (prov:atLocation), as text." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-b3vnpkq9r0jq5iaxfhkw2ik0 a sdc4-meta:ModelComponent ;
+    rdfs:label "FAIR Pipeline Identifier" ;
+    rdfs:comment "The identifier of the pipeline that created the record from a federal source file (PROV agent identifier; the audit's system id)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-bsf93pudesvbctt65kwevpj9 a sdc4-meta:ModelComponent ;
+    rdfs:label "Diagnosis Code (ICD-9-CM)" ;
+    rdfs:comment "An ICD-9-CM diagnosis code as recorded on a 2008-2010 Medicare claim, without the decimal point as CMS files carry it." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-bvxa7u1gx89nrlyjl4l0x4rb a sdc4-meta:ModelComponent ;
+    rdfs:label "Agent Email" ;
+    rdfs:comment "The agent's email address (foaf:mbox)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-bx666qlerasl4b5apel9l5u6 a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Quoted From Reference" ;
+    rdfs:comment "The entity this entity quotes (prov:wasQuotedFrom). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-cdbzc0blnnj8q2bjxrk5zz5c a sdc4-meta:ModelComponent ;
+    rdfs:label "System Identifier" ;
+    rdfs:comment "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-cu2zk746kf1dr6jyksz8qqji a sdc4-meta:ModelComponent ;
+    rdfs:label "Had Primary Source Reference" ;
+    rdfs:comment "The primary source of this entity (prov:hadPrimarySource). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-cv0s44l33guzv3n09j07q6hy a sdc4-meta:ModelComponent ;
+    rdfs:label "Beneficiary Code (DESYNPUF_ID)" ;
+    rdfs:comment "The synthetic beneficiary identifier every DE-SynPUF file carries (DESYNPUF_ID); not traceable to a real Medicare beneficiary." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-dft7cfv1i4br2tutsynubmv7 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 10" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-diazzuoyvp2ahyt34za2oct8 a sdc4-meta:ModelComponent ;
+    rdfs:label "Agent Organization Name" ;
+    rdfs:comment "The organization the agent belongs to or is." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-dl72d4nnlio02iw0arfyf8b8 a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Entity Reference" ;
+    rdfs:comment "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-dltz1k3pbo4kr1q5af4x1rve a sdc4-meta:ModelComponent ;
+    rdfs:label "PROV Entity" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-dx652edt7qc0lxhlvu4b3q58 a sdc4-meta:ModelComponent ;
+    rdfs:label "Attending Physician NPI (AT_PHYSN_NPI)" ;
+    rdfs:comment "The attending physician's National Provider Identifier (AT_PHYSN_NPI)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-e2oitaxu8qmc3tmv354ytkz7 a sdc4-meta:ModelComponent ;
+    rdfs:label "Agent Identifier" ;
+    rdfs:comment "The identifier of a PROV agent: a URI or another globally unique identifier." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-e7khcmjdtfyoodwedqo7l40w a sdc4-meta:ModelComponent ;
+    rdfs:label "Entity Label" ;
+    rdfs:comment "A human-readable label for a PROV entity." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-e81q10qaepnka2jia3apted1 a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Associated With Reference" ;
+    rdfs:comment "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-ego5sah7axu9806lk08kvicb a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 8" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-eh0rrl3vu0lppj2gsx75bdz2 a sdc4-meta:ModelComponent ;
+    rdfs:label "System Location Name" ;
+    rdfs:comment "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-ejepwousbt51jztcyj82ot8f a sdc4-meta:ModelComponent ;
+    rdfs:label "Entity Location" ;
+    rdfs:comment "Where a PROV entity is (prov:atLocation), as text." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-f2qyrixb9s7rw8a4r2k53hl8 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 2" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-f48p5zc8jvq1jbi7dgw6hxb7 a sdc4-meta:ModelComponent ;
+    rdfs:label "Hospitalization" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-fwffccxv8esthcgff02lf1z3 a sdc4-meta:ModelComponent ;
+    rdfs:label "Ended At" ;
+    rdfs:comment "When the activity ended (prov:endedAtTime)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-g59d6kmh6yzt1o2ljjbwd1m1 a sdc4-meta:ModelComponent ;
+    rdfs:label "Acted On Behalf Of Reference" ;
+    rdfs:comment "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-glm36wb27s58239029guq9se a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 7" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-gmugq828p0lbjyk7a9bvmta8 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 1" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-gqb2y243tcs5hm5pcmtsc1gi a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Length" ;
+    rdfs:comment "How long the encounter lasted, in the Default time units. FHIR Encounter.length." ;
+    sdc4-meta:hasUnit sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-h497fby25i88735xdm9zb827 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Procedure 5" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-hlhkuvbssdhpbxmm717zhwln a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Reason (SNOMED CT)" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-hsf1h3w6ltspa1u75zxiyqpk a sdc4-meta:ModelComponent ;
+    rdfs:label "CMS Inpatient Claim 4.5.0" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#DMType> .
+
+sdc4:mc-htsxf7a66qajo58rukshgoed a sdc4-meta:ModelComponent ;
+    rdfs:label "CMS Inpatient Claim Governed Record" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-hy94kjbrqs1axskj6k5zh8zw a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Procedure 1" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-irc328iyah4bc3p42i1y6gsi a sdc4-meta:ModelComponent ;
+    rdfs:label "Beneficiary Discharge Date (NCH_BENE_DSCHRG_DT)" ;
+    rdfs:comment "The inpatient discharge date (NCH_BENE_DSCHRG_DT)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-ithawno454b9s0icatoz70kg a sdc4-meta:ModelComponent ;
+    rdfs:label "Error Message" ;
+    rdfs:comment "The error the activity reported, if it failed." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-jhlfwy0zi649nfb2ldm50u4d a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Procedure 3" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-jwb6gwwsu0xe284mxnwr9kml a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 5" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-jzo85vycye8l4vdshgrgpbm1 a sdc4-meta:ModelComponent ;
+    rdfs:label "Started At" ;
+    rdfs:comment "When the activity started (prov:startedAtTime)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-k1oqegbfw39hh2cpohyuc9hz a sdc4-meta:ModelComponent ;
+    rdfs:label "Procedure (HCPCS)" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-k897axx4u6z6g7housniylh7 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 5" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-k916g25hbey5ykls3o59lvu0 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 3" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-kwokild192nq1h41g57hoqda a sdc4-meta:ModelComponent ;
+    rdfs:label "FAIR Pipeline Audit" ;
+    rdfs:comment "The audit of a record generated from a federal source file: the pipeline that generated it, its run, and the source file it read (the ProvGov PROV entity)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#AuditType> .
+
+sdc4:mc-l67dnu9zr0ad3j0yfe8wfhxr a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 4" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-lbz0n3t5ggbamot6ktib1vd0 a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Agent Reference" ;
+    rdfs:comment "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-lgam25khvx0jgajxrp2nc5mv a sdc4-meta:ModelComponent ;
+    rdfs:label "On Behalf Of Reference" ;
+    rdfs:comment "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-lhttl1j5dijqwitqrsiwf3n2 a sdc4-meta:ModelComponent ;
+    rdfs:label "Agent Description" ;
+    rdfs:comment "A description of the agent and its responsibilities." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-lorr0v6q604vos79pm0e22gg a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 10" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-lqavhohwwgkxc6llyjzkivx3 a sdc4-meta:ModelComponent ;
+    rdfs:label "Blood Deductible Liability Amount" ;
+    rdfs:comment "The beneficiary's blood deductible liability (NCH_BENE_BLOOD_DDCTBL_LBLTY_AM), in US dollars." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-hjjou19np3pohe63fxmqtkoi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-luytlavs40g71vp1hsf12ve0 a sdc4-meta:ModelComponent ;
+    rdfs:label "Generated At" ;
+    rdfs:comment "When the entity was generated (prov:generatedAtTime)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-m6vgb61t22i8o3920xxf07uc a sdc4-meta:ModelComponent ;
+    rdfs:label "Entity Value" ;
+    rdfs:comment "The value of a PROV entity, or a reference to where its content can be found (prov:value)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-mb9j6ajcjhkvcnok0sronarx a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Invalidated By Reference" ;
+    rdfs:comment "The activity that invalidated this entity (prov:wasInvalidatedBy). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-n6b0aj4yf05yqgxg9okbj0vx a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Procedure 4" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-nowhurcy54ezy3pbw1oka3tv a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Payment Amount" ;
+    rdfs:comment "The amount Medicare paid on the claim (CLM_PMT_AMT), in US dollars." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-hjjou19np3pohe63fxmqtkoi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-nwbn409684ouy6mggsoku94p a sdc4-meta:ModelComponent ;
+    rdfs:label "Diagnosis Related Group Code (CLM_DRG_CD)" ;
+    rdfs:comment "The claim's diagnosis related group code (CLM_DRG_CD)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-o5j2m2xmq44bjytyk1p51kss a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 7" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-oa9ri67mkfd2nnk9gqh1q7d0 a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Attributed To Reference" ;
+    rdfs:comment "The agent this entity is attributed to (prov:wasAttributedTo). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-op6xx93chv1kx8xmqrm1o9o1 a sdc4-meta:ModelComponent ;
+    rdfs:label "Procedure Code (ICD-9-CM)" ;
+    rdfs:comment "An ICD-9-CM volume 3 procedure code as recorded on a Medicare inpatient claim, without the decimal point." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-owgqz3bd7w8go5la4c203u9l a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Procedure 6" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-oxq6127mb3td0p8wsbcq0ynh a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 4" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-oz59t7nut6zzmunszsky27j4 a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Generated By Reference" ;
+    rdfs:comment "The activity that generated this entity (prov:wasGeneratedBy). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-p1rebdr99ysf9fsvcjhdk7z2 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 8" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-p6smy5wa25ug4yhgdswyuklx a sdc4-meta:ModelComponent ;
+    rdfs:label "FAIR Pipeline User" ;
+    rdfs:comment "The pipeline run that generated the record from a federal source file (PROV agent)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#PartyType> .
+
+sdc4:mc-q0y061neknr8ude02a081hkz a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Pass-Through Per Diem Amount" ;
+    rdfs:comment "The pass-through per diem amount (CLM_PASS_THRU_PER_DIEM_AMT), in US dollars." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-hjjou19np3pohe63fxmqtkoi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-q287pmgxn4ygobkbh1wcev9g a sdc4-meta:ModelComponent ;
+    rdfs:label "Entity Description" ;
+    rdfs:comment "A description of a PROV entity." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-q75pzzv36or6dxgjrrbvmun5 a sdc4-meta:ModelComponent ;
+    rdfs:label "Code System: SNOMED CT" ;
+    rdfs:comment "The code system of a coded value, fixed: SNOMED CT (http://snomed.info/sct). FHIR Coding.system." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType> .
+
+sdc4:mc-qbyyhgtngcp34fuopnvt6ixj a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 9" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-qdl35df54hlauu2mhwac6goe a sdc4-meta:ModelComponent ;
+    rdfs:label "Code System: ICD-9-CM" ;
+    rdfs:comment "The code system of a coded value, fixed: ICD-9-CM (http://hl7.org/fhir/sid/icd-9-cm). FHIR Coding.system." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType> .
+
+sdc4:mc-qgn056hzktly4e4wz4u3jawp a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Line Segment (SEGMENT)" ;
+    rdfs:comment "The claim line segment (SEGMENT)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-c3ycqqk7ns1bvmsc0ricnsbn ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdCountType> .
+
+sdc4:mc-qoirmxcrfy6ewlpkjkx4skqq a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Start" ;
+    rdfs:comment "When the encounter started. FHIR Encounter.period.start." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-qu30uaogycv7p18tb58alubk a sdc4-meta:ModelComponent ;
+    rdfs:label "Data Subject Reference" ;
+    rdfs:comment "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-rroiv41j2gljpn25ivl25i02 a sdc4-meta:ModelComponent ;
+    rdfs:label "Activity Type" ;
+    rdfs:comment "The kind of activity, in the vocabulary of the domain (prov:type)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-rtb97fey63ck7lrkzwyyzuu3 a sdc4-meta:ModelComponent ;
+    rdfs:label "Primary Payer Claim Paid Amount" ;
+    rdfs:comment "The amount a primary payer paid on the claim (NCH_PRMRY_PYR_CLM_PD_AMT), in US dollars." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-hjjou19np3pohe63fxmqtkoi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-rv25y9zry094zte37sutpra4 a sdc4-meta:ModelComponent ;
+    rdfs:label "Inpatient Deductible Amount" ;
+    rdfs:comment "The beneficiary's inpatient deductible (NCH_BENE_IP_DDCTBL_AMT), in US dollars." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-hjjou19np3pohe63fxmqtkoi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-rzccaxk0559dskqscu5ynem8 a sdc4-meta:ModelComponent ;
+    rdfs:label "CMS Inpatient Claim" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-s7h1g0a5mndprwfk38ypflwu a sdc4-meta:ModelComponent ;
+    rdfs:label "PROV Agent" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-s8glan51q6x9dcug4s5oltac a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Derived From Reference" ;
+    rdfs:comment "The entity this entity was derived from (prov:wasDerivedFrom). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-sd8mz3gkz5fz0udjdzy3fz11 a sdc4-meta:ModelComponent ;
+    rdfs:label "Code Display Text" ;
+    rdfs:comment "The human-readable display of a coded value, as recorded with the code (FHIR Coding.display)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-swow0r7n3fzm1e2k9i5vy76u a sdc4-meta:ModelComponent ;
+    rdfs:label "HCPCS Code" ;
+    rdfs:comment "A HCPCS code as recorded on a Medicare claim line: five characters, CPT (Level I) or Level II." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-t9ovbrxmg532wv7hi3epd6b7 a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-ta6ta9f49iq8gah59oo9ij3n a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 9" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-tc0akdw1c8xt2gay12k2zhqw a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 1" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-tf4hhpcg7wqblfoz2lo2a1ie a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim ID (CLM_ID)" ;
+    rdfs:comment "The claim identifier (CLM_ID)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-tyqb17v2attbuu35cvpd07vy a sdc4-meta:ModelComponent ;
+    rdfs:label "Software Version" ;
+    rdfs:comment "The version of a software agent." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-u3euzufk7txuf1u20g0ca89l a sdc4-meta:ModelComponent ;
+    rdfs:label "Code System: HCPCS" ;
+    rdfs:comment "The code system of a coded value, fixed: HCPCS Level I (CPT) and Level II (http://www.ama-assn.org/go/cpt and https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system). FHIR Coding.system." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType> .
+
+sdc4:mc-u3keram43sxp35miblz0k12y a sdc4-meta:ModelComponent ;
+    rdfs:label "Provider Institution (PRVDR_NUM)" ;
+    rdfs:comment "The provider institution number (PRVDR_NUM)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-u6vp5b222b9jcd63wovly6rj a sdc4-meta:ModelComponent ;
+    rdfs:label "PROV Activity" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-uqeh9hkwd3a9ty77n1gvopxg a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Revision Of Reference" ;
+    rdfs:comment "The entity this entity revises (prov:wasRevisionOf). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-urbto5aks1vceh8evrhzziep a sdc4-meta:ModelComponent ;
+    rdfs:label "Activity Description" ;
+    rdfs:comment "A description of what the activity does and why." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-uzmirzme40key7jn7uhdc96i a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Reason Code (SNOMED CT)" ;
+    rdfs:comment "The SNOMED CT code for the reason the encounter takes place. FHIR Encounter.reasonCode, coded in http://snomed.info/sct." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-v4pc839ibu1bp4q0wb0lyao2 a sdc4-meta:ModelComponent ;
+    rdfs:label "Part A Coinsurance Liability Amount" ;
+    rdfs:comment "The beneficiary's Part A coinsurance liability (NCH_BENE_PTA_COINSRNC_LBLTY_AM), in US dollars." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-hjjou19np3pohe63fxmqtkoi ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType> .
+
+sdc4:mc-ve5c1mmb1ul7ssecx167did9 a sdc4-meta:ModelComponent ;
+    rdfs:label "Admitting Diagnosis" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-vebq05x1azwstngz1fiuipxe a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Ended By Reference" ;
+    rdfs:comment "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-vfpaxur2fvf0tzwg94aotqed a sdc4-meta:ModelComponent ;
+    rdfs:label "FAIR Source File" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-vh35r03gtaouh6oodaaecjtw a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 6" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-vh4onxdh40zhnm2fkuj29vzs a sdc4-meta:ModelComponent ;
+    rdfs:label "Other Physician NPI (OT_PHYSN_NPI)" ;
+    rdfs:comment "The other physician's National Provider Identifier (OT_PHYSN_NPI)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-vmeofuqfat4vqwgcqbhinuv1 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Procedure 2" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-vutnulo7rwl7cjvmbj1adprz a sdc4-meta:ModelComponent ;
+    rdfs:label "Used Entity Reference" ;
+    rdfs:comment "An entity the activity used (prov:used). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-w9oqh0pafue0ltjusoezbfm2 a sdc4-meta:ModelComponent ;
+    rdfs:label "Diagnosis (ICD-9-CM)" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-wajedlimje6qywslsmgjf7yu a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Event Identifier" ;
+    rdfs:comment "The identifier of the audit event." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-wiba80q4udwjqa7vzxifc35l a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Utilization Day Count (CLM_UTLZTN_DAY_CNT)" ;
+    rdfs:comment "The number of covered days on the claim (CLM_UTLZTN_DAY_CNT)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:hasUnit sdc4:mc-yht0x4rmqyu32sd90jl0rzbo ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdCountType> .
+
+sdc4:mc-wmn8dz8ha6t3ldib7j48rwmv a sdc4-meta:ModelComponent ;
+    rdfs:label "Operating Physician NPI (OP_PHYSN_NPI)" ;
+    rdfs:comment "The operating physician's National Provider Identifier (OP_PHYSN_NPI)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-ww4uwpaq0sxb1hwedjpt9qg4 a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Diagnosis 6" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-xdi5zn4v7qusx3sxuevhn0pz a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Event" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-xhwniq5a43lg0f3e8yu7bydv a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Recorded At" ;
+    rdfs:comment "When the audit event was recorded (FHIR AuditEvent.recorded)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-xibm67hd4aqqmg4z6vriyikt a sdc4-meta:ModelComponent ;
+    rdfs:label "Procedure (ICD-9-CM)" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-xtl5i6u2xoz0f2eelyv5rmg0 a sdc4-meta:ModelComponent ;
+    rdfs:label "Activity Label" ;
+    rdfs:comment "A human-readable label for a PROV activity." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-xuup8sfy7ed8noq4ilzsdzql a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Informed By Reference" ;
+    rdfs:comment "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-y2fvwzscjurrb4nah7x28m6a a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim Admission Date (CLM_ADMSN_DT)" ;
+    rdfs:comment "The inpatient admission date (CLM_ADMSN_DT)." ;
+    rdfs:seeAlso <https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf> ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-y6gmgdstub2r1k1rm565awtk a sdc4-meta:ModelComponent ;
+    rdfs:label "Had Plan Reference" ;
+    rdfs:comment "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-y6x0lwgp7urogxie0izra2fp a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter End" ;
+    rdfs:comment "When the encounter ended. FHIR Encounter.period.end." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-yej7nef77lfjfljpm36w5fx7 a sdc4-meta:ModelComponent ;
+    rdfs:label "Invalidated At" ;
+    rdfs:comment "When the entity ceased to be usable (prov:invalidatedAtTime)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType> .
+
+sdc4:mc-yes677e94e1eiv1nwlx17m31 a sdc4-meta:ModelComponent ;
+    rdfs:label "Entity Identifier" ;
+    rdfs:comment "The identifier of a PROV entity: a URI or another globally unique identifier." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-yfhcn4ujfgqko6zd1j0iodjz a sdc4-meta:ModelComponent ;
+    rdfs:label "Activity Identifier" ;
+    rdfs:comment "The identifier of a PROV activity: a URI or another globally unique identifier." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-yujhcx7b9f72ofdnwo8fo33b a sdc4-meta:ModelComponent ;
+    rdfs:label "Claim HCPCS 3" ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType> .
+
+sdc4:mc-z11a8fxljsa85hl9vya7oxds a sdc4-meta:ModelComponent ;
+    rdfs:label "Software Name" ;
+    rdfs:comment "The name of a software agent." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-z6b6bm8vwva4qxaylwunz5im a sdc4-meta:ModelComponent ;
+    rdfs:label "Was Started By Reference" ;
+    rdfs:comment "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-zgnshka17odaq1oroprf59uq a sdc4-meta:ModelComponent ;
+    rdfs:label "Agent Name" ;
+    rdfs:comment "The name of the agent (foaf:name)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-c3ycqqk7ns1bvmsc0ricnsbn a sdc4-meta:ModelComponent ;
+    rdfs:label "Items" ;
+    rdfs:comment "A count of discrete things, with no dimension." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-yht0x4rmqyu32sd90jl0rzbo a sdc4-meta:ModelComponent ;
+    rdfs:label "Days" ;
+    rdfs:comment "A duration in days." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-qnu4571wlhiqe1w451vjqix2 a sdc4-meta:ModelComponent ;
+    rdfs:label "PROV Agent Type" ;
+    rdfs:comment "The kind of PROV agent: person, organization or software agent." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-orfh3fk40nv9ofmsosafgp1v a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Event Outcome" ;
+    rdfs:comment "The result of an audited event (FHIR AuditEvent.outcome)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-quojfccbkk4sp20pdk76vsgn a sdc4-meta:ModelComponent ;
+    rdfs:label "PROV Derivation Type" ;
+    rdfs:comment "How one entity was derived from another: a general derivation, a revision, a quotation or a primary source." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-nl0mwmfibpkq2gbworew99fb a sdc4-meta:ModelComponent ;
+    rdfs:label "PROV Entity Type" ;
+    rdfs:comment "The kind of PROV entity: a plain entity, a collection, an empty collection, a bundle or a plan." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-o77vwg7rktjazt7tdxhx7juk a sdc4-meta:ModelComponent ;
+    rdfs:label "Audit Event Action" ;
+    rdfs:comment "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew a sdc4-meta:ModelComponent ;
+    rdfs:label "Activity Status" ;
+    rdfs:comment "The state of an activity, from the Data Privacy Vocabulary activity status concepts." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-x5axon2x8uymw61i9npwjry9 a sdc4-meta:ModelComponent ;
+    rdfs:label "Confidentiality" ;
+    rdfs:comment "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-pcnnug0ctyr0nhjjj5cn49mi a sdc4-meta:ModelComponent ;
+    rdfs:label "Time Units" ;
+    rdfs:comment "Units of elapsed time from seconds to years." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+
+sdc4:mc-urtvnis12g5m8a2avy55grgt a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Status" ;
+    rdfs:comment "The lifecycle state of the encounter. FHIR Encounter.status; EncounterStatus, version 4.0.1." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-sa3198of9to2b5dtp9xerw3l a sdc4-meta:ModelComponent ;
+    rdfs:label "Admit Source" ;
+    rdfs:comment "Where the patient was admitted from. FHIR Encounter.hospitalization.admitSource; Admit source, version 4.0.1." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-nm8yg8qx4qq13sqw8ai1hf78 a sdc4-meta:ModelComponent ;
+    rdfs:label "Discharge Disposition" ;
+    rdfs:comment "Where the patient went on discharge. FHIR Encounter.hospitalization.dischargeDisposition; Discharge disposition, version 4.0.1." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr a sdc4-meta:ModelComponent ;
+    rdfs:label "Purpose of Use" ;
+    rdfs:comment "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-ztoixcgq6p7iqcm4ueviwmv4 a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Class" ;
+    rdfs:comment "The setting of the encounter (HL7 v3 ActEncounterCode). FHIR Encounter.class; ActCode, version 11.0.0." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl a sdc4-meta:ModelComponent ;
+    rdfs:label "Provenance Agent Type" ;
+    rdfs:comment "The functional role of an agent in an activity (FHIR Provenance.agent.type)." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-r7876qa31zpfpzk7a966fuat a sdc4-meta:ModelComponent ;
+    rdfs:label "Encounter Priority" ;
+    rdfs:comment "The urgency of the encounter (HL7 v3 ActPriority). FHIR Encounter.priority; ActPriority, version 5.0.0." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType> .
+
+sdc4:mc-hjjou19np3pohe63fxmqtkoi a sdc4-meta:ModelComponent ;
+    rdfs:label "Currency" ;
+    rdfs:comment "The ISO 4217 code of a currency: the complete list of 178 active codes. Each value is defined by its Wikidata entity." ;
+    sdc4-meta:isConstrainedByRmComponent <https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType> .
+

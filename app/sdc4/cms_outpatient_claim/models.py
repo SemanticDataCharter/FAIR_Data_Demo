@@ -26,7 +26,7 @@ class CmsOutpatientClaimInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: mllwhe842wtnim4ms48qonio
+    DM CT_ID: zr1ocetljznrrn8cmc06t96g
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class CmsOutpatientClaimInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'mllwhe842wtnim4ms48qonio'
+    DM_CT_ID = 'zr1ocetljznrrn8cmc06t96g'
     DM_LABEL = 'CmsOutpatientClaim'
 
     class Meta:
@@ -160,7 +160,8 @@ class CmsOutpatientClaimInstance(models.Model):
         """
         Get a value from json_instance using dot notation path.
 
-        Example: instance.get_json_value('data.blood_pressure.systolic.value')
+        Example: instance.get_json_value('orderGovernedRecord.order.buyerCustomerParty.customerParty.party.organizationName.value')
+        (a component that may repeat is a list, indexed by position)
 
         Args:
             path: Dot-separated path to the value
@@ -173,7 +174,7 @@ class CmsOutpatientClaimInstance(models.Model):
         value = self.json_instance
         try:
             for key in keys:
-                value = value[key]
+                value = value[int(key)] if isinstance(value, list) else value[key]
             return value
-        except (KeyError, TypeError):
+        except (KeyError, TypeError, IndexError, ValueError):
             return default

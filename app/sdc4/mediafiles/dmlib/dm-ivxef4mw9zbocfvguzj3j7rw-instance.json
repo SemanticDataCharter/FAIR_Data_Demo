@@ -1,0 +1,589 @@
+{
+  "@context": "https://semanticdatacharter.com/ns/sdc4/",
+  "dm_id": "ivxef4mw9zbocfvguzj3j7rw",
+  "dm_type": "dm-ivxef4mw9zbocfvguzj3j7rw",
+  "metadata": {
+    "dm_language": "en-US",
+    "dm_label": "CMS Prescription Drug Event 4.5.0",
+    "dm_encoding": "utf-8",
+    "instance_id": "inn81ocinep62pslt5gmo0dh",
+    "instance_version": "1.0",
+    "creation_timestamp": "2026-12-08T17:58:52.266588",
+    "current_state": ""
+  },
+  "data": {
+    "component_id": "krm13f454rxg7gsrs5hfx5cv",
+    "label": "CMS Prescription Drug Event Governed Record",
+    "type": "Cluster",
+    "description": "A CMS prescription drug event record. The governed record: the data cluster, the PROV activity and agent and the audit event from the ProvGov library by identifier. Members: CMS Prescription Drug Event; prov-activity (Provgov); prov-agent (Provgov); audit-event (Provgov).",
+    "items": [
+      {
+        "component_id": "xdi5zn4v7qusx3sxuevhn0pz",
+        "label": "Audit Event",
+        "type": "Cluster",
+        "description": "A logged access or custody event as data: what was done, by whom, on what, with what outcome and for what purpose. The audit-only case of sdc5 issue 002; state-changing operations are workflow transitions.",
+        "items": [
+          {
+            "component_id": "lbz0n3t5ggbamot6ktib1vd0",
+            "label": "Audit Agent Reference",
+            "type": "XdString",
+            "description": "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "dl72d4nnlio02iw0arfyf8b8",
+            "label": "Audit Entity Reference",
+            "type": "XdString",
+            "description": "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "wajedlimje6qywslsmgjf7yu",
+            "label": "Audit Event Identifier",
+            "type": "XdString",
+            "description": "The identifier of the audit event.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "qu30uaogycv7p18tb58alubk",
+            "label": "Data Subject Reference",
+            "type": "XdString",
+            "description": "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lgam25khvx0jgajxrp2nc5mv",
+            "label": "On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "cdbzc0blnnj8q2bjxrk5zz5c",
+            "label": "System Identifier",
+            "type": "XdString",
+            "description": "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "eh0rrl3vu0lppj2gsx75bdz2",
+            "label": "System Location Name",
+            "type": "XdString",
+            "description": "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "o77vwg7rktjazt7tdxhx7juk",
+            "label": "Audit Event Action",
+            "type": "XdToken",
+            "description": "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.",
+            "value": "D",
+            "constraints": {
+              "enumerations": [
+                "C",
+                "R",
+                "U",
+                "D",
+                "E"
+              ]
+            }
+          },
+          {
+            "component_id": "orfh3fk40nv9ofmsosafgp1v",
+            "label": "Audit Event Outcome",
+            "type": "XdToken",
+            "description": "The result of an audited event (FHIR AuditEvent.outcome).",
+            "value": "12",
+            "constraints": {
+              "enumerations": [
+                "0",
+                "4",
+                "8",
+                "12"
+              ]
+            }
+          },
+          {
+            "component_id": "x5axon2x8uymw61i9npwjry9",
+            "label": "Confidentiality",
+            "type": "XdToken",
+            "description": "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.",
+            "value": "U",
+            "constraints": {
+              "enumerations": [
+                "U",
+                "L",
+                "M",
+                "N",
+                "R",
+                "V"
+              ]
+            }
+          },
+          {
+            "component_id": "z8khthbfgqvxxc6jkp6r9mdl",
+            "label": "Provenance Agent Type",
+            "type": "XdToken",
+            "description": "The functional role of an agent in an activity (FHIR Provenance.agent.type).",
+            "value": "assembler",
+            "constraints": {
+              "enumerations": [
+                "enterer",
+                "performer",
+                "author",
+                "editor",
+                "verifier",
+                "legal",
+                "attester",
+                "informant",
+                "custodian",
+                "transmitter",
+                "assembler",
+                "transformer",
+                "composer"
+              ]
+            }
+          },
+          {
+            "component_id": "q1dmrnj9tdcoxcvjd0348mpr",
+            "label": "Purpose of Use",
+            "type": "XdToken",
+            "description": "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.",
+            "value": "HRESCH",
+            "constraints": {
+              "enumerations": [
+                "TREAT",
+                "ETREAT",
+                "COC",
+                "HPAYMT",
+                "HOPERAT",
+                "HRESCH",
+                "CLINTRCH",
+                "PUBHLTH",
+                "PATRQT",
+                "HLEGAL",
+                "HMARKT"
+              ]
+            }
+          },
+          {
+            "component_id": "xhwniq5a43lg0f3e8yu7bydv",
+            "label": "Audit Recorded At",
+            "type": "XdTemporal",
+            "description": "When the audit event was recorded (FHIR AuditEvent.recorded).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "t6y5aflvv2o8kxpb9bba7fia",
+        "label": "CMS Prescription Drug Event",
+        "type": "Cluster",
+        "description": "One DE-SynPUF Part D prescription drug event (2008-2010): the beneficiary and event identifiers, the service date, the product as an NDC coded value, quantity, days supply, and the patient pay and total cost amounts. Members: Beneficiary Code (DESYNPUF_ID); Prescription Drug Event ID (PDE_ID); Service Date (SRVC_DT); Product (NDC); Quantity Dispensed (QTY_DSPNSD_NUM); Days Supply (DAYS_SUPLY_NUM); Patient Pay Amount; Total Prescription Cost.",
+        "items": [
+          {
+            "component_id": "cv0s44l33guzv3n09j07q6hy",
+            "label": "Beneficiary Code (DESYNPUF_ID)",
+            "type": "XdString",
+            "description": "The synthetic beneficiary identifier every DE-SynPUF file carries (DESYNPUF_ID); not traceable to a real Medicare beneficiary.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 16
+            }
+          },
+          {
+            "component_id": "qz0d4qh38osqe5xkde8g0iow",
+            "label": "Prescription Drug Event ID (PDE_ID)",
+            "type": "XdString",
+            "description": "The prescription drug event identifier (PDE_ID).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 20
+            }
+          },
+          {
+            "component_id": "wdpzzf92c2cryakecq3rmhdv",
+            "label": "Days Supply (DAYS_SUPLY_NUM)",
+            "type": "XdCount",
+            "description": "The days' supply dispensed (DAYS_SUPLY_NUM).",
+            "value": 89,
+            "units": {
+              "label": "Days",
+              "value": "FAIR Data Demo : Days"
+            }
+          },
+          {
+            "component_id": "nnt1lackthhhjz8ikn7zbw89",
+            "label": "Patient Pay Amount",
+            "type": "XdQuantity",
+            "description": "The amount the patient paid (PTNT_PAY_AMT), in US dollars.",
+            "value": 30.9,
+            "magnitude": {
+              "value": 30.9
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "k3djxrr9ysvcbdjvsfbfnewz",
+            "label": "Quantity Dispensed (QTY_DSPNSD_NUM)",
+            "type": "XdQuantity",
+            "description": "The quantity dispensed (QTY_DSPNSD_NUM).",
+            "value": 17.2,
+            "magnitude": {
+              "value": 17.2,
+              "min_inclusive": 0.0
+            },
+            "units": {
+              "label": "Items",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "lzea1kcsxug46ecf8ksl9b04",
+            "label": "Total Prescription Cost",
+            "type": "XdQuantity",
+            "description": "The gross drug cost (TOT_RX_CST_AMT), in US dollars.",
+            "value": 22.5,
+            "magnitude": {
+              "value": 22.5
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "r3oikdlchscs3oh5pv3dzex4",
+            "label": "Service Date (SRVC_DT)",
+            "type": "XdTemporal",
+            "description": "The date the prescription was filled (SRVC_DT).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "awu34jvdkcs6b1i9oxl9gaar",
+            "label": "Product (NDC)",
+            "type": "Cluster",
+            "description": "A dispensed product coded in the National Drug Code: the code, its display text and the fixed code system (FHIR Coding). Members: Product Service ID (NDC); code-display-text (FHIR); Code System: NDC.",
+            "items": [
+              {
+                "component_id": "svv1etij8wmeunnweiqsd0ls",
+                "label": "Code System: NDC",
+                "type": "XdLink",
+                "description": "The code system of a coded value, fixed: the National Drug Code (http://hl7.org/fhir/sid/ndc). FHIR Coding.system.",
+                "value": "http://example.org/resource"
+              },
+              {
+                "component_id": "sd8mz3gkz5fz0udjdzy3fz11",
+                "label": "Code Display Text",
+                "type": "XdString",
+                "description": "The human-readable display of a coded value, as recorded with the code (FHIR Coding.display).",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 500
+                }
+              },
+              {
+                "component_id": "opkc7r2jzzr3g7qbdty3qa2c",
+                "label": "Product Service ID (NDC)",
+                "type": "XdString",
+                "description": "The National Drug Code of the product dispensed (PROD_SRVC_ID), eleven digits.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 11
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "component_id": "u6vp5b222b9jcd63wovly6rj",
+        "label": "PROV Activity",
+        "type": "Cluster",
+        "description": "A PROV activity: what it was, when it ran, its status, and the entities, activities, agent and plan it relates to.",
+        "items": [
+          {
+            "component_id": "urbto5aks1vceh8evrhzziep",
+            "label": "Activity Description",
+            "type": "XdString",
+            "description": "A description of what the activity does and why.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "yfhcn4ujfgqko6zd1j0iodjz",
+            "label": "Activity Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV activity: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "xtl5i6u2xoz0f2eelyv5rmg0",
+            "label": "Activity Label",
+            "type": "XdString",
+            "description": "A human-readable label for a PROV activity.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ap28gmkpaudhgotuoug0ufzv",
+            "label": "Activity Location",
+            "type": "XdString",
+            "description": "Where the activity took place (prov:atLocation), as text.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "rroiv41j2gljpn25ivl25i02",
+            "label": "Activity Type",
+            "type": "XdString",
+            "description": "The kind of activity, in the vocabulary of the domain (prov:type).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ithawno454b9s0icatoz70kg",
+            "label": "Error Message",
+            "type": "XdString",
+            "description": "The error the activity reported, if it failed.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "y6gmgdstub2r1k1rm565awtk",
+            "label": "Had Plan Reference",
+            "type": "XdString",
+            "description": "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vutnulo7rwl7cjvmbj1adprz",
+            "label": "Used Entity Reference",
+            "type": "XdString",
+            "description": "An entity the activity used (prov:used). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "e81q10qaepnka2jia3apted1",
+            "label": "Was Associated With Reference",
+            "type": "XdString",
+            "description": "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vebq05x1azwstngz1fiuipxe",
+            "label": "Was Ended By Reference",
+            "type": "XdString",
+            "description": "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "xuup8sfy7ed8noq4ilzsdzql",
+            "label": "Was Informed By Reference",
+            "type": "XdString",
+            "description": "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "z6b6bm8vwva4qxaylwunz5im",
+            "label": "Was Started By Reference",
+            "type": "XdString",
+            "description": "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lt8gq0d1x5bdff7zrs7zz4ew",
+            "label": "Activity Status",
+            "type": "XdToken",
+            "description": "The state of an activity, from the Data Privacy Vocabulary activity status concepts.",
+            "value": "ActivityProposed",
+            "constraints": {
+              "enumerations": [
+                "ActivityProposed",
+                "ActivityPlanned",
+                "ActivityOngoing",
+                "ActivityHalted",
+                "ActivityCompleted",
+                "ActivityNotCompleted"
+              ]
+            }
+          },
+          {
+            "component_id": "fwffccxv8esthcgff02lf1z3",
+            "label": "Ended At",
+            "type": "XdTemporal",
+            "description": "When the activity ended (prov:endedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "jzo85vycye8l4vdshgrgpbm1",
+            "label": "Started At",
+            "type": "XdTemporal",
+            "description": "When the activity started (prov:startedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "s7h1g0a5mndprwfk38ypflwu",
+        "label": "PROV Agent",
+        "type": "Cluster",
+        "description": "A PROV agent: a person, organization or software agent, with its identity, contact and delegation.",
+        "items": [
+          {
+            "component_id": "g59d6kmh6yzt1o2ljjbwd1m1",
+            "label": "Acted On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lhttl1j5dijqwitqrsiwf3n2",
+            "label": "Agent Description",
+            "type": "XdString",
+            "description": "A description of the agent and its responsibilities.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "bvxa7u1gx89nrlyjl4l0x4rb",
+            "label": "Agent Email",
+            "type": "XdString",
+            "description": "The agent's email address (foaf:mbox).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "e2oitaxu8qmc3tmv354ytkz7",
+            "label": "Agent Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV agent: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "zgnshka17odaq1oroprf59uq",
+            "label": "Agent Name",
+            "type": "XdString",
+            "description": "The name of the agent (foaf:name).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "diazzuoyvp2ahyt34za2oct8",
+            "label": "Agent Organization Name",
+            "type": "XdString",
+            "description": "The organization the agent belongs to or is.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "z11a8fxljsa85hl9vya7oxds",
+            "label": "Software Name",
+            "type": "XdString",
+            "description": "The name of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "tyqb17v2attbuu35cvpd07vy",
+            "label": "Software Version",
+            "type": "XdString",
+            "description": "The version of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 60
+            }
+          },
+          {
+            "component_id": "qnu4571wlhiqe1w451vjqix2",
+            "label": "PROV Agent Type",
+            "type": "XdToken",
+            "description": "The kind of PROV agent: person, organization or software agent.",
+            "value": "SoftwareAgent",
+            "constraints": {
+              "enumerations": [
+                "Person",
+                "Organization",
+                "SoftwareAgent"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

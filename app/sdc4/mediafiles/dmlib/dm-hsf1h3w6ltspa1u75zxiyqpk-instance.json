@@ -1,0 +1,1118 @@
+{
+  "@context": "https://semanticdatacharter.com/ns/sdc4/",
+  "dm_id": "hsf1h3w6ltspa1u75zxiyqpk",
+  "dm_type": "dm-hsf1h3w6ltspa1u75zxiyqpk",
+  "metadata": {
+    "dm_language": "en-US",
+    "dm_label": "CMS Inpatient Claim 4.5.0",
+    "dm_encoding": "utf-8",
+    "instance_id": "y8asp6m26q6osk75wp4dzbhk",
+    "instance_version": "1.0",
+    "creation_timestamp": "2026-12-08T17:57:59.098936",
+    "current_state": ""
+  },
+  "data": {
+    "component_id": "htsxf7a66qajo58rukshgoed",
+    "label": "CMS Inpatient Claim Governed Record",
+    "type": "Cluster",
+    "description": "A CMS inpatient claim record. The governed record: the data cluster, the PROV activity and agent and the audit event from the ProvGov library by identifier. Members: CMS Inpatient Claim; prov-activity (Provgov); prov-agent (Provgov); audit-event (Provgov).",
+    "items": [
+      {
+        "component_id": "xdi5zn4v7qusx3sxuevhn0pz",
+        "label": "Audit Event",
+        "type": "Cluster",
+        "description": "A logged access or custody event as data: what was done, by whom, on what, with what outcome and for what purpose. The audit-only case of sdc5 issue 002; state-changing operations are workflow transitions.",
+        "items": [
+          {
+            "component_id": "lbz0n3t5ggbamot6ktib1vd0",
+            "label": "Audit Agent Reference",
+            "type": "XdString",
+            "description": "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "dl72d4nnlio02iw0arfyf8b8",
+            "label": "Audit Entity Reference",
+            "type": "XdString",
+            "description": "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "wajedlimje6qywslsmgjf7yu",
+            "label": "Audit Event Identifier",
+            "type": "XdString",
+            "description": "The identifier of the audit event.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "qu30uaogycv7p18tb58alubk",
+            "label": "Data Subject Reference",
+            "type": "XdString",
+            "description": "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lgam25khvx0jgajxrp2nc5mv",
+            "label": "On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "cdbzc0blnnj8q2bjxrk5zz5c",
+            "label": "System Identifier",
+            "type": "XdString",
+            "description": "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "eh0rrl3vu0lppj2gsx75bdz2",
+            "label": "System Location Name",
+            "type": "XdString",
+            "description": "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "o77vwg7rktjazt7tdxhx7juk",
+            "label": "Audit Event Action",
+            "type": "XdToken",
+            "description": "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.",
+            "value": "E",
+            "constraints": {
+              "enumerations": [
+                "C",
+                "R",
+                "U",
+                "D",
+                "E"
+              ]
+            }
+          },
+          {
+            "component_id": "orfh3fk40nv9ofmsosafgp1v",
+            "label": "Audit Event Outcome",
+            "type": "XdToken",
+            "description": "The result of an audited event (FHIR AuditEvent.outcome).",
+            "value": "4",
+            "constraints": {
+              "enumerations": [
+                "0",
+                "4",
+                "8",
+                "12"
+              ]
+            }
+          },
+          {
+            "component_id": "x5axon2x8uymw61i9npwjry9",
+            "label": "Confidentiality",
+            "type": "XdToken",
+            "description": "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.",
+            "value": "M",
+            "constraints": {
+              "enumerations": [
+                "U",
+                "L",
+                "M",
+                "N",
+                "R",
+                "V"
+              ]
+            }
+          },
+          {
+            "component_id": "z8khthbfgqvxxc6jkp6r9mdl",
+            "label": "Provenance Agent Type",
+            "type": "XdToken",
+            "description": "The functional role of an agent in an activity (FHIR Provenance.agent.type).",
+            "value": "transformer",
+            "constraints": {
+              "enumerations": [
+                "enterer",
+                "performer",
+                "author",
+                "editor",
+                "verifier",
+                "legal",
+                "attester",
+                "informant",
+                "custodian",
+                "transmitter",
+                "assembler",
+                "transformer",
+                "composer"
+              ]
+            }
+          },
+          {
+            "component_id": "q1dmrnj9tdcoxcvjd0348mpr",
+            "label": "Purpose of Use",
+            "type": "XdToken",
+            "description": "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.",
+            "value": "COC",
+            "constraints": {
+              "enumerations": [
+                "TREAT",
+                "ETREAT",
+                "COC",
+                "HPAYMT",
+                "HOPERAT",
+                "HRESCH",
+                "CLINTRCH",
+                "PUBHLTH",
+                "PATRQT",
+                "HLEGAL",
+                "HMARKT"
+              ]
+            }
+          },
+          {
+            "component_id": "xhwniq5a43lg0f3e8yu7bydv",
+            "label": "Audit Recorded At",
+            "type": "XdTemporal",
+            "description": "When the audit event was recorded (FHIR AuditEvent.recorded).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "rzccaxk0559dskqscu5ynem8",
+        "label": "CMS Inpatient Claim",
+        "type": "Cluster",
+        "description": "One DE-SynPUF inpatient claim (2008-2010): the beneficiary and claim identifiers, the stay as the FHIR encounter by identifier with admission and discharge dates, provider and physicians, the payment, per diem, deductible and coinsurance amounts, utilization days, the DRG, the admitting diagnosis, up to ten diagnoses, six procedures and ten HCPCS codes as ICD-9-CM and HCPCS coded values. Members: Beneficiary Code (DESYNPUF_ID); Claim ID (CLM_ID); Claim Line Segment (SEGMENT); encounter (FHIR); Provider Institution (PRVDR_NUM); Claim Payment Amount; Primary Payer Claim Paid Amount; Attending Physician NPI (AT_PHYSN_NPI); Operating Physician NPI (OP_PHYSN_NPI); Other Physician NPI (OT_PHYSN_NPI); Blood Deductible Liability Amount; Claim Admission Date (CLM_ADMSN_DT); Beneficiary Discharge Date (NCH_BENE_DSCHRG_DT); Claim Pass-Through Per Diem Amount; Inpatient Deductible Amount; Part A Coinsurance Liability Amount; Claim Utilization Day Count (CLM_UTLZTN_DAY_CNT); Diagnosis Related Group Code (CLM_DRG_CD); Admitting Diagnosis; Claim Diagnosis 1; Claim Diagnosis 2; Claim Diagnosis 3; Claim Diagnosis 4; Claim Diagnosis 5; Claim Diagnosis 6; Claim Diagnosis 7; Claim Diagnosis 8; Claim Diagnosis 9; Claim Diagnosis 10; Claim Procedure 1; Claim Procedure 2; Claim Procedure 3; Claim Procedure 4; Claim Procedure 5; Claim Procedure 6; Claim HCPCS 1; Claim HCPCS 2; Claim HCPCS 3; Claim HCPCS 4; Claim HCPCS 5; Claim HCPCS 6; Claim HCPCS 7; Claim HCPCS 8; Claim HCPCS 9; Claim HCPCS 10.",
+        "items": [
+          {
+            "component_id": "dx652edt7qc0lxhlvu4b3q58",
+            "label": "Attending Physician NPI (AT_PHYSN_NPI)",
+            "type": "XdString",
+            "description": "The attending physician's National Provider Identifier (AT_PHYSN_NPI).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 10
+            }
+          },
+          {
+            "component_id": "cv0s44l33guzv3n09j07q6hy",
+            "label": "Beneficiary Code (DESYNPUF_ID)",
+            "type": "XdString",
+            "description": "The synthetic beneficiary identifier every DE-SynPUF file carries (DESYNPUF_ID); not traceable to a real Medicare beneficiary.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 16
+            }
+          },
+          {
+            "component_id": "tf4hhpcg7wqblfoz2lo2a1ie",
+            "label": "Claim ID (CLM_ID)",
+            "type": "XdString",
+            "description": "The claim identifier (CLM_ID).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 20
+            }
+          },
+          {
+            "component_id": "nwbn409684ouy6mggsoku94p",
+            "label": "Diagnosis Related Group Code (CLM_DRG_CD)",
+            "type": "XdString",
+            "description": "The claim's diagnosis related group code (CLM_DRG_CD).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 3
+            }
+          },
+          {
+            "component_id": "wmn8dz8ha6t3ldib7j48rwmv",
+            "label": "Operating Physician NPI (OP_PHYSN_NPI)",
+            "type": "XdString",
+            "description": "The operating physician's National Provider Identifier (OP_PHYSN_NPI).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 10
+            }
+          },
+          {
+            "component_id": "vh4onxdh40zhnm2fkuj29vzs",
+            "label": "Other Physician NPI (OT_PHYSN_NPI)",
+            "type": "XdString",
+            "description": "The other physician's National Provider Identifier (OT_PHYSN_NPI).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 10
+            }
+          },
+          {
+            "component_id": "u3keram43sxp35miblz0k12y",
+            "label": "Provider Institution (PRVDR_NUM)",
+            "type": "XdString",
+            "description": "The provider institution number (PRVDR_NUM).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 10
+            }
+          },
+          {
+            "component_id": "qgn056hzktly4e4wz4u3jawp",
+            "label": "Claim Line Segment (SEGMENT)",
+            "type": "XdCount",
+            "description": "The claim line segment (SEGMENT).",
+            "value": 91,
+            "units": {
+              "label": "Items",
+              "value": "Default : Items"
+            }
+          },
+          {
+            "component_id": "wiba80q4udwjqa7vzxifc35l",
+            "label": "Claim Utilization Day Count (CLM_UTLZTN_DAY_CNT)",
+            "type": "XdCount",
+            "description": "The number of covered days on the claim (CLM_UTLZTN_DAY_CNT).",
+            "value": 75,
+            "units": {
+              "label": "Days",
+              "value": "FAIR Data Demo : Days"
+            }
+          },
+          {
+            "component_id": "lqavhohwwgkxc6llyjzkivx3",
+            "label": "Blood Deductible Liability Amount",
+            "type": "XdQuantity",
+            "description": "The beneficiary's blood deductible liability (NCH_BENE_BLOOD_DDCTBL_LBLTY_AM), in US dollars.",
+            "value": 53.7,
+            "magnitude": {
+              "value": 53.7
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "q0y061neknr8ude02a081hkz",
+            "label": "Claim Pass-Through Per Diem Amount",
+            "type": "XdQuantity",
+            "description": "The pass-through per diem amount (CLM_PASS_THRU_PER_DIEM_AMT), in US dollars.",
+            "value": 58.5,
+            "magnitude": {
+              "value": 58.5
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "nowhurcy54ezy3pbw1oka3tv",
+            "label": "Claim Payment Amount",
+            "type": "XdQuantity",
+            "description": "The amount Medicare paid on the claim (CLM_PMT_AMT), in US dollars.",
+            "value": 10.1,
+            "magnitude": {
+              "value": 10.1
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "rv25y9zry094zte37sutpra4",
+            "label": "Inpatient Deductible Amount",
+            "type": "XdQuantity",
+            "description": "The beneficiary's inpatient deductible (NCH_BENE_IP_DDCTBL_AMT), in US dollars.",
+            "value": 80.8,
+            "magnitude": {
+              "value": 80.8
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "v4pc839ibu1bp4q0wb0lyao2",
+            "label": "Part A Coinsurance Liability Amount",
+            "type": "XdQuantity",
+            "description": "The beneficiary's Part A coinsurance liability (NCH_BENE_PTA_COINSRNC_LBLTY_AM), in US dollars.",
+            "value": 60.6,
+            "magnitude": {
+              "value": 60.6
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "rtb97fey63ck7lrkzwyyzuu3",
+            "label": "Primary Payer Claim Paid Amount",
+            "type": "XdQuantity",
+            "description": "The amount a primary payer paid on the claim (NCH_PRMRY_PYR_CLM_PD_AMT), in US dollars.",
+            "value": 34.1,
+            "magnitude": {
+              "value": 34.1
+            },
+            "units": {
+              "label": "Currency",
+              "symbol": "%",
+              "system": "ISO"
+            }
+          },
+          {
+            "component_id": "irc328iyah4bc3p42i1y6gsi",
+            "label": "Beneficiary Discharge Date (NCH_BENE_DSCHRG_DT)",
+            "type": "XdTemporal",
+            "description": "The inpatient discharge date (NCH_BENE_DSCHRG_DT).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "y2fvwzscjurrb4nah7x28m6a",
+            "label": "Claim Admission Date (CLM_ADMSN_DT)",
+            "type": "XdTemporal",
+            "description": "The inpatient admission date (CLM_ADMSN_DT).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "ve5c1mmb1ul7ssecx167did9",
+            "label": "Admitting Diagnosis",
+            "type": "Cluster",
+            "description": "The admitting diagnosis (ADMTNG_ICD9_DGNS_CD) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": [
+              {
+                "component_id": "w9oqh0pafue0ltjusoezbfm2",
+                "label": "Diagnosis (ICD-9-CM)",
+                "type": "Cluster",
+                "description": "A diagnosis coded in ICD-9-CM: the code, its display text and the fixed code system (FHIR Coding). What the 2008-2010 claims carry; not mapped to ICD-10-CM. Members: Diagnosis Code (ICD-9-CM); code-display-text (FHIR); Code System: ICD-9-CM.",
+                "items": [
+                  {
+                    "component_id": "qdl35df54hlauu2mhwac6goe",
+                    "label": "Code System: ICD-9-CM",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: ICD-9-CM (http://hl7.org/fhir/sid/icd-9-cm). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "sd8mz3gkz5fz0udjdzy3fz11",
+                    "label": "Code Display Text",
+                    "type": "XdString",
+                    "description": "The human-readable display of a coded value, as recorded with the code (FHIR Coding.display).",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 500
+                    }
+                  },
+                  {
+                    "component_id": "bsf93pudesvbctt65kwevpj9",
+                    "label": "Diagnosis Code (ICD-9-CM)",
+                    "type": "XdString",
+                    "description": "An ICD-9-CM diagnosis code as recorded on a 2008-2010 Medicare claim, without the decimal point as CMS files carry it.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 5
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "gmugq828p0lbjyk7a9bvmta8",
+            "label": "Claim Diagnosis 1",
+            "type": "Cluster",
+            "description": "Diagnosis code 1 on the claim (ICD9_DGNS_CD_1) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "lorr0v6q604vos79pm0e22gg",
+            "label": "Claim Diagnosis 10",
+            "type": "Cluster",
+            "description": "Diagnosis code 10 on the claim (ICD9_DGNS_CD_10) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "f2qyrixb9s7rw8a4r2k53hl8",
+            "label": "Claim Diagnosis 2",
+            "type": "Cluster",
+            "description": "Diagnosis code 2 on the claim (ICD9_DGNS_CD_2) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "k916g25hbey5ykls3o59lvu0",
+            "label": "Claim Diagnosis 3",
+            "type": "Cluster",
+            "description": "Diagnosis code 3 on the claim (ICD9_DGNS_CD_3) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "l67dnu9zr0ad3j0yfe8wfhxr",
+            "label": "Claim Diagnosis 4",
+            "type": "Cluster",
+            "description": "Diagnosis code 4 on the claim (ICD9_DGNS_CD_4) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "jwb6gwwsu0xe284mxnwr9kml",
+            "label": "Claim Diagnosis 5",
+            "type": "Cluster",
+            "description": "Diagnosis code 5 on the claim (ICD9_DGNS_CD_5) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "ww4uwpaq0sxb1hwedjpt9qg4",
+            "label": "Claim Diagnosis 6",
+            "type": "Cluster",
+            "description": "Diagnosis code 6 on the claim (ICD9_DGNS_CD_6) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "glm36wb27s58239029guq9se",
+            "label": "Claim Diagnosis 7",
+            "type": "Cluster",
+            "description": "Diagnosis code 7 on the claim (ICD9_DGNS_CD_7) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "p1rebdr99ysf9fsvcjhdk7z2",
+            "label": "Claim Diagnosis 8",
+            "type": "Cluster",
+            "description": "Diagnosis code 8 on the claim (ICD9_DGNS_CD_8) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "ta6ta9f49iq8gah59oo9ij3n",
+            "label": "Claim Diagnosis 9",
+            "type": "Cluster",
+            "description": "Diagnosis code 9 on the claim (ICD9_DGNS_CD_9) as an ICD-9-CM coded value. Members: Diagnosis (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "tc0akdw1c8xt2gay12k2zhqw",
+            "label": "Claim HCPCS 1",
+            "type": "Cluster",
+            "description": "HCPCS code 1 on the claim (HCPCS_CD_1) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": [
+              {
+                "component_id": "k1oqegbfw39hh2cpohyuc9hz",
+                "label": "Procedure (HCPCS)",
+                "type": "Cluster",
+                "description": "A procedure or service coded in HCPCS: the code, its display text and the fixed code system (FHIR Coding). Members: HCPCS Code; code-display-text (FHIR); Code System: HCPCS.",
+                "items": [
+                  {
+                    "component_id": "u3euzufk7txuf1u20g0ca89l",
+                    "label": "Code System: HCPCS",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: HCPCS Level I (CPT) and Level II (http://www.ama-assn.org/go/cpt and https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "swow0r7n3fzm1e2k9i5vy76u",
+                    "label": "HCPCS Code",
+                    "type": "XdString",
+                    "description": "A HCPCS code as recorded on a Medicare claim line: five characters, CPT (Level I) or Level II.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 5
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "dft7cfv1i4br2tutsynubmv7",
+            "label": "Claim HCPCS 10",
+            "type": "Cluster",
+            "description": "HCPCS code 10 on the claim (HCPCS_CD_10) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "al0lsyg6oex5jhmuh8zvoi3a",
+            "label": "Claim HCPCS 2",
+            "type": "Cluster",
+            "description": "HCPCS code 2 on the claim (HCPCS_CD_2) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "yujhcx7b9f72ofdnwo8fo33b",
+            "label": "Claim HCPCS 3",
+            "type": "Cluster",
+            "description": "HCPCS code 3 on the claim (HCPCS_CD_3) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "oxq6127mb3td0p8wsbcq0ynh",
+            "label": "Claim HCPCS 4",
+            "type": "Cluster",
+            "description": "HCPCS code 4 on the claim (HCPCS_CD_4) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "k897axx4u6z6g7housniylh7",
+            "label": "Claim HCPCS 5",
+            "type": "Cluster",
+            "description": "HCPCS code 5 on the claim (HCPCS_CD_5) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "vh35r03gtaouh6oodaaecjtw",
+            "label": "Claim HCPCS 6",
+            "type": "Cluster",
+            "description": "HCPCS code 6 on the claim (HCPCS_CD_6) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "o5j2m2xmq44bjytyk1p51kss",
+            "label": "Claim HCPCS 7",
+            "type": "Cluster",
+            "description": "HCPCS code 7 on the claim (HCPCS_CD_7) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "ego5sah7axu9806lk08kvicb",
+            "label": "Claim HCPCS 8",
+            "type": "Cluster",
+            "description": "HCPCS code 8 on the claim (HCPCS_CD_8) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "qbyyhgtngcp34fuopnvt6ixj",
+            "label": "Claim HCPCS 9",
+            "type": "Cluster",
+            "description": "HCPCS code 9 on the claim (HCPCS_CD_9) as a coded value; the first ten of the file's forty-five line slots are carried. Members: Procedure (HCPCS).",
+            "items": []
+          },
+          {
+            "component_id": "hy94kjbrqs1axskj6k5zh8zw",
+            "label": "Claim Procedure 1",
+            "type": "Cluster",
+            "description": "Procedure code 1 on the claim (ICD9_PRCDR_CD_1) as an ICD-9-CM coded value. Members: Procedure (ICD-9-CM).",
+            "items": [
+              {
+                "component_id": "xibm67hd4aqqmg4z6vriyikt",
+                "label": "Procedure (ICD-9-CM)",
+                "type": "Cluster",
+                "description": "A procedure coded in ICD-9-CM volume 3: the code, its display text and the fixed code system (FHIR Coding). Members: Procedure Code (ICD-9-CM); code-display-text (FHIR); Code System: ICD-9-CM.",
+                "items": [
+                  {
+                    "component_id": "op6xx93chv1kx8xmqrm1o9o1",
+                    "label": "Procedure Code (ICD-9-CM)",
+                    "type": "XdString",
+                    "description": "An ICD-9-CM volume 3 procedure code as recorded on a Medicare inpatient claim, without the decimal point.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 4
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "vmeofuqfat4vqwgcqbhinuv1",
+            "label": "Claim Procedure 2",
+            "type": "Cluster",
+            "description": "Procedure code 2 on the claim (ICD9_PRCDR_CD_2) as an ICD-9-CM coded value. Members: Procedure (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "jhlfwy0zi649nfb2ldm50u4d",
+            "label": "Claim Procedure 3",
+            "type": "Cluster",
+            "description": "Procedure code 3 on the claim (ICD9_PRCDR_CD_3) as an ICD-9-CM coded value. Members: Procedure (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "n6b0aj4yf05yqgxg9okbj0vx",
+            "label": "Claim Procedure 4",
+            "type": "Cluster",
+            "description": "Procedure code 4 on the claim (ICD9_PRCDR_CD_4) as an ICD-9-CM coded value. Members: Procedure (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "h497fby25i88735xdm9zb827",
+            "label": "Claim Procedure 5",
+            "type": "Cluster",
+            "description": "Procedure code 5 on the claim (ICD9_PRCDR_CD_5) as an ICD-9-CM coded value. Members: Procedure (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "owgqz3bd7w8go5la4c203u9l",
+            "label": "Claim Procedure 6",
+            "type": "Cluster",
+            "description": "Procedure code 6 on the claim (ICD9_PRCDR_CD_6) as an ICD-9-CM coded value. Members: Procedure (ICD-9-CM).",
+            "items": []
+          },
+          {
+            "component_id": "t9ovbrxmg532wv7hi3epd6b7",
+            "label": "Encounter",
+            "type": "Cluster",
+            "description": "An interaction between a patient and healthcare providers: status, class, priority, reason, period, length and hospitalization.",
+            "items": [
+              {
+                "component_id": "ztoixcgq6p7iqcm4ueviwmv4",
+                "label": "Encounter Class",
+                "type": "XdToken",
+                "description": "The setting of the encounter (HL7 v3 ActEncounterCode). FHIR Encounter.class; ActCode, version 11.0.0.",
+                "value": "IMP",
+                "constraints": {
+                  "enumerations": [
+                    "AMB",
+                    "EMER",
+                    "FLD",
+                    "HH",
+                    "IMP",
+                    "ACUTE",
+                    "NONAC",
+                    "OBSENC",
+                    "PRENC",
+                    "SS",
+                    "VR"
+                  ]
+                }
+              },
+              {
+                "component_id": "r7876qa31zpfpzk7a966fuat",
+                "label": "Encounter Priority",
+                "type": "XdToken",
+                "description": "The urgency of the encounter (HL7 v3 ActPriority). FHIR Encounter.priority; ActPriority, version 5.0.0.",
+                "value": "EL",
+                "constraints": {
+                  "enumerations": [
+                    "A",
+                    "CR",
+                    "CS",
+                    "CSP",
+                    "CSR",
+                    "EL",
+                    "EM",
+                    "P",
+                    "PRN",
+                    "R",
+                    "RR",
+                    "S",
+                    "T",
+                    "UD",
+                    "UR"
+                  ]
+                }
+              },
+              {
+                "component_id": "urtvnis12g5m8a2avy55grgt",
+                "label": "Encounter Status",
+                "type": "XdToken",
+                "description": "The lifecycle state of the encounter. FHIR Encounter.status; EncounterStatus, version 4.0.1.",
+                "value": "entered-in-error",
+                "constraints": {
+                  "enumerations": [
+                    "planned",
+                    "arrived",
+                    "triaged",
+                    "in-progress",
+                    "onleave",
+                    "finished",
+                    "cancelled",
+                    "entered-in-error",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "gqb2y243tcs5hm5pcmtsc1gi",
+                "label": "Encounter Length",
+                "type": "XdQuantity",
+                "description": "How long the encounter lasted, in the Default time units. FHIR Encounter.length.",
+                "value": 19.9,
+                "magnitude": {
+                  "value": 19.9,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Time Units",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "y6x0lwgp7urogxie0izra2fp",
+                "label": "Encounter End",
+                "type": "XdTemporal",
+                "description": "When the encounter ended. FHIR Encounter.period.end.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "qoirmxcrfy6ewlpkjkx4skqq",
+                "label": "Encounter Start",
+                "type": "XdTemporal",
+                "description": "When the encounter started. FHIR Encounter.period.start.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "hlhkuvbssdhpbxmm717zhwln",
+                "label": "Encounter Reason (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The reason the encounter takes place. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Encounter.reasonCode.",
+                "items": [
+                  {
+                    "component_id": "q75pzzv36or6dxgjrrbvmun5",
+                    "label": "Code System: SNOMED CT",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: SNOMED CT (http://snomed.info/sct). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "uzmirzme40key7jn7uhdc96i",
+                    "label": "Encounter Reason Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the reason the encounter takes place. FHIR Encounter.reasonCode, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "f48p5zc8jvq1jbi7dgw6hxb7",
+                "label": "Hospitalization",
+                "type": "Cluster",
+                "description": "The admission and discharge facts of an inpatient encounter.",
+                "items": [
+                  {
+                    "component_id": "sa3198of9to2b5dtp9xerw3l",
+                    "label": "Admit Source",
+                    "type": "XdToken",
+                    "description": "Where the patient was admitted from. FHIR Encounter.hospitalization.admitSource; Admit source, version 4.0.1.",
+                    "value": "hosp-trans",
+                    "constraints": {
+                      "enumerations": [
+                        "hosp-trans",
+                        "emd",
+                        "outp",
+                        "born",
+                        "gp",
+                        "mp",
+                        "nursing",
+                        "psych",
+                        "rehab",
+                        "other"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "nm8yg8qx4qq13sqw8ai1hf78",
+                    "label": "Discharge Disposition",
+                    "type": "XdToken",
+                    "description": "Where the patient went on discharge. FHIR Encounter.hospitalization.dischargeDisposition; Discharge disposition, version 4.0.1.",
+                    "value": "psy",
+                    "constraints": {
+                      "enumerations": [
+                        "home",
+                        "alt-home",
+                        "other-hcf",
+                        "hosp",
+                        "long",
+                        "aadvice",
+                        "exp",
+                        "psy",
+                        "rehab",
+                        "snf",
+                        "oth"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "component_id": "u6vp5b222b9jcd63wovly6rj",
+        "label": "PROV Activity",
+        "type": "Cluster",
+        "description": "A PROV activity: what it was, when it ran, its status, and the entities, activities, agent and plan it relates to.",
+        "items": [
+          {
+            "component_id": "urbto5aks1vceh8evrhzziep",
+            "label": "Activity Description",
+            "type": "XdString",
+            "description": "A description of what the activity does and why.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "yfhcn4ujfgqko6zd1j0iodjz",
+            "label": "Activity Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV activity: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "xtl5i6u2xoz0f2eelyv5rmg0",
+            "label": "Activity Label",
+            "type": "XdString",
+            "description": "A human-readable label for a PROV activity.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ap28gmkpaudhgotuoug0ufzv",
+            "label": "Activity Location",
+            "type": "XdString",
+            "description": "Where the activity took place (prov:atLocation), as text.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "rroiv41j2gljpn25ivl25i02",
+            "label": "Activity Type",
+            "type": "XdString",
+            "description": "The kind of activity, in the vocabulary of the domain (prov:type).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ithawno454b9s0icatoz70kg",
+            "label": "Error Message",
+            "type": "XdString",
+            "description": "The error the activity reported, if it failed.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "y6gmgdstub2r1k1rm565awtk",
+            "label": "Had Plan Reference",
+            "type": "XdString",
+            "description": "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vutnulo7rwl7cjvmbj1adprz",
+            "label": "Used Entity Reference",
+            "type": "XdString",
+            "description": "An entity the activity used (prov:used). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "e81q10qaepnka2jia3apted1",
+            "label": "Was Associated With Reference",
+            "type": "XdString",
+            "description": "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vebq05x1azwstngz1fiuipxe",
+            "label": "Was Ended By Reference",
+            "type": "XdString",
+            "description": "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "xuup8sfy7ed8noq4ilzsdzql",
+            "label": "Was Informed By Reference",
+            "type": "XdString",
+            "description": "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "z6b6bm8vwva4qxaylwunz5im",
+            "label": "Was Started By Reference",
+            "type": "XdString",
+            "description": "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lt8gq0d1x5bdff7zrs7zz4ew",
+            "label": "Activity Status",
+            "type": "XdToken",
+            "description": "The state of an activity, from the Data Privacy Vocabulary activity status concepts.",
+            "value": "ActivityProposed",
+            "constraints": {
+              "enumerations": [
+                "ActivityProposed",
+                "ActivityPlanned",
+                "ActivityOngoing",
+                "ActivityHalted",
+                "ActivityCompleted",
+                "ActivityNotCompleted"
+              ]
+            }
+          },
+          {
+            "component_id": "fwffccxv8esthcgff02lf1z3",
+            "label": "Ended At",
+            "type": "XdTemporal",
+            "description": "When the activity ended (prov:endedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "jzo85vycye8l4vdshgrgpbm1",
+            "label": "Started At",
+            "type": "XdTemporal",
+            "description": "When the activity started (prov:startedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "s7h1g0a5mndprwfk38ypflwu",
+        "label": "PROV Agent",
+        "type": "Cluster",
+        "description": "A PROV agent: a person, organization or software agent, with its identity, contact and delegation.",
+        "items": [
+          {
+            "component_id": "g59d6kmh6yzt1o2ljjbwd1m1",
+            "label": "Acted On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lhttl1j5dijqwitqrsiwf3n2",
+            "label": "Agent Description",
+            "type": "XdString",
+            "description": "A description of the agent and its responsibilities.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "bvxa7u1gx89nrlyjl4l0x4rb",
+            "label": "Agent Email",
+            "type": "XdString",
+            "description": "The agent's email address (foaf:mbox).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "e2oitaxu8qmc3tmv354ytkz7",
+            "label": "Agent Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV agent: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "zgnshka17odaq1oroprf59uq",
+            "label": "Agent Name",
+            "type": "XdString",
+            "description": "The name of the agent (foaf:name).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "diazzuoyvp2ahyt34za2oct8",
+            "label": "Agent Organization Name",
+            "type": "XdString",
+            "description": "The organization the agent belongs to or is.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "z11a8fxljsa85hl9vya7oxds",
+            "label": "Software Name",
+            "type": "XdString",
+            "description": "The name of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "tyqb17v2attbuu35cvpd07vy",
+            "label": "Software Version",
+            "type": "XdString",
+            "description": "The version of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 60
+            }
+          },
+          {
+            "component_id": "qnu4571wlhiqe1w451vjqix2",
+            "label": "PROV Agent Type",
+            "type": "XdToken",
+            "description": "The kind of PROV agent: person, organization or software agent.",
+            "value": "Organization",
+            "constraints": {
+              "enumerations": [
+                "Person",
+                "Organization",
+                "SoftwareAgent"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

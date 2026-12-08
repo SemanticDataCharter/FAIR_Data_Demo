@@ -9,7 +9,7 @@ import time
 from cms_common import AGENCY, SUBJECT, Left, claim_values, sample_ids, usd
 from shared import Quantity, cms_date, import_dir, read_csv, record, write_record
 
-TITLE = "CMS Inpatient Claim"
+TITLE = "CMS Inpatient Claim 4.5.0"
 OUTPUT_DIR = import_dir("cms_inpatient_claim")
 
 

@@ -7,7 +7,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dc:   <http://purl.org/dc/elements/1.1/>
 SELECT ?component_label ?study ?value (COUNT(DISTINCT ?inst) AS ?records) (SAMPLE(?inst) AS ?inst_2)
 WHERE {
-  VALUES ?mc { sdc4:mc-gxzbm758mhdz51xd4bawlfhh sdc4:mc-u5tietya3u56hbz2kos06ai7 }
+  VALUES ?mc { sdc4:mc-z9rwcfn0e4esjq6nx1m50rh1 sdc4:mc-u5tietya3u56hbz2kos06ai7 }
   ?r rdf:reifies <<?mc ?vp ?value>> ; sdc4:inInstance ?inst ; sdc4:inDataModel ?dm ; rdfs:label ?component_label .
   ?dm dc:title ?study . FILTER(CONTAINS(?study, " "))
 }

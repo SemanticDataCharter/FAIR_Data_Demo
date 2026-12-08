@@ -15,8 +15,8 @@ for _name in sorted(os.listdir(DMLIB)):
     if _m:
         _s = Schema.for_dm(_m.group(1))
         MODELS[_s.label.get(_s.dm, _m.group(1))] = {"ct_id": _m.group(1)}
-NHANES = next(v["ct_id"] for k, v in MODELS.items() if k == "NHANES Participant")
-CLAIM = next(v["ct_id"] for k, v in MODELS.items() if k == "CMS Inpatient Claim")
+NHANES = next(v["ct_id"] for k, v in MODELS.items() if k.startswith("NHANES Participant"))
+CLAIM = next(v["ct_id"] for k, v in MODELS.items() if k.startswith("CMS Inpatient Claim"))
 
 
 def _schema(ct_id):
@@ -66,7 +66,8 @@ def _every_leaf(t: Template):
                           r"COR-(AL|BR|CE)0[1-3]-[0-9]{6}": "COR-AL01-000001", r"BIZ-[0-9]{6}": "BIZ-000001",
                           r"(AL|BR|CE)-0[1-3]-[0-9]{6}": "AL-01-000001", r".+@.+\..+": "a@b.co", r"\+?\d[\d\s\-\(\)]{6,18}": "+99-100-555-0000",
                           r"[0-9]{5,5}": "00001", r"[0-9]{6,18}": "123456", r"[A-Z0-9]{6,6}": "UN1234", r"[A-Z0-9]{3,3}": "COR", r"[A-Z]{2,2}": "CO",
-                          r"[0-9]{1,8}": "1234", r"[0-9]{1,3}": "12", r"[A-TV-Z][0-9][0-9AB](\.[0-9A-TV-Z]{1,4})?": "J11.1"}.get(pat.group(1).replace("&quot;", '"') if pat else None, "text")
+                          r"[0-9]{1,8}": "1234", r"[0-9]{1,3}": "12", r"[A-TV-Z][0-9][0-9AB](\.[0-9A-TV-Z]{1,4})?": "J11.1",
+                          r"[A-TV-Z][0-9][0-9AB][.][0-9A-TV-Z]{0,3}P": "I21.P"}.get(pat.group(1).replace("&quot;", '"') if pat else None, "text")
         elif base == "XdTemporalType":
             vals[path] = {"xdtemporal-datetime": "2025-03-12T09:00:00", "xdtemporal-date": "2025-03-12", "xdtemporal-year": "2025", "xdtemporal-year-month": "2025-03",
                           "xdtemporal-duration": "P3D", "xdtemporal-time": "09:00:00"}[s.temporal_kinds(path)[0]]
@@ -95,7 +96,7 @@ def _every_leaf(t: Template):
 
 
 @pytest.mark.parametrize("title", sorted(MODELS))
-def test_every_model_fills_every_leaf_and_validates_except_the_one_stated_absence(title):
+def test_every_model_fills_every_leaf_and_validates_with_the_one_stated_absence(title):
     ct = MODELS[title]["ct_id"]
     t = Template.for_dm(ct)
     vals, ev_path = _every_leaf(t)
@@ -105,8 +106,9 @@ def test_every_model_fills_every_leaf_and_validates_except_the_one_stated_absenc
                      audit={"system_id": "urn:cordova:system:x", "user": "Cordova System"}, attestation={"reason": "Test", "committer": "Registrar", "pending": False})
     assert "_PH_" not in xml
     errors = [str(e) for e in _schema(ct).iter_errors(xml)]
-    assert len(errors) == 1, (title, errors[:3])   # exactly the Exceptional Value in place of a required value: invalid on purpose
-    assert "-value" in errors[0], errors[0]
+    # 4.5.0: every model is published so an Exceptional Value can stand in place of a value (SDCStudio 4.24.0), so
+    # the stated absence is valid. Before 4.5.0 it was the one error, a required value missing.
+    assert errors == [], (title, errors[:3])
     assert "<ev-name>Asked but Unknown</ev-name>" in xml
     # without the absence, valid
     if t.schema.base_of(ev_path) in ("XdQuantityType", "XdCountType", "XdFloatType", "XdDoubleType"):

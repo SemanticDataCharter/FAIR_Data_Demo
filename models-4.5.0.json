@@ -1,0 +1,54 @@
+{
+ "audit": "kwokild192nq1h41g57hoqda",
+ "models": {
+  "BRFSS Respondent 4.5.0": {
+   "ct_id": "evrcleb8cgcwvt6x4hc1s769",
+   "was_revision_of": "avde43dotjjt10duhuvs4mo2",
+   "app": "brfss_respondent",
+   "study": "BRFSS",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  },
+  "CMS Beneficiary 4.5.0": {
+   "ct_id": "h5bxv1zp7498lkpe7l0n43dk",
+   "was_revision_of": "z5cw245lvxw7atrbgqukyvbh",
+   "app": "cms_beneficiary",
+   "study": "CMS",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  },
+  "CMS Inpatient Claim 4.5.0": {
+   "ct_id": "hsf1h3w6ltspa1u75zxiyqpk",
+   "was_revision_of": "ji1eccop92mlmikwq5gwp7cr",
+   "app": "cms_inpatient_claim",
+   "study": "CMS",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  },
+  "CMS Outpatient Claim 4.5.0": {
+   "ct_id": "zr1ocetljznrrn8cmc06t96g",
+   "was_revision_of": "mllwhe842wtnim4ms48qonio",
+   "app": "cms_outpatient_claim",
+   "study": "CMS",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  },
+  "CMS Prescription Drug Event 4.5.0": {
+   "ct_id": "ivxef4mw9zbocfvguzj3j7rw",
+   "was_revision_of": "nvemvhvdkctdlm9alwwgcay7",
+   "app": "cms_prescription_drug_event",
+   "study": "CMS",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  },
+  "NHANES Medication 4.5.0": {
+   "ct_id": "d2gn54secwgfuc02zjecjags",
+   "was_revision_of": "plc9gto1kzy244g1r2op257f",
+   "app": "nhanes_medication",
+   "study": "NHANES",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  },
+  "NHANES Participant 4.5.0": {
+   "ct_id": "iaffblv1bi8vnevlw001yxln",
+   "was_revision_of": "fafj69kdii37997sy7dpsz13",
+   "app": "nhanes_participant",
+   "study": "NHANES",
+   "revised_for": "4.5.0: published so an Exceptional Value can stand in place of any value (SDCStudio 4.24.0); every component the current publisher writes differently is a revision, with the clusters above it"
+  }
+ }
+}

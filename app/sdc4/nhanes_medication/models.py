@@ -26,7 +26,7 @@ class NhanesMedicationInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: plc9gto1kzy244g1r2op257f
+    DM CT_ID: d2gn54secwgfuc02zjecjags
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class NhanesMedicationInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'plc9gto1kzy244g1r2op257f'
+    DM_CT_ID = 'd2gn54secwgfuc02zjecjags'
     DM_LABEL = 'NhanesMedication'
 
     class Meta:
@@ -160,7 +160,8 @@ class NhanesMedicationInstance(models.Model):
         """
         Get a value from json_instance using dot notation path.
 
-        Example: instance.get_json_value('data.blood_pressure.systolic.value')
+        Example: instance.get_json_value('orderGovernedRecord.order.buyerCustomerParty.customerParty.party.organizationName.value')
+        (a component that may repeat is a list, indexed by position)
 
         Args:
             path: Dot-separated path to the value
@@ -173,7 +174,7 @@ class NhanesMedicationInstance(models.Model):
         value = self.json_instance
         try:
             for key in keys:
-                value = value[key]
+                value = value[int(key)] if isinstance(value, list) else value[key]
             return value
-        except (KeyError, TypeError):
+        except (KeyError, TypeError, IndexError, ValueError):
             return default

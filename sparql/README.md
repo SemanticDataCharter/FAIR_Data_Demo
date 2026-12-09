@@ -33,7 +33,7 @@ is `https://semanticdatacharter.com/ns/dm/v_<component ct_id>_<instance id>`.
 
 **Bind the component.** A triple term with the component unbound (`rdf:reifies <<?mc ?p ?v>>` with
 nothing else fixing `?mc`) makes the store scan every reifier; the same query with the component
-named (`<<sdc4:mc-n7pn5ctqo81v0v418hez5zv5 ?p ?v>>`, or a `VALUES ?mc` list placed before the
+named (`<<sdc4:mc-fwel10t0k8pnxnpvh0sc3fug ?p ?v>>`, or a `VALUES ?mc` list placed before the
 pattern) answers in a fraction of a second. When the component is not known in advance, read it
 from the reifier's IRI (`STRBEFORE(STRAFTER(STR(?r), "/dm/v_"), "_")`, as query 1 does) or address
 the reifier directly by building that IRI from the component and the record (as query 4 does for

@@ -1,0 +1,1369 @@
+{
+  "@context": "https://semanticdatacharter.com/ns/sdc4/",
+  "dm_id": "h5bxv1zp7498lkpe7l0n43dk",
+  "dm_type": "dm-h5bxv1zp7498lkpe7l0n43dk",
+  "metadata": {
+    "dm_language": "en-US",
+    "dm_label": "CMS Beneficiary 4.5.0",
+    "dm_encoding": "utf-8",
+    "instance_id": "tjalpsj5ecipu5whbj3q2swj",
+    "instance_version": "1.0",
+    "creation_timestamp": "2026-12-08T17:57:37.249068",
+    "current_state": ""
+  },
+  "data": {
+    "component_id": "ocrbpp93yl7sbnf6g6zeqvp5",
+    "label": "CMS Beneficiary Governed Record",
+    "type": "Cluster",
+    "description": "A CMS beneficiary summary record. The governed record: the data cluster, the PROV activity and agent and the audit event from the ProvGov library by identifier. Members: CMS Beneficiary; prov-activity (Provgov); prov-agent (Provgov); audit-event (Provgov).",
+    "items": [
+      {
+        "component_id": "xdi5zn4v7qusx3sxuevhn0pz",
+        "label": "Audit Event",
+        "type": "Cluster",
+        "description": "A logged access or custody event as data: what was done, by whom, on what, with what outcome and for what purpose. The audit-only case of sdc5 issue 002; state-changing operations are workflow transitions.",
+        "items": [
+          {
+            "component_id": "lbz0n3t5ggbamot6ktib1vd0",
+            "label": "Audit Agent Reference",
+            "type": "XdString",
+            "description": "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "dl72d4nnlio02iw0arfyf8b8",
+            "label": "Audit Entity Reference",
+            "type": "XdString",
+            "description": "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "wajedlimje6qywslsmgjf7yu",
+            "label": "Audit Event Identifier",
+            "type": "XdString",
+            "description": "The identifier of the audit event.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "qu30uaogycv7p18tb58alubk",
+            "label": "Data Subject Reference",
+            "type": "XdString",
+            "description": "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lgam25khvx0jgajxrp2nc5mv",
+            "label": "On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "cdbzc0blnnj8q2bjxrk5zz5c",
+            "label": "System Identifier",
+            "type": "XdString",
+            "description": "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "eh0rrl3vu0lppj2gsx75bdz2",
+            "label": "System Location Name",
+            "type": "XdString",
+            "description": "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "o77vwg7rktjazt7tdxhx7juk",
+            "label": "Audit Event Action",
+            "type": "XdToken",
+            "description": "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.",
+            "value": "C",
+            "constraints": {
+              "enumerations": [
+                "C",
+                "R",
+                "U",
+                "D",
+                "E"
+              ]
+            }
+          },
+          {
+            "component_id": "orfh3fk40nv9ofmsosafgp1v",
+            "label": "Audit Event Outcome",
+            "type": "XdToken",
+            "description": "The result of an audited event (FHIR AuditEvent.outcome).",
+            "value": "4",
+            "constraints": {
+              "enumerations": [
+                "0",
+                "4",
+                "8",
+                "12"
+              ]
+            }
+          },
+          {
+            "component_id": "x5axon2x8uymw61i9npwjry9",
+            "label": "Confidentiality",
+            "type": "XdToken",
+            "description": "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.",
+            "value": "V",
+            "constraints": {
+              "enumerations": [
+                "U",
+                "L",
+                "M",
+                "N",
+                "R",
+                "V"
+              ]
+            }
+          },
+          {
+            "component_id": "z8khthbfgqvxxc6jkp6r9mdl",
+            "label": "Provenance Agent Type",
+            "type": "XdToken",
+            "description": "The functional role of an agent in an activity (FHIR Provenance.agent.type).",
+            "value": "composer",
+            "constraints": {
+              "enumerations": [
+                "enterer",
+                "performer",
+                "author",
+                "editor",
+                "verifier",
+                "legal",
+                "attester",
+                "informant",
+                "custodian",
+                "transmitter",
+                "assembler",
+                "transformer",
+                "composer"
+              ]
+            }
+          },
+          {
+            "component_id": "q1dmrnj9tdcoxcvjd0348mpr",
+            "label": "Purpose of Use",
+            "type": "XdToken",
+            "description": "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.",
+            "value": "PUBHLTH",
+            "constraints": {
+              "enumerations": [
+                "TREAT",
+                "ETREAT",
+                "COC",
+                "HPAYMT",
+                "HOPERAT",
+                "HRESCH",
+                "CLINTRCH",
+                "PUBHLTH",
+                "PATRQT",
+                "HLEGAL",
+                "HMARKT"
+              ]
+            }
+          },
+          {
+            "component_id": "xhwniq5a43lg0f3e8yu7bydv",
+            "label": "Audit Recorded At",
+            "type": "XdTemporal",
+            "description": "When the audit event was recorded (FHIR AuditEvent.recorded).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "p2iho09of2yuygbq20b908tf",
+        "label": "CMS Beneficiary",
+        "type": "Cluster",
+        "description": "One DE-SynPUF beneficiary summary for the 2008 reference year: the beneficiary code, demographics, Medicare coverage, the eleven chronic condition indicators on a claims basis with the ESRD indicator, and the year's amounts. Members: Beneficiary Code (DESYNPUF_ID); CMS Beneficiary Demographics; CMS Medicare Coverage; Chronic Condition Indicators; End-Stage Renal Disease Indicator (BENE_ESRD_IND); CMS Annual Amounts.",
+        "items": [
+          {
+            "component_id": "cv0s44l33guzv3n09j07q6hy",
+            "label": "Beneficiary Code (DESYNPUF_ID)",
+            "type": "XdString",
+            "description": "The synthetic beneficiary identifier every DE-SynPUF file carries (DESYNPUF_ID); not traceable to a real Medicare beneficiary.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 16
+            }
+          },
+          {
+            "component_id": "ed5ms9nv7aykhbbqkrdevnu4",
+            "label": "End-Stage Renal Disease Indicator (BENE_ESRD_IND)",
+            "type": "XdToken",
+            "description": "Whether the beneficiary has end-stage renal disease (BENE_ESRD_IND).",
+            "value": "No",
+            "constraints": {
+              "enumerations": [
+                "Yes",
+                "No"
+              ]
+            }
+          },
+          {
+            "component_id": "a8b6olgnbmby673eslk9oz0v",
+            "label": "Chronic Condition Indicators",
+            "type": "Cluster",
+            "description": "The chronic conditions a study records for a person, one indicator per condition, with the basis on which the study established them. NHANES and BRFSS carry the ones their questionnaires ask; CMS carries the eleven its chronic conditions flags define; every study that carries an indicator carries the same component. Members: Condition Indicator Basis; Condition: Asthma; Condition: Arthritis; Condition: Congestive Heart Failure; Condition: Coronary Heart Disease; Condition: Angina; Condition: Heart Attack; Condition: Stroke; Condition: Emphysema; Condition: Chronic Bronchitis; Condition: COPD; Condition: Liver Condition; Condition: Thyroid Problem; Condition: Cancer; Condition: Skin Cancer; Condition: Depression; Condition: Kidney Disease; Condition: Diabetes; Condition: Alzheimer's Disease or Related Disorder; Condition: Osteoporosis; Condition: High Blood Pressure; Condition: High Cholesterol.",
+            "items": [
+              {
+                "component_id": "nto479q2wb1v88xgx5wrabq5",
+                "label": "Condition: Alzheimer's Disease or Related Disorder",
+                "type": "XdToken",
+                "description": "Whether the person has alzheimer's disease or related disorder (Alzheimer's Disease or Related Disorder, SNOMED CT 26929004), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by CMS SP_ALZHDMTA.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "j6yvuajlufg912b5yh0qlsap",
+                "label": "Condition: Angina",
+                "type": "XdToken",
+                "description": "Whether the person has angina (Angina, SNOMED CT 194828000), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160D.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "pz3hm1xw6934t1ypypmljvnw",
+                "label": "Condition: Arthritis",
+                "type": "XdToken",
+                "description": "Whether the person has arthritis (Arthritis, SNOMED CT 3723001), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160A, BRFSS HAVARTH4, CMS SP_RA_OA.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "qbjcujtims84q9neeh8561li",
+                "label": "Condition: Asthma",
+                "type": "XdToken",
+                "description": "Whether the person has asthma (Asthma, SNOMED CT 195967001), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ010, BRFSS ASTHMA3.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "inuyw1b44xj8oqwcv0xhrqow",
+                "label": "Condition: Cancer",
+                "type": "XdToken",
+                "description": "Whether the person has cancer (Cancer, SNOMED CT 363346000), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ220, BRFSS CHCOCNC1, CMS SP_CNCR.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "vdaoheqhq8e9jrx73r56rx3f",
+                "label": "Condition: Chronic Bronchitis",
+                "type": "XdToken",
+                "description": "Whether the person has chronic bronchitis (Chronic Bronchitis, SNOMED CT 63480004), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160K.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "o07iiqjgn8g0f7phjrsktkaw",
+                "label": "Condition: Congestive Heart Failure",
+                "type": "XdToken",
+                "description": "Whether the person has congestive heart failure (Congestive Heart Failure, SNOMED CT 42343007), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160B, CMS SP_CHF.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "wfjyxu8bnw2aggwtnhl805i8",
+                "label": "Condition: COPD",
+                "type": "XdToken",
+                "description": "Whether the person has copd (COPD, SNOMED CT 13645005), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160O, BRFSS CHCCOPD3, CMS SP_COPD.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "jmo8nz2e7f655nhlf5psynlc",
+                "label": "Condition: Coronary Heart Disease",
+                "type": "XdToken",
+                "description": "Whether the person has coronary heart disease (Coronary Heart Disease, SNOMED CT 53741008), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160C, BRFSS CVDCRHD4, CMS SP_ISCHMCHT.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "kq2x1sgy3wjwp5hbcucw2y5r",
+                "label": "Condition: Depression",
+                "type": "XdToken",
+                "description": "Whether the person has depression (Depression, SNOMED CT 35489007), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS ADDEPEV3, CMS SP_DEPRESSN.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "bq1848nkj1vztl5ej911rqqs",
+                "label": "Condition: Diabetes",
+                "type": "XdToken",
+                "description": "Whether the person has diabetes (Diabetes, SNOMED CT 73211009), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS DIABETE4, CMS SP_DIABETES.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "u70io4uc9cye55b6bgefa01t",
+                "label": "Condition: Emphysema",
+                "type": "XdToken",
+                "description": "Whether the person has emphysema (Emphysema, SNOMED CT 87433001), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160G.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "o93ekm0cj6z7d8tzu3ekcd0g",
+                "label": "Condition: Heart Attack",
+                "type": "XdToken",
+                "description": "Whether the person has heart attack (Heart Attack, SNOMED CT 22298006), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160E, BRFSS CVDINFR4.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "zqfomrayrkb176ridrwllplg",
+                "label": "Condition: High Blood Pressure",
+                "type": "XdToken",
+                "description": "Whether the person has high blood pressure (High Blood Pressure, SNOMED CT 38341003), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS BPHIGH6.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "gb85czzxxb20vxe2idzxcnt1",
+                "label": "Condition: High Cholesterol",
+                "type": "XdToken",
+                "description": "Whether the person has high cholesterol (High Cholesterol, SNOMED CT 13644009), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS TOLDHI3.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "t1xexhu8x793xjanwmrm56dq",
+                "label": "Condition Indicator Basis",
+                "type": "XdToken",
+                "description": "How a study established its chronic condition indicators: the person's report of what a health professional told them (NHANES, BRFSS) or the presence of qualifying diagnosis codes in claims (CMS). Stated once per record so the three studies compare on equal terms.",
+                "value": "Self-report of a professional diagnosis",
+                "constraints": {
+                  "enumerations": [
+                    "Self-report of a professional diagnosis",
+                    "Claims-based algorithm"
+                  ]
+                }
+              },
+              {
+                "component_id": "fec7opy5hdofd8a97mwcaxjj",
+                "label": "Condition: Kidney Disease",
+                "type": "XdToken",
+                "description": "Whether the person has kidney disease (Kidney Disease, SNOMED CT 709044004), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS CHCKDNY2, CMS SP_CHRNKIDN.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "lidib2jgemps6wh9ykln9wuq",
+                "label": "Condition: Liver Condition",
+                "type": "XdToken",
+                "description": "Whether the person has liver condition (Liver Condition, SNOMED CT 235856003), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160L.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "tned4ih6v3471mhs6j7fx5ey",
+                "label": "Condition: Osteoporosis",
+                "type": "XdToken",
+                "description": "Whether the person has osteoporosis (Osteoporosis, SNOMED CT 64859006), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by CMS SP_OSTEOPRS.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "ub3s17jv5dwkl2774jxzvjpd",
+                "label": "Condition: Skin Cancer",
+                "type": "XdToken",
+                "description": "Whether the person has skin cancer (Skin Cancer, SNOMED CT 372130007), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS CHCSCNC1.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "moqy6wwo2lailptfr29d4jgv",
+                "label": "Condition: Stroke",
+                "type": "XdToken",
+                "description": "Whether the person has stroke (Stroke, SNOMED CT 230690007), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160F, BRFSS CVDSTRK3, CMS SP_STRKETIA.",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "ixjb8fmwbvq7j7yzrs9eene9",
+                "label": "Condition: Thyroid Problem",
+                "type": "XdToken",
+                "description": "Whether the person has thyroid problem (Thyroid Problem, SNOMED CT 14304000), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160M.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "ipwxuqtmtfprijubw2bda4ya",
+            "label": "CMS Annual Amounts",
+            "type": "Cluster",
+            "description": "The year's Medicare reimbursement, beneficiary responsibility and primary payer reimbursement for inpatient, outpatient and carrier services. Members: Inpatient Annual Medicare Reimbursement; Inpatient Annual Beneficiary Responsibility; Inpatient Annual Primary Payer Reimbursement; Outpatient Annual Medicare Reimbursement; Outpatient Annual Beneficiary Responsibility; Outpatient Annual Primary Payer Reimbursement; Carrier Annual Medicare Reimbursement; Carrier Annual Beneficiary Responsibility; Carrier Annual Primary Payer Reimbursement.",
+            "items": [
+              {
+                "component_id": "zm1v2z0egoo6x26e5l47q4u9",
+                "label": "Carrier Annual Beneficiary Responsibility",
+                "type": "XdQuantity",
+                "description": "The beneficiary's responsibility for carrier services in the year (BENRES_CAR), in US dollars.",
+                "value": 55.6,
+                "magnitude": {
+                  "value": 55.6
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "rxnaf3gy1wllnf8jp54eyprr",
+                "label": "Carrier Annual Medicare Reimbursement",
+                "type": "XdQuantity",
+                "description": "Medicare reimbursement for carrier (physician and supplier) services in the year (MEDREIMB_CAR), in US dollars.",
+                "value": 57.3,
+                "magnitude": {
+                  "value": 57.3
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "jou0ojk3rspg4s3goueknuv7",
+                "label": "Carrier Annual Primary Payer Reimbursement",
+                "type": "XdQuantity",
+                "description": "Primary payer reimbursement for carrier services in the year (PPPYMT_CAR), in US dollars.",
+                "value": 41.9,
+                "magnitude": {
+                  "value": 41.9
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "m2tfnyktgsopbizr2lr65yl4",
+                "label": "Inpatient Annual Beneficiary Responsibility",
+                "type": "XdQuantity",
+                "description": "The beneficiary's responsibility for inpatient services in the year (BENRES_IP), in US dollars.",
+                "value": 85.8,
+                "magnitude": {
+                  "value": 85.8
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "x1tczjwqle02m786ut89cdlr",
+                "label": "Inpatient Annual Medicare Reimbursement",
+                "type": "XdQuantity",
+                "description": "Medicare reimbursement for inpatient services in the year (MEDREIMB_IP), in US dollars.",
+                "value": 31.6,
+                "magnitude": {
+                  "value": 31.6
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "jwlonv0u3p6sh9pgwtlg5e83",
+                "label": "Inpatient Annual Primary Payer Reimbursement",
+                "type": "XdQuantity",
+                "description": "Primary payer reimbursement for inpatient services in the year (PPPYMT_IP), in US dollars.",
+                "value": 34.1,
+                "magnitude": {
+                  "value": 34.1
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "n5fqj9dzpov19o6lkyyvgfvf",
+                "label": "Outpatient Annual Beneficiary Responsibility",
+                "type": "XdQuantity",
+                "description": "The beneficiary's responsibility for outpatient services in the year (BENRES_OP), in US dollars.",
+                "value": 40.0,
+                "magnitude": {
+                  "value": 40.0
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "nctjby6hp8s18xcutduqci1c",
+                "label": "Outpatient Annual Medicare Reimbursement",
+                "type": "XdQuantity",
+                "description": "Medicare reimbursement for outpatient services in the year (MEDREIMB_OP), in US dollars.",
+                "value": 45.6,
+                "magnitude": {
+                  "value": 45.6
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "m6ofvvui5tmj7fbomhexl93m",
+                "label": "Outpatient Annual Primary Payer Reimbursement",
+                "type": "XdQuantity",
+                "description": "Primary payer reimbursement for outpatient services in the year (PPPYMT_OP), in US dollars.",
+                "value": 8.1,
+                "magnitude": {
+                  "value": 8.1
+                },
+                "units": {
+                  "label": "Currency",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "d1hy8mzjdk5h74mf8pb7csuq",
+            "label": "CMS Beneficiary Demographics",
+            "type": "Cluster",
+            "description": "The beneficiary's demographics: the Default date of birth and administrative gender with the CMS sex code, the FHIR patient's deceased indicator and date by identifier, race as the NIH CDE and as CMS codes it, and the state and county of the mailing address. Members: date-of-birth (Default); administrative-gender (Default); Sex (BENE_SEX_IDENT_CD); deceased-indicator (FHIR); deceased-date (FHIR); Race/Ethnicity Self-Identification (NIH CDE); Race (BENE_RACE_CD); State Code (SP_STATE_CODE); County Code (BENE_COUNTY_CD).",
+            "items": [
+              {
+                "component_id": "fnr5q1tfq42ez9jia9dqueho",
+                "label": "Deceased Indicator",
+                "type": "XdBoolean",
+                "description": "Whether the patient is deceased. FHIR Patient.deceasedBoolean.",
+                "value": true,
+                "constraints": {
+                  "true_values": [
+                    "true"
+                  ],
+                  "false_values": [
+                    "false"
+                  ]
+                }
+              },
+              {
+                "component_id": "dg8xbe3m0jjg7q20ok4nza6o",
+                "label": "County Code (BENE_COUNTY_CD)",
+                "type": "XdString",
+                "description": "The SSA county code of the beneficiary's mailing address (BENE_COUNTY_CD).",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 3
+                }
+              },
+              {
+                "component_id": "mxpkezn21rjj7xgzduroqaux",
+                "label": "State Code (SP_STATE_CODE)",
+                "type": "XdString",
+                "description": "The SSA state code of the beneficiary's mailing address (SP_STATE_CODE).",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 2
+                }
+              },
+              {
+                "component_id": "lasx9q9q5wgyvtnwtzjth55m",
+                "label": "Race/Ethnicity Self-Identification",
+                "type": "XdToken",
+                "description": "A textual description of a person's race. C17049 |The ethnicity of a person. C16564 | An individual's perspective or subjective interpretation of an event or information. C74528 Question text: Please select the racial/ethnic category or categories with which you most closely identify. Select all that apply. NIH CDE Repository, steward NIMHD, tinyId LakF0YkywC, NIH endorsed.",
+                "value": "Native Hawaiian or Other Pacific Islander",
+                "constraints": {
+                  "enumerations": [
+                    "American Indian or Alaska Native",
+                    "Asian or Asian American",
+                    "Black or African American",
+                    "Hispanic, Latino, or Spanish",
+                    "Native Hawaiian or Other Pacific Islander",
+                    "Middle Eastern or North African",
+                    "White"
+                  ]
+                }
+              },
+              {
+                "component_id": "e7pu3xdewldotx0elwffng3n",
+                "label": "Race (BENE_RACE_CD)",
+                "type": "XdToken",
+                "description": "The beneficiary's race as CMS codes it (BENE_RACE_CD). Kept beside the NIH CDE Race/Ethnicity Self-Identification it is mapped to; Others has no CDE value.",
+                "value": "White",
+                "constraints": {
+                  "enumerations": [
+                    "White",
+                    "Black",
+                    "Others",
+                    "Hispanic"
+                  ]
+                }
+              },
+              {
+                "component_id": "zfeozgc9e6q6mvfa2pcvjtv8",
+                "label": "Sex (BENE_SEX_IDENT_CD)",
+                "type": "XdToken",
+                "description": "The beneficiary's sex as CMS codes it (BENE_SEX_IDENT_CD). Kept beside the Default administrative gender it is mapped to.",
+                "value": "Female",
+                "constraints": {
+                  "enumerations": [
+                    "Male",
+                    "Female"
+                  ]
+                }
+              },
+              {
+                "component_id": "z9rwcfn0e4esjq6nx1m50rh1",
+                "label": "Administrative Gender",
+                "type": "XdToken",
+                "description": "The gender a person is recorded as for administrative purposes. Not clinical or biological sex; see Sex (Recorded).",
+                "value": "unknown",
+                "constraints": {
+                  "enumerations": [
+                    "male",
+                    "female",
+                    "other",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "k2e7h4ow5fktt3qgok0temn1",
+                "label": "Deceased Date",
+                "type": "XdTemporal",
+                "description": "The date and time of death. FHIR Patient.deceasedDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "r4mbb5xawenvjobtz3f7fh09",
+                "label": "Date of Birth",
+                "type": "XdTemporal",
+                "description": "The date a person was born.",
+                "value": "2024-01-01T00:00:00"
+              }
+            ]
+          },
+          {
+            "component_id": "z57dzkoac4pigiwayz5pgadk",
+            "label": "CMS Medicare Coverage",
+            "type": "Cluster",
+            "description": "The beneficiary's Medicare coverage in the reference year: the FHIR insurance coverage by identifier (Medicare as the coverage type), and the months of Part A, Part B, HMO and Part D coverage. Members: insurance-coverage (FHIR); Hospital Insurance (Part A) Coverage Months; Supplementary Medical Insurance (Part B) Coverage Months; HMO Coverage Months; Part D Plan Coverage Months.",
+            "items": [
+              {
+                "component_id": "he3pja7cpfolwyweoxa7iwsb",
+                "label": "HMO Coverage Months",
+                "type": "XdCount",
+                "description": "Total months of HMO coverage in the reference year (BENE_HMO_CVRAGE_TOT_MONS).",
+                "value": 46,
+                "units": {
+                  "label": "Months",
+                  "value": "FAIR Data Demo : Months"
+                }
+              },
+              {
+                "component_id": "nm4ywf7rebho1ri3ssupqiq7",
+                "label": "Hospital Insurance (Part A) Coverage Months",
+                "type": "XdCount",
+                "description": "Total months of Part A coverage in the reference year (BENE_HI_CVRAGE_TOT_MONS).",
+                "value": 41,
+                "units": {
+                  "label": "Months",
+                  "value": "FAIR Data Demo : Months"
+                }
+              },
+              {
+                "component_id": "dg40qw2vhs3jwlth4yfn10he",
+                "label": "Part D Plan Coverage Months",
+                "type": "XdCount",
+                "description": "Total months of Part D plan coverage in the reference year (PLAN_CVRG_MOS_NUM).",
+                "value": 40,
+                "units": {
+                  "label": "Months",
+                  "value": "FAIR Data Demo : Months"
+                }
+              },
+              {
+                "component_id": "xn0a4onjawg8otsv5u0spkh4",
+                "label": "Supplementary Medical Insurance (Part B) Coverage Months",
+                "type": "XdCount",
+                "description": "Total months of Part B coverage in the reference year (BENE_SMI_CVRAGE_TOT_MONS).",
+                "value": 71,
+                "units": {
+                  "label": "Months",
+                  "value": "FAIR Data Demo : Months"
+                }
+              },
+              {
+                "component_id": "vchyq4yroutv0kgg2q0dsasr",
+                "label": "Insurance Coverage",
+                "type": "Cluster",
+                "description": "An insurance coverage: status, type, subscriber relationship, member and dependent identifiers, network, order, period, subrogation, classes and cost sharing.",
+                "items": [
+                  {
+                    "component_id": "zc3g4e4kjtzehn3kkffkeu29",
+                    "label": "Subrogation Indicator",
+                    "type": "XdBoolean",
+                    "description": "Whether the insurer may recover costs from a third party. FHIR Coverage.subrogation.",
+                    "value": true,
+                    "constraints": {
+                      "true_values": [
+                        "true"
+                      ],
+                      "false_values": [
+                        "false"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "vm3npwv9rn361u1qjnmi8cc8",
+                    "label": "Dependent Sequence",
+                    "type": "XdString",
+                    "description": "The dependent number on the policy. FHIR Coverage.dependent.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 16
+                    }
+                  },
+                  {
+                    "component_id": "lq1lrwqi4eiq5os40wxlkopd",
+                    "label": "Member ID",
+                    "type": "XdString",
+                    "description": "The member or subscriber identifier. FHIR Coverage.subscriberId.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 64
+                    }
+                  },
+                  {
+                    "component_id": "vr3wsrqgci3wnb7fu98rtp7i",
+                    "label": "Plan Network",
+                    "type": "XdString",
+                    "description": "The insurer network. FHIR Coverage.network.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 255
+                    }
+                  },
+                  {
+                    "component_id": "tygxo0y9neog46pvtqi2mqfm",
+                    "label": "Coverage Status",
+                    "type": "XdToken",
+                    "description": "The state of the coverage. FHIR Coverage.status; Financial Resource Status Codes, version 4.0.1.",
+                    "value": "draft",
+                    "constraints": {
+                      "enumerations": [
+                        "active",
+                        "cancelled",
+                        "draft",
+                        "entered-in-error"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "qdn6vx9dt2n0emx9f0756sep",
+                    "label": "Coverage Type",
+                    "type": "XdToken",
+                    "description": "The kind of coverage (HL7 v3 ActCoverageTypeCode). FHIR Coverage.type; ActCode, version 11.0.0.",
+                    "value": "COL",
+                    "constraints": {
+                      "enumerations": [
+                        "EHCPOL",
+                        "HSAPOL",
+                        "AUTOPOL",
+                        "COL",
+                        "UNINSMOT",
+                        "PUBLICPOL",
+                        "DENTPRG",
+                        "DISEASEPRG",
+                        "CANPRG",
+                        "ENDRENAL",
+                        "HIVAIDS",
+                        "MANDPOL",
+                        "MENTPRG",
+                        "SAFNET",
+                        "SUBPRG",
+                        "SUBSIDIZ",
+                        "SUBSIDMC",
+                        "SUBSUPP",
+                        "WCBPOL",
+                        "DENTAL",
+                        "DISEASE",
+                        "DRUGPOL",
+                        "HIP",
+                        "LTC",
+                        "MCPOL",
+                        "POS",
+                        "HMO",
+                        "PPO",
+                        "MENTPOL",
+                        "SUBPOL",
+                        "VISPOL",
+                        "DIS",
+                        "EWB",
+                        "FLEXP",
+                        "LIFE",
+                        "ANNU",
+                        "TLIFE",
+                        "ULIFE",
+                        "PNC",
+                        "REI",
+                        "SURPL",
+                        "UMBRL",
+                        "CHAR",
+                        "CRIME",
+                        "EAP",
+                        "GOVEMP",
+                        "HIRISK",
+                        "IND",
+                        "MILITARY",
+                        "RETIRE",
+                        "SOCIAL",
+                        "VET"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "ezc9l1gizxcfj61yvh7hb9yi",
+                    "label": "Subscriber Relationship",
+                    "type": "XdToken",
+                    "description": "The beneficiary's relationship to the subscriber. FHIR Coverage.relationship; SubscriberPolicyholder Relationship Codes, version 4.0.1.",
+                    "value": "self",
+                    "constraints": {
+                      "enumerations": [
+                        "child",
+                        "parent",
+                        "spouse",
+                        "common",
+                        "other",
+                        "self",
+                        "injured"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "dfytnz05887f972m8gu3thww",
+                    "label": "Coverage Order",
+                    "type": "XdCount",
+                    "description": "The order of the coverage: 1 primary, 2 secondary. FHIR Coverage.order.",
+                    "value": 54,
+                    "units": {
+                      "label": "Items",
+                      "value": "Default : Items"
+                    }
+                  },
+                  {
+                    "component_id": "d1jj8yozi2yhq6mx7vcf466x",
+                    "label": "Coverage Period End",
+                    "type": "XdTemporal",
+                    "description": "When the coverage ends. FHIR Coverage.period.end.",
+                    "value": "2024-01-01T00:00:00"
+                  },
+                  {
+                    "component_id": "ys1rdjbcojxvki5y1u9pgzo6",
+                    "label": "Coverage Period Start",
+                    "type": "XdTemporal",
+                    "description": "When the coverage takes effect. FHIR Coverage.period.start.",
+                    "value": "2024-01-01T00:00:00"
+                  },
+                  {
+                    "component_id": "bvnr409k9i7ctqbybx1278fu",
+                    "label": "Cost Sharing",
+                    "type": "Cluster",
+                    "description": "A cost the beneficiary bears: type and amount.",
+                    "items": [
+                      {
+                        "component_id": "z18ummjkqe9pbbw54eh2d87v",
+                        "label": "Copay Type",
+                        "type": "XdToken",
+                        "description": "The kind of cost sharing. FHIR Coverage.costToBeneficiary.type; Coverage Copay Type Codes, version 4.0.1.",
+                        "value": "inpthosp",
+                        "constraints": {
+                          "enumerations": [
+                            "gpvisit",
+                            "spvisit",
+                            "emergency",
+                            "inpthosp",
+                            "televisit",
+                            "urgentcare",
+                            "copaypct",
+                            "copay",
+                            "deductible",
+                            "maxoutofpocket"
+                          ]
+                        }
+                      },
+                      {
+                        "component_id": "va7k0k7f1ss5d8w5pvi8in5r",
+                        "label": "Copay Amount",
+                        "type": "XdQuantity",
+                        "description": "The amount of the cost sharing, in the Default currency units. FHIR Coverage.costToBeneficiary.valueMoney.",
+                        "value": 6.7,
+                        "magnitude": {
+                          "value": 6.7,
+                          "min_inclusive": 0.0
+                        },
+                        "units": {
+                          "label": "Currency",
+                          "symbol": "%",
+                          "system": "ISO"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component_id": "pp0pmnrvf6d8v4m7fpxjtocq",
+                    "label": "Coverage Class",
+                    "type": "Cluster",
+                    "description": "A classification of the coverage: type, name and value.",
+                    "items": [
+                      {
+                        "component_id": "b525gs1caqlr0cbygxlryonv",
+                        "label": "Coverage Class Name",
+                        "type": "XdString",
+                        "description": "The name of the class. FHIR Coverage.class.name.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 255
+                        }
+                      },
+                      {
+                        "component_id": "pkg6wrjaufc79z5t70pow2oy",
+                        "label": "Coverage Class Value",
+                        "type": "XdString",
+                        "description": "The value of the class, such as a group or plan number. FHIR Coverage.class.value.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 64
+                        }
+                      },
+                      {
+                        "component_id": "ojt9qe49p3uwas3vkl1bwvu3",
+                        "label": "Coverage Class Type",
+                        "type": "XdToken",
+                        "description": "The kind of class. FHIR Coverage.class.type; Coverage Class Codes, version 4.0.1.",
+                        "value": "rxbin",
+                        "constraints": {
+                          "enumerations": [
+                            "group",
+                            "subgroup",
+                            "plan",
+                            "subplan",
+                            "class",
+                            "subclass",
+                            "sequence",
+                            "rxbin",
+                            "rxpcn",
+                            "rxid",
+                            "rxgroup"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "component_id": "u6vp5b222b9jcd63wovly6rj",
+        "label": "PROV Activity",
+        "type": "Cluster",
+        "description": "A PROV activity: what it was, when it ran, its status, and the entities, activities, agent and plan it relates to.",
+        "items": [
+          {
+            "component_id": "urbto5aks1vceh8evrhzziep",
+            "label": "Activity Description",
+            "type": "XdString",
+            "description": "A description of what the activity does and why.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "yfhcn4ujfgqko6zd1j0iodjz",
+            "label": "Activity Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV activity: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "xtl5i6u2xoz0f2eelyv5rmg0",
+            "label": "Activity Label",
+            "type": "XdString",
+            "description": "A human-readable label for a PROV activity.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ap28gmkpaudhgotuoug0ufzv",
+            "label": "Activity Location",
+            "type": "XdString",
+            "description": "Where the activity took place (prov:atLocation), as text.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "rroiv41j2gljpn25ivl25i02",
+            "label": "Activity Type",
+            "type": "XdString",
+            "description": "The kind of activity, in the vocabulary of the domain (prov:type).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ithawno454b9s0icatoz70kg",
+            "label": "Error Message",
+            "type": "XdString",
+            "description": "The error the activity reported, if it failed.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "y6gmgdstub2r1k1rm565awtk",
+            "label": "Had Plan Reference",
+            "type": "XdString",
+            "description": "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vutnulo7rwl7cjvmbj1adprz",
+            "label": "Used Entity Reference",
+            "type": "XdString",
+            "description": "An entity the activity used (prov:used). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "e81q10qaepnka2jia3apted1",
+            "label": "Was Associated With Reference",
+            "type": "XdString",
+            "description": "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vebq05x1azwstngz1fiuipxe",
+            "label": "Was Ended By Reference",
+            "type": "XdString",
+            "description": "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "xuup8sfy7ed8noq4ilzsdzql",
+            "label": "Was Informed By Reference",
+            "type": "XdString",
+            "description": "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "z6b6bm8vwva4qxaylwunz5im",
+            "label": "Was Started By Reference",
+            "type": "XdString",
+            "description": "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lt8gq0d1x5bdff7zrs7zz4ew",
+            "label": "Activity Status",
+            "type": "XdToken",
+            "description": "The state of an activity, from the Data Privacy Vocabulary activity status concepts.",
+            "value": "ActivityProposed",
+            "constraints": {
+              "enumerations": [
+                "ActivityProposed",
+                "ActivityPlanned",
+                "ActivityOngoing",
+                "ActivityHalted",
+                "ActivityCompleted",
+                "ActivityNotCompleted"
+              ]
+            }
+          },
+          {
+            "component_id": "fwffccxv8esthcgff02lf1z3",
+            "label": "Ended At",
+            "type": "XdTemporal",
+            "description": "When the activity ended (prov:endedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "jzo85vycye8l4vdshgrgpbm1",
+            "label": "Started At",
+            "type": "XdTemporal",
+            "description": "When the activity started (prov:startedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "s7h1g0a5mndprwfk38ypflwu",
+        "label": "PROV Agent",
+        "type": "Cluster",
+        "description": "A PROV agent: a person, organization or software agent, with its identity, contact and delegation.",
+        "items": [
+          {
+            "component_id": "g59d6kmh6yzt1o2ljjbwd1m1",
+            "label": "Acted On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lhttl1j5dijqwitqrsiwf3n2",
+            "label": "Agent Description",
+            "type": "XdString",
+            "description": "A description of the agent and its responsibilities.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "bvxa7u1gx89nrlyjl4l0x4rb",
+            "label": "Agent Email",
+            "type": "XdString",
+            "description": "The agent's email address (foaf:mbox).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "e2oitaxu8qmc3tmv354ytkz7",
+            "label": "Agent Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV agent: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "zgnshka17odaq1oroprf59uq",
+            "label": "Agent Name",
+            "type": "XdString",
+            "description": "The name of the agent (foaf:name).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "diazzuoyvp2ahyt34za2oct8",
+            "label": "Agent Organization Name",
+            "type": "XdString",
+            "description": "The organization the agent belongs to or is.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "z11a8fxljsa85hl9vya7oxds",
+            "label": "Software Name",
+            "type": "XdString",
+            "description": "The name of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "tyqb17v2attbuu35cvpd07vy",
+            "label": "Software Version",
+            "type": "XdString",
+            "description": "The version of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 60
+            }
+          },
+          {
+            "component_id": "qnu4571wlhiqe1w451vjqix2",
+            "label": "PROV Agent Type",
+            "type": "XdToken",
+            "description": "The kind of PROV agent: person, organization or software agent.",
+            "value": "Organization",
+            "constraints": {
+              "enumerations": [
+                "Person",
+                "Organization",
+                "SoftwareAgent"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

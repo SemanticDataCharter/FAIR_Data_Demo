@@ -2,7 +2,24 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
-## Unreleased
+## 4.5.0 (2026-12-08)
+
+**Every value can be stated absent.** SDCStudio 4.24.0 publishes a value so that an Exceptional Value can stand in
+its place; 4.3.0 revised the answers that can be refused or not known, and this release revises every other component
+the demo's seven models compose that the current publisher writes differently: 202 components, the 83 clusters above
+them, one audit and all seven models (293 revisions), published by SDCStudio 4.30.15's `revise_models` in publish
+order. The previous versions stay published and resolvable, retired with the reason naming their revision.
+`models-4.5.0.json` records every model and the one it revises.
+
+- **BRFSS Respondent 4.5.0** (`evrcleb8cgcwvt6x4hc1s769`), **CMS Beneficiary 4.5.0** (`h5bxv1zp7498lkpe7l0n43dk`),
+  **CMS Inpatient Claim 4.5.0** (`hsf1h3w6ltspa1u75zxiyqpk`), **CMS Outpatient Claim 4.5.0**
+  (`zr1ocetljznrrn8cmc06t96g`), **CMS Prescription Drug Event 4.5.0** (`ivxef4mw9zbocfvguzj3j7rw`), **NHANES Medication
+  4.5.0** (`d2gn54secwgfuc02zjecjags`) and **NHANES Participant 4.5.0** (`iaffblv1bi8vnevlw001yxln`).
+- The seven packages and apps are rebuilt; each app takes its regenerated model, field mapping, wizard settings and
+  instance skeleton, and keeps the demo's loader and RDF extraction, so the saved SPARQL queries read the same shapes.
+  The queries, the entity graph and the generators name the new components.
+- The engine test now asserts that a record stating an absence in place of a required value is valid; before 4.5.0
+  that was its one expected error. It also runs again: it had looked models up by titles 4.3.x no longer carried.
 
 **The record counts say 84,486 everywhere.** 4.3.0 added 134 NHANES Medication records (a medicine whose name is
 unknown, refused or not known is a record with an Exceptional Value), but the README's load table and dashboard

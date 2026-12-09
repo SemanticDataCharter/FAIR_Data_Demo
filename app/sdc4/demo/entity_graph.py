@@ -36,13 +36,13 @@ RECORD_VAR = re.compile(r'inst(_\d+)?')
 #: the join across studies is not a shared value but a shared component (below).
 JOIN_KEYS: Dict[str, Dict[str, str]] = {
     'nhanes-participant': {
-        'uto4zszvpicva38wx77knz5y': 'Respondent Sequence Number (SEQN)',
+        'f0rsytc7qo3amp4fg4mkiv09': 'Respondent Sequence Number (SEQN)',
     },
     'brfss-respondent': {
-        'pflduyrah1tnmmsjrwfvi121': 'Annual Sequence Number (SEQNO)',
+        'uhs8bfwfz520f7s0pe336urj': 'Annual Sequence Number (SEQNO)',
     },
     'cms-beneficiary': {
-        'zshx6rx7ca1j00eda9kxyh6h': 'Beneficiary Code (DESYNPUF_ID)',
+        'cv0s44l33guzv3n09j07q6hy': 'Beneficiary Code (DESYNPUF_ID)',
     },
 }
 
@@ -51,17 +51,17 @@ JOIN_KEYS: Dict[str, Dict[str, str]] = {
 #: component, an edge from every record that carries it, labelled with the record's
 #: value. That is the claim of this demonstration drawn as a thing on the screen.
 SHARED_COMPONENTS: Dict[str, str] = {
-    'n7pn5ctqo81v0v418hez5zv5': 'Smoking Status',
+    'fwel10t0k8pnxnpvh0sc3fug': 'Smoking Status',
     'hc79skkfionpgw87dsg5yrgw': 'Condition Indicator Basis',
     'fzpb9xr5jg2m3e3dzmvi1v3h': 'Condition: Diabetes',
     'acr1xvqppf1b3rjsrst6tt4p': 'Condition: Asthma',
     'zc6p008h5naqev8zngtzvyx9': 'Condition: Stroke',
     'u5tietya3u56hbz2kos06ai7': 'Race/Ethnicity Self-Identification',
-    'gxzbm758mhdz51xd4bawlfhh': 'Administrative Gender',
-    'wuvdeiwoe5bna7nlhcl1c4h9': 'Age',
-    'r1ve12xphsb5hu2yjmhksw5h': 'Systolic Blood Pressure',
-    's3qzwxxz9b42lcd2wryok8jd': 'Diastolic Blood Pressure',
-    'oy0jwif5pi86xtimzxzhapvu': 'Heart Rate',
+    'z9rwcfn0e4esjq6nx1m50rh1': 'Administrative Gender',
+    'nhj0abes33kf3ku6jypw87ib': 'Age',
+    'rh1qa9pnic6px4p68wy4n3g0': 'Systolic Blood Pressure',
+    'l6c8c63zfuuur6hoy3mbje5e': 'Diastolic Blood Pressure',
+    'txjn2bktuo2rpq34sx9jf50c': 'Heart Rate',
     'qsetd453kk9own8co1wmc5cz': 'Marital Status',
     'xtbtk7ro6s9247bcwt4ak4h1': 'Current Educational Attainment',
     'eimlsgbawhm8aa4i6gbdrja0': 'Veteran Status',
@@ -74,13 +74,13 @@ PARTY_REF_PREFIX = 'urn:fair-data-demo:party:'   # no record carries a party ref
 #: Which components name a record on screen, per data model. First present wins,
 #: several are joined with a space (given name + surname).
 TITLE_LABELS: Dict[str, List[List[str]]] = {
-    'fafj69kdii37997sy7dpsz13': [['Respondent Sequence Number (SEQN)']],                       # NHANES Participant
-    'plc9gto1kzy244g1r2op257f': [['Generic Drug Name (RXDDRUG)'], ['Respondent Sequence Number (SEQN)']],   # NHANES Medication
-    'avde43dotjjt10duhuvs4mo2': [['Annual Sequence Number (SEQNO)']],                          # BRFSS Respondent
-    'z5cw245lvxw7atrbgqukyvbh': [['Beneficiary Code (DESYNPUF_ID)']],                          # CMS Beneficiary
-    'ji1eccop92mlmikwq5gwp7cr': [['Claim ID (CLM_ID)']],                                       # CMS Inpatient Claim
-    'mllwhe842wtnim4ms48qonio': [['Claim ID (CLM_ID)']],                                       # CMS Outpatient Claim
-    'nvemvhvdkctdlm9alwwgcay7': [['Prescription Drug Event ID (PDE_ID)']],                     # CMS Prescription Drug Event
+    'iaffblv1bi8vnevlw001yxln': [['Respondent Sequence Number (SEQN)']],                       # NHANES Participant
+    'd2gn54secwgfuc02zjecjags': [['Generic Drug Name (RXDDRUG)'], ['Respondent Sequence Number (SEQN)']],   # NHANES Medication
+    'evrcleb8cgcwvt6x4hc1s769': [['Annual Sequence Number (SEQNO)']],                          # BRFSS Respondent
+    'h5bxv1zp7498lkpe7l0n43dk': [['Beneficiary Code (DESYNPUF_ID)']],                          # CMS Beneficiary
+    'hsf1h3w6ltspa1u75zxiyqpk': [['Claim ID (CLM_ID)']],                                       # CMS Inpatient Claim
+    'zr1ocetljznrrn8cmc06t96g': [['Claim ID (CLM_ID)']],                                       # CMS Outpatient Claim
+    'ivxef4mw9zbocfvguzj3j7rw': [['Prescription Drug Event ID (PDE_ID)']],                     # CMS Prescription Drug Event
 }
 
 MAX_RECORDS = 150

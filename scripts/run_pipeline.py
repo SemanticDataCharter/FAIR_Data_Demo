@@ -11,7 +11,8 @@ Usage:
 
 Requires:
     pip install -r requirements-pipeline.txt
-    .env file or environment variables: SDCSTUDIO_URL, SDC_API_KEY
+    .env file or environment variables: SDCSTUDIO_URL, SDC_API_KEY (a build key, sdcstudio_build_..., from
+    SDCStudio's Settings, API Keys; a run key is refused on the REST API this pipeline calls)
 """
 from __future__ import annotations
 

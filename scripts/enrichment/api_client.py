@@ -60,7 +60,11 @@ TYPE_NORMALIZE: dict[str, str] = {
 
 
 class SDCStudioClient:
-    """Async client for SDCStudio REST API."""
+    """Async client for SDCStudio REST API.
+
+    Takes a build key (``sdcstudio_build_...``): SDCStudio refuses a run key on its REST API. The calls here
+    (listing, patching drafts, namespaces and predicates) charge nothing, so no approval is asked for.
+    """
 
     def __init__(
         self,
@@ -112,7 +116,14 @@ class SDCStudioClient:
                         )
                         await asyncio.sleep(wait)
                         continue
-                    resp.raise_for_status()
+                    if resp.status_code >= 400:
+                        # SDCStudio says why (a run key on the REST API, a key's limit, a charge waiting for
+                        # approval); keep its words in the error instead of a bare status.
+                        raise httpx.HTTPStatusError(
+                            f"{resp.status_code} on {method} {path}: {resp.text[:500]}",
+                            request=resp.request,
+                            response=resp,
+                        )
                     return resp
                 except httpx.HTTPStatusError:
                     raise

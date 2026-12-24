@@ -52,19 +52,19 @@ JOIN_KEYS: Dict[str, Dict[str, str]] = {
 #: value. That is the claim of this demonstration drawn as a thing on the screen.
 SHARED_COMPONENTS: Dict[str, str] = {
     'fwel10t0k8pnxnpvh0sc3fug': 'Smoking Status',
-    'hc79skkfionpgw87dsg5yrgw': 'Condition Indicator Basis',
-    'fzpb9xr5jg2m3e3dzmvi1v3h': 'Condition: Diabetes',
-    'acr1xvqppf1b3rjsrst6tt4p': 'Condition: Asthma',
-    'zc6p008h5naqev8zngtzvyx9': 'Condition: Stroke',
-    'u5tietya3u56hbz2kos06ai7': 'Race/Ethnicity Self-Identification',
+    't1xexhu8x793xjanwmrm56dq': 'Condition Indicator Basis',
+    'bq1848nkj1vztl5ej911rqqs': 'Condition: Diabetes',
+    'qbjcujtims84q9neeh8561li': 'Condition: Asthma',
+    'moqy6wwo2lailptfr29d4jgv': 'Condition: Stroke',
+    'lasx9q9q5wgyvtnwtzjth55m': 'Race/Ethnicity Self-Identification',
     'z9rwcfn0e4esjq6nx1m50rh1': 'Administrative Gender',
     'nhj0abes33kf3ku6jypw87ib': 'Age',
     'rh1qa9pnic6px4p68wy4n3g0': 'Systolic Blood Pressure',
     'l6c8c63zfuuur6hoy3mbje5e': 'Diastolic Blood Pressure',
     'txjn2bktuo2rpq34sx9jf50c': 'Heart Rate',
-    'qsetd453kk9own8co1wmc5cz': 'Marital Status',
-    'xtbtk7ro6s9247bcwt4ak4h1': 'Current Educational Attainment',
-    'eimlsgbawhm8aa4i6gbdrja0': 'Veteran Status',
+    'epkiv5tjehgc94m17sxyi4g6': 'Marital Status',
+    'foc9u5tdelz00c8duj4da09q': 'Current Educational Attainment',
+    'e57oiwd36dqgjfs25bxakvyy': 'Veteran Status',
 }
 
 #: Party references (a record's provider party) carry the registry number of a

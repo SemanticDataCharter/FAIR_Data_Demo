@@ -4,9 +4,14 @@ returned, every edge a value two of them share in an identifier component.
 These tests feed the builder canned triple-store answers and check the shape
 it hands the page.
 """
+import html
+import re
+
+from django.conf import settings
 from django.test import SimpleTestCase, override_settings
 
 from . import entity_graph as eg
+from .sparql_loader import QUERY_CATALOG, load_query
 
 SDC4 = eg.SDC4
 
@@ -48,7 +53,7 @@ DM_RESP = f'{SDC4}dm-evrcleb8cgcwvt6x4hc1s769'
 DM_BENE = f'{SDC4}dm-h5bxv1zp7498lkpe7l0n43dk'
 SEQN = f'{SDC4}mc-f0rsytc7qo3amp4fg4mkiv09'
 SMOKING = f'{SDC4}mc-fwel10t0k8pnxnpvh0sc3fug'
-DIABETES = f'{SDC4}mc-fzpb9xr5jg2m3e3dzmvi1v3h'
+DIABETES = f'{SDC4}mc-bq1848nkj1vztl5ej911rqqs'
 SYSTOLIC = f'{SDC4}mc-rh1qa9pnic6px4p68wy4n3g0'
 
 
@@ -163,3 +168,37 @@ class RecordVariableTests(SimpleTestCase):
                     {'inst': {'type': 'uri', 'value': MED}},
                     {'inst': {'type': 'literal', 'value': 'not an iri'}}]
         self.assertEqual(eg.record_iris_from_bindings(['x', 'inst', 'inst_2'], bindings), [MED, PART])
+
+
+class ModelFilesTests(SimpleTestCase):
+    """The saved queries and the entity graph name components, and the store is loaded from the models' graph files."""
+    DMLIB = settings.BASE_DIR / 'mediafiles' / 'dmlib'
+    CT_ID = re.compile(r'(?<![a-z0-9])[a-z][a-z0-9]{23}(?![a-z0-9])')
+    MATCH = re.compile(r'<skos:(\w+Match) rdf:resource="([^"]+)"')
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.schemas = {p.stem: p.read_text() for p in cls.DMLIB.glob('dm-*.xsd')}
+        cls.components = {c for x in cls.schemas.values() for c in re.findall(r'"mc-([a-z0-9]{24})"', x)}
+
+    def test_every_component_a_query_names_is_in_a_model(self):
+        for num, entry in QUERY_CATALOG.items():
+            named = set(re.findall(r'(?:mc-|/v_)([a-z0-9]{24})', load_query(num)))
+            self.assertEqual(named - self.components, set(), entry['file'])
+
+    def test_every_component_the_entity_graph_names_is_in_a_model(self):
+        named = set(eg.SHARED_COMPONENTS) | {c for ids in eg.JOIN_KEYS.values() for c in ids}
+        self.assertEqual(named - self.components, set())
+
+    def test_the_graph_files_carry_every_concept_link(self):
+        self.assertEqual(len(self.schemas), 7)
+        for stem, xsd in self.schemas.items():
+            links = {(p, html.unescape(o)) for p, o in self.MATCH.findall(xsd)}
+            self.assertTrue(links, stem)
+            rdf = {(p, html.unescape(o)) for p, o in self.MATCH.findall((self.DMLIB / f'{stem}.rdf').read_text())}
+            self.assertEqual(links - rdf, set(), f'{stem}.rdf')
+            ttl = (self.DMLIB / f'{stem}.ttl').read_text()
+            for name, iri in re.findall(r'^@prefix (\S*:) <([^>]+)> \.', ttl, re.M):     # prov:Plan is <http://www.w3.org/ns/prov#Plan>
+                ttl = re.sub(rf'(?<=\s){re.escape(name)}([\w-]+)', lambda m, iri=iri: f'<{iri}{m.group(1)}>', ttl)
+            self.assertEqual([o for _, o in links if f'<{o}>' not in ttl], [], f'{stem}.ttl')

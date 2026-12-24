@@ -2,33 +2,749 @@
 <rdf:RDF
    xml:base="https://semanticdatacharter.com/ns/sdc4/dm-d2gn54secwgfuc02zjecjags"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:prov="http://www.w3.org/ns/prov#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:sdc4-meta="https://semanticdatacharter.com/ontology/sdc4-meta/"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
 >
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityCompleted">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
-    <rdfs:label>ActivityCompleted</rdfs:label>
-    <rdfs:isDefinedBy>https://w3id.org/dpv#ActivityCompleted</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo/xdstring-value/days">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo"/>
-    <rdfs:label>days</rdfs:label>
-    <rdfs:isDefinedBy>http://qudt.org/vocab/unit/DAY</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vebq05x1azwstngz1fiuipxe">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z11a8fxljsa85hl9vya7oxds">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Ended By Reference</rdfs:label>
-    <rdfs:comment>The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.</rdfs:comment>
+    <rdfs:label>Software Name</rdfs:label>
+    <rdfs:comment>The name of a software agent.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/software-name"/>
+    <dcterms:source rdf:resource="https://schema.org/"/>
+    <skos:exactMatch rdf:resource="https://schema.org/SoftwareApplication"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-aa663ivutjf2fs4757t0bbzy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lgam25khvx0jgajxrp2nc5mv">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>On Behalf Of Reference</rdfs:label>
+    <rdfs:comment>The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/on-behalf-of-reference"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/provenance-definitions.html#Provenance.agent.onBehalfOf"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nf1air1zbj8v9w66jozdxmyl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xhwniq5a43lg0f3e8yu7bydv">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
+    <rdfs:label>Audit Recorded At</rdfs:label>
+    <rdfs:comment>When the audit event was recorded (FHIR AuditEvent.recorded).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-recorded-at"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.recorded"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-uwiosm2q9ym3ewr4de910s70"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>PROV Derivation Type</rdfs:label>
+    <rdfs:comment>How one entity was derived from another: a general derivation, a revision, a quotation or a primary source.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/prov-derivation-type"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Derivation"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-g2xnh3uhnlrnqlo7ki2s0fs3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-m6vgb61t22i8o3920xxf07uc">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Entity Value</rdfs:label>
+    <rdfs:comment>The value of a PROV entity, or a reference to where its content can be found (prov:value).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/entity-value"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#value"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-kmcck093437mfdlnxnrzm0xw"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45/xdtoken-value/Yes">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45"/>
+    <rdfs:label>Yes</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://loinc.org/LA33-6/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lhttl1j5dijqwitqrsiwf3n2">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Agent Description</rdfs:label>
+    <rdfs:comment>A description of the agent and its responsibilities.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/agent-description"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/description"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-gb78cmuyo72hqs5apymdki7l"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-u6vp5b222b9jcd63wovly6rj">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>PROV Activity</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/prov-activity"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-vmikfu0irht9fmq7q02t3oqs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>Audit Event Outcome</rdfs:label>
+    <rdfs:comment>The result of an audited event (FHIR AuditEvent.outcome).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-event-outcome"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/audit-event-outcome"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-rpz1czz06jhpahmfz30rblvp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-urbto5aks1vceh8evrhzziep">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Activity Description</rdfs:label>
+    <rdfs:comment>A description of what the activity does and why.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/activity-description"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/description"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-hhusuzzig19rs46ngz23k5g7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2"/>
+    <rdfs:label>Organization</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q287pmgxn4ygobkbh1wcev9g">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Entity Description</rdfs:label>
+    <rdfs:comment>A description of a PROV entity.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/entity-description"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/description"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-abub2eah26yd2uzni3p9l58i"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/PrimarySource">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
+    <rdfs:label>PrimarySource</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#PrimarySource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/custodian">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>custodian</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#custodian"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-cdbzc0blnnj8q2bjxrk5zz5c">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>System Identifier</rdfs:label>
+    <rdfs:comment>The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/system-identifier"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.source.observer"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-h3kdbvdtyalpvik97saaf0an"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Items</rdfs:label>
+    <rdfs:comment>A count of discrete things, with no dimension.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/default/units-items"/>
+    <dcterms:source rdf:resource="http://qudt.org/"/>
+    <skos:exactMatch rdf:resource="http://qudt.org/vocab/quantitykind/Dimensionless"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-s6kcdsnhimqo41nq391ooku8">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>Medication Reason 3</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-medication-reason-3"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/medicationrequest-definitions.html#MedicationRequest.reasonCode"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-mwmrnudjznage2exv6e8v0ws"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vfpaxur2fvf0tzwg94aotqed">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>FAIR Source File</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="https://github.com/SemanticDataCharter/FAIR_Data_Demo"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/fair-source-file"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-fl5quyfd88rajs0egsgbq7ou"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Plan">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
+    <rdfs:label>Plan</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Plan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yes677e94e1eiv1nwlx17m31">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Entity Identifier</rdfs:label>
+    <rdfs:comment>The identifier of a PROV entity: a URI or another globally unique identifier.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/entity-identifier"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/identifier"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-i1defiugxfdcwfb9rqv4p5tz"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>Audit Event Action</rdfs:label>
+    <rdfs:comment>The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-event-action"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/audit-event-action"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-ce1c8sydkov8bkv4dgdmwe5x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-rroiv41j2gljpn25ivl25i02">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Activity Type</rdfs:label>
+    <rdfs:comment>The kind of activity, in the vocabulary of the domain (prov:type).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/activity-type"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#type"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-jjzmhdxvbt97pq81iwqubtxk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-li9c52artsec4a19r0ydfj93">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>Medication Reason 1</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-medication-reason-1"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/medicationrequest-definitions.html#MedicationRequest.reasonCode"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-rgrfnzoti0vquavt7m32mf8k"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-hcjdldub0hu1mfd06kkbj6zd">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>Prevention Reason (NHANES)</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-prevention-reason"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/datatypes.html#Coding"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-fyurnfjn767pebwima5aq1ek"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
     <rdfs:label>Purpose of Use</rdfs:label>
     <rdfs:comment>Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://terminology.hl7.org/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/purpose-of-use"/>
+    <skos:exactMatch rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-d1evlz8yvdlwt6ia9fjq4pgj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-e7khcmjdtfyoodwedqo7l40w">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Entity Label</rdfs:label>
+    <rdfs:comment>A human-readable label for a PROV entity.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/entity-label"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-m9minyaug6ypyzt52zfxlyyi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-g0mreugfa2hr91yt7ropuuix">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdCountType"/>
+    <rdfs:label>Number of Prescription Medicines Taken (RXDCOUNT)</rdfs:label>
+    <rdfs:comment>The number of prescription medicines the participant is taking (RXDCOUNT).</rdfs:comment>
+    <sdc4-meta:hasUnit rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn"/>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-number-of-prescription-medicines"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDCOUNT"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-v28gzpjsaxkkgjm470icwipg"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xtl5i6u2xoz0f2eelyv5rmg0">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Activity Label</rdfs:label>
+    <rdfs:comment>A human-readable label for a PROV activity.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/activity-label"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-r6hkunjm2q0hlxiknlc9ljix"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-km7yfw4egxchlb92ya8cqurd">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Diagnosis Code (ICD-10-CM)</rdfs:label>
+    <rdfs:comment>The ICD-10-CM code for the condition, problem or diagnosis. FHIR Condition.code, coded in http://hl7.org/fhir/sid/icd-10-cm.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/sid/icd-10-cm"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fhir/diagnosis-icd10cm-code"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/condition-definitions.html#Condition.code"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/sid/icd-10-cm"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-efimv7gxg5ompt8m6xb2b6k5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>PROV Entity Type</rdfs:label>
+    <rdfs:comment>The kind of PROV entity: a plain entity, a collection, an empty collection, a bundle or a plan.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/prov-entity-type"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-i4e2nod7ss9d4cumhn2pah8b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-sd8mz3gkz5fz0udjdzy3fz11">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Code Display Text</rdfs:label>
+    <rdfs:comment>The human-readable display of a coded value, as recorded with the code (FHIR Coding.display).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fhir/code-display-text"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/datatypes-definitions.html#Coding.display"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-eo5tlfr0576ypknys5alvcn0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-oz59t7nut6zzmunszsky27j4">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Generated By Reference</rdfs:label>
+    <rdfs:comment>The activity that generated this entity (prov:wasGeneratedBy). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-generated-by-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-bfn83x3fw1cyuqriuoquu9t1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/V">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
+    <rdfs:label>V</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality#V"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vutnulo7rwl7cjvmbj1adprz">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Used Entity Reference</rdfs:label>
+    <rdfs:comment>An entity the activity used (prov:used). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/used-entity-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-t0whhrqtnb54te4mk48i1ooj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>Activity Status</rdfs:label>
+    <rdfs:comment>The state of an activity, from the Data Privacy Vocabulary activity status concepts.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="https://w3id.org/dpv"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/activity-status"/>
+    <skos:closeMatch rdf:resource="https://w3id.org/dpv#ActivityStatus"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-wl6j4ekcmu4hvt2m12zw4zp8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-aut5uvzn0y8wb9xj2ox2n4wh">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Generic Drug Name (RXDDRUG)</rdfs:label>
+    <rdfs:comment>The generic drug name as NHANES records it (RXDDRUG).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-generic-drug-name"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDDRUG"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lok5ozew80qmwah6h45jr69y"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-cu2zk746kf1dr6jyksz8qqji">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Had Primary Source Reference</rdfs:label>
+    <rdfs:comment>The primary source of this entity (prov:hadPrimarySource). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/had-primary-source-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#hadPrimarySource"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-phus5105uw30xejqs7baamyx"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-eszoa4tzvdmgz08mbsqpj4n9">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>NHANES Medication Governed Record</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="https://github.com/SemanticDataCharter/FAIR_Data_Demo"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-medication-governed-record"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-rzlq0w15v4jci151pg5bdxpi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qu30uaogycv7p18tb58alubk">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Data Subject Reference</rdfs:label>
+    <rdfs:comment>The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/data-subject-reference"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.patient"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-sndpbhm3xbd6qtbyxmvh3i0e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-ap28gmkpaudhgotuoug0ufzv">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Activity Location</rdfs:label>
+    <rdfs:comment>Where the activity took place (prov:atLocation), as text.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/activity-location"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#atLocation"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-uzai5uey5p1fnn9ezj9u6vor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-mb9j6ajcjhkvcnok0sronarx">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Invalidated By Reference</rdfs:label>
+    <rdfs:comment>The activity that invalidated this entity (prov:wasInvalidatedBy). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-invalidated-by-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasInvalidatedBy"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-h1vwqq8ulrb27qpl6zuzppnf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-fkfgjboicxhcx4j0l7jhqw42">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Prevention Reason Code (NHANES)</rdfs:label>
+    <rdfs:comment>An NHANES prevention reason code (RXDRSC1 to RXDRSC3): an ICD-10-CM code with the letter P appended, meaning the medicine is taken to prevent the condition (I21.P, prevent heart attack). NHANES's own code, not an ICD-10-CM code: ICD-10-CM has no I21.P.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-prevention-reason-code"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDRSC1"/>
+    <skos:exactMatch rdf:resource="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RXQ_RX_J.htm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/verifier">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>verifier</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#verifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dltz1k3pbo4kr1q5af4x1rve">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>PROV Entity</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/prov-entity"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q0ckidtsg1x3iav6nrt8fo0l"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-s8glan51q6x9dcug4s5oltac">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Derived From Reference</rdfs:label>
+    <rdfs:comment>The entity this entity was derived from (prov:wasDerivedFrom). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-derived-from-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasDerivedFrom"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-credrxhz4hg4c42sihm0wb6s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PUBHLTH">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>PUBHLTH</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#PUBHLTH"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z6b6bm8vwva4qxaylwunz5im">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Started By Reference</rdfs:label>
+    <rdfs:comment>The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-started-by-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasStartedBy"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-ginfqbk7q59ld2r4us8sjnv1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dl72d4nnlio02iw0arfyf8b8">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Audit Entity Reference</rdfs:label>
+    <rdfs:comment>The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-entity-reference"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.entity.what"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-gcjyjrnp0wsfoelcp4m05c67"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/composer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>composer</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#composer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>Taken Prescription Medicine, Past Month (RXDUSE)</rdfs:label>
+    <rdfs:comment>Whether the participant took prescription medicine in the past 30 days (RXDUSE).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-taken-prescription-past-month"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDUSE"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-a1zr74c1vayeeglk54da7gaf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-ithawno454b9s0icatoz70kg">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Error Message</rdfs:label>
+    <rdfs:comment>The error the activity reported, if it failed.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/error-message"/>
+    <dcterms:source rdf:resource="https://schema.org/"/>
+    <skos:exactMatch rdf:resource="https://schema.org/error"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-xlgjqdpwdbn2re3mdh5yy2rk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-jybwb4302jxgp028dyk2cgmt">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdCountType"/>
+    <rdfs:label>Number of Days Taken Medicine (RXDDAYS)</rdfs:label>
+    <rdfs:comment>The number of days the participant has taken the medicine (RXDDAYS; 1 to 21,900 in the file). A refusal (77777) or don't know (99999) is carried as an Exceptional Value, not a number.</rdfs:comment>
+    <sdc4-meta:hasUnit rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo"/>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-days-taken-medicine"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDDAYS"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-jwgah039kcz574bbjvpxvfdj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>PROV Agent Type</rdfs:label>
+    <rdfs:comment>The kind of PROV agent: person, organization or software agent.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/prov-agent-type"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-i16vqj89it3db7d3c5qjko9p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-wfpbn4jgmvfnusm8yutx34m8">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>Diagnosis (ICD-10-CM)</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fhir/diagnosis-icd10cm"/>
+    <skos:closeMatch rdf:resource="http://hl7.org/fhir/sid/icd-10-cm"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/condition-definitions.html#Condition.code"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-eijlau8c1zoa8fbw8fmy0ir4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-jzo85vycye8l4vdshgrgpbm1">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
+    <rdfs:label>Started At</rdfs:label>
+    <rdfs:comment>When the activity started (prov:startedAtTime).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/started-at-time"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#startedAtTime"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-sa4nl1kbpdr842fkucvfjkpq"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-e2oitaxu8qmc3tmv354ytkz7">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Agent Identifier</rdfs:label>
+    <rdfs:comment>The identifier of a PROV agent: a URI or another globally unique identifier.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/agent-identifier"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/identifier"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-w2ruemcfy35rw60jl1t9dew2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-bx666qlerasl4b5apel9l5u6">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Quoted From Reference</rdfs:label>
+    <rdfs:comment>The entity this entity quotes (prov:wasQuotedFrom). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-quoted-from-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasQuotedFrom"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-mjl0vv39zsbigqiuyqm66fkv"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/informant">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>informant</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#informant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-ejepwousbt51jztcyj82ot8f">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Entity Location</rdfs:label>
+    <rdfs:comment>Where a PROV entity is (prov:atLocation), as text.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/entity-location"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#atLocation"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-wn77qo3b1xjwc4dudtyme2io"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/author">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>author</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#author"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/assembler">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>assembler</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#assembler"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HLEGAL">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>HLEGAL</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#HLEGAL"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-p6smy5wa25ug4yhgdswyuklx">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#PartyType"/>
+    <rdfs:label>FAIR Pipeline User</rdfs:label>
+    <rdfs:comment>The pipeline run that generated the record from a federal source file (PROV agent).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>Confidentiality</rdfs:label>
+    <rdfs:comment>The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://terminology.hl7.org/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/confidentiality"/>
+    <skos:exactMatch rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-vbctgmdcwps5b3r3l6sboa6y"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-kwokild192nq1h41g57hoqda">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#AuditType"/>
+    <rdfs:label>FAIR Pipeline Audit</rdfs:label>
+    <rdfs:comment>The audit of a record generated from a federal source file: the pipeline that generated it, its run, and the source file it read (the ProvGov PROV entity).</rdfs:comment>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nz4t9iecyq1ukvs4s3ymgd8t"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/legal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>legal</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#legal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-r8yi1a5q5vamxa9oax3decwa">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>Medication Reason 2</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-medication-reason-2"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/medicationrequest-definitions.html#MedicationRequest.reasonCode"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-zljaiuq15yi0ow5y1l7luzoy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-diazzuoyvp2ahyt34za2oct8">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Agent Organization Name</rdfs:label>
+    <rdfs:comment>The organization the agent belongs to or is.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/agent-organization-name"/>
+    <dcterms:source rdf:resource="https://schema.org/"/>
+    <skos:exactMatch rdf:resource="https://schema.org/legalName"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-eftvwi5byq6cdtd931qyxzw0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-y6gmgdstub2r1k1rm565awtk">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Had Plan Reference</rdfs:label>
+    <rdfs:comment>The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/had-plan-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#hadPlan"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-vhezo2cckpe92x4c3j2memeh"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/U">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
+    <rdfs:label>U</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-action#U"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Revision">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
+    <rdfs:label>Revision</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Revision"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-k9n4p9q0o2w7nd7fqsrtq5ti">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>NHANES Medication</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-medication"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/StructureDefinition/MedicationStatement"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-pgn54ip279evo9nxul6bsw2d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/attester">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>attester</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#attester"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-fwffccxv8esthcgff02lf1z3">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
+    <rdfs:label>Ended At</rdfs:label>
+    <rdfs:comment>When the activity ended (prov:endedAtTime).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/ended-at-time"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#endedAtTime"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-a5scyosu6j84vz350mqyrzl2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityCompleted">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
+    <rdfs:label>ActivityCompleted</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dpv#ActivityCompleted"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityHalted">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
+    <rdfs:label>ActivityHalted</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dpv#ActivityHalted"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/U">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
+    <rdfs:label>U</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality#U"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Bundle">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
+    <rdfs:label>Bundle</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Bundle"/>
   </rdf:Description>
   <rdf:Description rdf:about="">
     <dc:title>NHANES Medication 4.5.0</dc:title>
@@ -43,834 +759,509 @@
     <dc:format>text/xml</dc:format>
     <dc:language>en-US</dc:language>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-e81q10qaepnka2jia3apted1">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Associated With Reference</rdfs:label>
-    <rdfs:comment>The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.</rdfs:comment>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
+    <rdfs:label>Provenance Agent Type</rdfs:label>
+    <rdfs:comment>The functional role of an agent in an activity (FHIR Provenance.agent.type).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/provenance-agent-type"/>
+    <skos:exactMatch rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-jujsdur1igws8orw6tvvlqco"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-p6smy5wa25ug4yhgdswyuklx">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#PartyType"/>
-    <rdfs:label>FAIR Pipeline User</rdfs:label>
-    <rdfs:comment>The pipeline run that generated the record from a federal source file (PROV agent).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lhttl1j5dijqwitqrsiwf3n2">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Agent Description</rdfs:label>
-    <rdfs:comment>A description of the agent and its responsibilities.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yfhcn4ujfgqko6zd1j0iodjz">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Activity Identifier</rdfs:label>
-    <rdfs:comment>The identifier of a PROV activity: a URI or another globally unique identifier.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Person">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2"/>
-    <rdfs:label>Person</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Person</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-g59d6kmh6yzt1o2ljjbwd1m1">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Acted On Behalf Of Reference</rdfs:label>
-    <rdfs:comment>The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/TREAT">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>TREAT</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#TREAT</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityHalted">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityNotCompleted">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
-    <rdfs:label>ActivityHalted</rdfs:label>
-    <rdfs:isDefinedBy>https://w3id.org/dpv#ActivityHalted</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-wajedlimje6qywslsmgjf7yu">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Audit Event Identifier</rdfs:label>
-    <rdfs:comment>The identifier of the audit event.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HLEGAL">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>HLEGAL</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#HLEGAL</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-jzo85vycye8l4vdshgrgpbm1">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
-    <rdfs:label>Started At</rdfs:label>
-    <rdfs:comment>When the activity started (prov:startedAtTime).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/8">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
-    <rdfs:label>8</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-outcome#8</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-aut5uvzn0y8wb9xj2ox2n4wh">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Generic Drug Name (RXDDRUG)</rdfs:label>
-    <rdfs:comment>The generic drug name as NHANES records it (RXDDRUG).</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDDRUG"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-fkfgjboicxhcx4j0l7jhqw42">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Prevention Reason Code (NHANES)</rdfs:label>
-    <rdfs:comment>An NHANES prevention reason code (RXDRSC1 to RXDRSC3): an ICD-10-CM code with the letter P appended, meaning the medicine is taken to prevent the condition (I21.P, prevent heart attack). NHANES's own code, not an ICD-10-CM code: ICD-10-CM has no I21.P.</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDRSC1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-km7yfw4egxchlb92ya8cqurd">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Diagnosis Code (ICD-10-CM)</rdfs:label>
-    <rdfs:comment>The ICD-10-CM code for the condition, problem or diagnosis. FHIR Condition.code, coded in http://hl7.org/fhir/sid/icd-10-cm.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>PROV Derivation Type</rdfs:label>
-    <rdfs:comment>How one entity was derived from another: a general derivation, a revision, a quotation or a primary source.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/ETREAT">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>ETREAT</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#ETREAT</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/informant">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>informant</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#informant</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-eh0rrl3vu0lppj2gsx75bdz2">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>System Location Name</rdfs:label>
-    <rdfs:comment>The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-kwokild192nq1h41g57hoqda">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#AuditType"/>
-    <rdfs:label>FAIR Pipeline Audit</rdfs:label>
-    <rdfs:comment>The audit of a record generated from a federal source file: the pipeline that generated it, its run, and the source file it read (the ProvGov PROV entity).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/CLINTRCH">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>CLINTRCH</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#CLINTRCH</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/assembler">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>assembler</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#assembler</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>PROV Agent Type</rdfs:label>
-    <rdfs:comment>The kind of PROV agent: person, organization or software agent.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/author">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>author</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#author</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z11a8fxljsa85hl9vya7oxds">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Software Name</rdfs:label>
-    <rdfs:comment>The name of a software agent.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/legal">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>legal</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#legal</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-tyqb17v2attbuu35cvpd07vy">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Software Version</rdfs:label>
-    <rdfs:comment>The version of a software agent.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Derivation">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
-    <rdfs:label>Derivation</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Derivation</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-u6vp5b222b9jcd63wovly6rj">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>PROV Activity</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>Activity Status</rdfs:label>
-    <rdfs:comment>The state of an activity, from the Data Privacy Vocabulary activity status concepts.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-m6vgb61t22i8o3920xxf07uc">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Entity Value</rdfs:label>
-    <rdfs:comment>The value of a PROV entity, or a reference to where its content can be found (prov:value).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-fwffccxv8esthcgff02lf1z3">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
-    <rdfs:label>Ended At</rdfs:label>
-    <rdfs:comment>When the activity ended (prov:endedAtTime).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/R">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
-    <rdfs:label>R</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-Confidentiality#R</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xdi5zn4v7qusx3sxuevhn0pz">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>Audit Event</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45/xdtoken-value/No">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45"/>
-    <rdfs:label>No</rdfs:label>
-    <rdfs:isDefinedBy>https://loinc.org/LA32-8/</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-ithawno454b9s0icatoz70kg">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Error Message</rdfs:label>
-    <rdfs:comment>The error the activity reported, if it failed.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/E">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
-    <rdfs:label>E</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-action#E</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-k9n4p9q0o2w7nd7fqsrtq5ti">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>NHANES Medication</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Revision">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
-    <rdfs:label>Revision</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Revision</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-wfpbn4jgmvfnusm8yutx34m8">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>Diagnosis (ICD-10-CM)</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-s6kcdsnhimqo41nq391ooku8">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>Medication Reason 3</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/composer">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>composer</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#composer</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yej7nef77lfjfljpm36w5fx7">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
-    <rdfs:label>Invalidated At</rdfs:label>
-    <rdfs:comment>When the entity ceased to be usable (prov:invalidatedAtTime).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityProposed">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
-    <rdfs:label>ActivityProposed</rdfs:label>
-    <rdfs:isDefinedBy>https://w3id.org/dpv#ActivityProposed</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HPAYMT">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>HPAYMT</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#HPAYMT</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-jybwb4302jxgp028dyk2cgmt">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdCountType"/>
-    <rdfs:label>Number of Days Taken Medicine (RXDDAYS)</rdfs:label>
-    <rdfs:comment>The number of days the participant has taken the medicine (RXDDAYS; 1 to 21,900 in the file). A refusal (77777) or don't know (99999) is carried as an Exceptional Value, not a number.</rdfs:comment>
-    <sdc4-meta:hasUnit rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo"/>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDDAYS"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xuup8sfy7ed8noq4ilzsdzql">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Informed By Reference</rdfs:label>
-    <rdfs:comment>An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vutnulo7rwl7cjvmbj1adprz">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Used Entity Reference</rdfs:label>
-    <rdfs:comment>An entity the activity used (prov:used). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-luytlavs40g71vp1hsf12ve0">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
-    <rdfs:label>Generated At</rdfs:label>
-    <rdfs:comment>When the entity was generated (prov:generatedAtTime).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-bx666qlerasl4b5apel9l5u6">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Quoted From Reference</rdfs:label>
-    <rdfs:comment>The entity this entity quotes (prov:wasQuotedFrom). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/N">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
-    <rdfs:label>N</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-li9c52artsec4a19r0ydfj93">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>Medication Reason 1</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-oa9ri67mkfd2nnk9gqh1q7d0">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Attributed To Reference</rdfs:label>
-    <rdfs:comment>The agent this entity is attributed to (prov:wasAttributedTo). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-cu2zk746kf1dr6jyksz8qqji">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Had Primary Source Reference</rdfs:label>
-    <rdfs:comment>The primary source of this entity (prov:hadPrimarySource). Holds the IRI of the referenced thing.</rdfs:comment>
+    <rdfs:label>ActivityNotCompleted</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dpv#ActivityNotCompleted"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-bvxa7u1gx89nrlyjl4l0x4rb">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
     <rdfs:label>Agent Email</rdfs:label>
     <rdfs:comment>The agent's email address (foaf:mbox).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/agent-email"/>
+    <skos:exactMatch rdf:resource="http://xmlns.com/foaf/0.1/mbox"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qb90a0sp9vvb6c5cbcf236ys"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/R">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
-    <rdfs:label>R</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-action#R</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/editor">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>editor</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#editor</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-ejepwousbt51jztcyj82ot8f">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Entity Location</rdfs:label>
-    <rdfs:comment>Where a PROV entity is (prov:atLocation), as text.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Plan">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
-    <rdfs:label>Plan</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Plan</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HMARKT">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>HMARKT</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#HMARKT</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-s7h1g0a5mndprwfk38ypflwu">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>PROV Agent</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z6b6bm8vwva4qxaylwunz5im">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Started By Reference</rdfs:label>
-    <rdfs:comment>The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-oz59t7nut6zzmunszsky27j4">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Generated By Reference</rdfs:label>
-    <rdfs:comment>The activity that generated this entity (prov:wasGeneratedBy). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/COC">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>COC</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#COC</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityOngoing">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
-    <rdfs:label>ActivityOngoing</rdfs:label>
-    <rdfs:isDefinedBy>https://w3id.org/dpv#ActivityOngoing</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yes677e94e1eiv1nwlx17m31">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Entity Identifier</rdfs:label>
-    <rdfs:comment>The identifier of a PROV entity: a URI or another globally unique identifier.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-mb9j6ajcjhkvcnok0sronarx">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Invalidated By Reference</rdfs:label>
-    <rdfs:comment>The activity that invalidated this entity (prov:wasInvalidatedBy). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/performer">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>performer</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#performer</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Days</rdfs:label>
-    <rdfs:comment>A duration in days.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Items</rdfs:label>
-    <rdfs:comment>A count of discrete things, with no dimension.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-g0mreugfa2hr91yt7ropuuix">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdCountType"/>
-    <rdfs:label>Number of Prescription Medicines Taken (RXDCOUNT)</rdfs:label>
-    <rdfs:comment>The number of prescription medicines the participant is taking (RXDCOUNT).</rdfs:comment>
-    <sdc4-meta:hasUnit rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn"/>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDCOUNT"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>Taken Prescription Medicine, Past Month (RXDUSE)</rdfs:label>
-    <rdfs:comment>Whether the participant took prescription medicine in the past 30 days (RXDUSE).</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDUSE"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>Provenance Agent Type</rdfs:label>
-    <rdfs:comment>The functional role of an agent in an activity (FHIR Provenance.agent.type).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/V">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
-    <rdfs:label>V</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-Confidentiality#V</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-y6gmgdstub2r1k1rm565awtk">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Had Plan Reference</rdfs:label>
-    <rdfs:comment>The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Bundle">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
-    <rdfs:label>Bundle</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Bundle</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>PROV Entity Type</rdfs:label>
-    <rdfs:comment>The kind of PROV entity: a plain entity, a collection, an empty collection, a bundle or a plan.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-f0rsytc7qo3amp4fg4mkiv09">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Respondent Sequence Number (SEQN)</rdfs:label>
-    <rdfs:comment>The NHANES respondent sequence number, the identifier every NHANES file carries for a participant (SEQN).</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/DEMO_J.htm#SEQN"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lbz0n3t5ggbamot6ktib1vd0">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Audit Agent Reference</rdfs:label>
-    <rdfs:comment>The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xtl5i6u2xoz0f2eelyv5rmg0">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Activity Label</rdfs:label>
-    <rdfs:comment>A human-readable label for a PROV activity.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/U">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
-    <rdfs:label>U</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-action#U</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transformer">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>transformer</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#transformer</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/12">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
-    <rdfs:label>12</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-outcome#12</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/0">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
-    <rdfs:label>0</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-outcome#0</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/attester">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>attester</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#attester</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/verifier">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>verifier</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#verifier</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vl8b0lo3pkql6ek9xnmhhgxl">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Generic Drug Code (RXDDRGID)</rdfs:label>
-    <rdfs:comment>The NHANES generic drug code (RXDDRGID), the agency's own identifier from the Lexicon Plus database; not an RxNorm code, so it is not presented as one.</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDDRGID"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q287pmgxn4ygobkbh1wcev9g">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Entity Description</rdfs:label>
-    <rdfs:comment>A description of a PROV entity.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-eszoa4tzvdmgz08mbsqpj4n9">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>NHANES Medication Governed Record</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lgam25khvx0jgajxrp2nc5mv">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>On Behalf Of Reference</rdfs:label>
-    <rdfs:comment>The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-ap28gmkpaudhgotuoug0ufzv">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Activity Location</rdfs:label>
-    <rdfs:comment>Where the activity took place (prov:atLocation), as text.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dltz1k3pbo4kr1q5af4x1rve">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>PROV Entity</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45/xdtoken-value/Yes">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45"/>
-    <rdfs:label>Yes</rdfs:label>
-    <rdfs:isDefinedBy>https://loinc.org/LA33-6/</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xhwniq5a43lg0f3e8yu7bydv">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
-    <rdfs:label>Audit Recorded At</rdfs:label>
-    <rdfs:comment>When the audit event was recorded (FHIR AuditEvent.recorded).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/EmptyCollection">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
-    <rdfs:label>EmptyCollection</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#EmptyCollection</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/custodian">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>custodian</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#custodian</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HRESCH">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>HRESCH</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#HRESCH</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-sd8mz3gkz5fz0udjdzy3fz11">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Code Display Text</rdfs:label>
-    <rdfs:comment>The human-readable display of a coded value, as recorded with the code (FHIR Coding.display).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/PrimarySource">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Derivation">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
-    <rdfs:label>PrimarySource</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#PrimarySource</rdfs:isDefinedBy>
+    <rdfs:label>Derivation</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Derivation"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>Audit Event Action</rdfs:label>
-    <rdfs:comment>The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn/xdstring-value/items">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Collection">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn"/>
-    <rdfs:label>items</rdfs:label>
-    <rdfs:isDefinedBy>http://qudt.org/vocab/unit/NUM</rdfs:isDefinedBy>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
+    <rdfs:label>Collection</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Collection"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/SoftwareAgent">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2"/>
-    <rdfs:label>SoftwareAgent</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#SoftwareAgent</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qu30uaogycv7p18tb58alubk">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-tyqb17v2attbuu35cvpd07vy">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Data Subject Reference</rdfs:label>
-    <rdfs:comment>The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.</rdfs:comment>
+    <rdfs:label>Software Version</rdfs:label>
+    <rdfs:comment>The version of a software agent.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/software-version"/>
+    <dcterms:source rdf:resource="https://schema.org/"/>
+    <skos:exactMatch rdf:resource="https://schema.org/softwareVersion"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x0lebwtobgaelj5pev3258sd"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/L">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
-    <rdfs:label>L</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-Confidentiality#L</rdfs:isDefinedBy>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-eh0rrl3vu0lppj2gsx75bdz2">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>System Location Name</rdfs:label>
+    <rdfs:comment>The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/system-location-name"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.agent.location"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-ujir739mf1g8ajeczs9nzh9m"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/U">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
-    <rdfs:label>U</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-Confidentiality#U</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PATRQT">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>PATRQT</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#PATRQT</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Organization">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Person">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2"/>
-    <rdfs:label>Organization</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Organization</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityNotCompleted">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
-    <rdfs:label>ActivityNotCompleted</rdfs:label>
-    <rdfs:isDefinedBy>https://w3id.org/dpv#ActivityNotCompleted</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-m5mmhesnjwbf52fwdo8jzqxp">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType"/>
-    <rdfs:label>Code System: NHANES Prevention Reason</rdfs:label>
-    <rdfs:comment>The code system of a coded value, fixed: NHANES's prevention reason codes, defined in the RXQ_RX_J documentation (https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RXQ_RX_J.htm). Not ICD-10-CM. FHIR Coding.system.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>Confidentiality</rdfs:label>
-    <rdfs:comment>The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.</rdfs:comment>
+    <rdfs:label>Person</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Person"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-jwgx8nvbtsim7ck4uqmpqyl2">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType"/>
     <rdfs:label>Code System: ICD-10-CM</rdfs:label>
     <rdfs:comment>The code system of a coded value, fixed: ICD-10-CM (http://hl7.org/fhir/sid/icd-10-cm). FHIR Coding.system.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/sid/icd-10-cm"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fhir/system-icd10cm"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/sid/icd-10-cm"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-hcjdldub0hu1mfd06kkbj6zd">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>Prevention Reason (NHANES)</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Collection">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo/xdstring-value/days">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
-    <rdfs:label>Collection</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Collection</rdfs:isDefinedBy>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo"/>
+    <rdfs:label>days</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/vocab/unit/DAY"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Quotation">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
-    <rdfs:label>Quotation</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Quotation</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dl72d4nnlio02iw0arfyf8b8">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Audit Entity Reference</rdfs:label>
-    <rdfs:comment>The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"/>
-    <rdfs:label>Audit Event Outcome</rdfs:label>
-    <rdfs:comment>The result of an audited event (FHIR AuditEvent.outcome).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-urbto5aks1vceh8evrhzziep">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Activity Description</rdfs:label>
-    <rdfs:comment>A description of what the activity does and why.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transmitter">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>transmitter</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#transmitter</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-b3vnpkq9r0jq5iaxfhkw2ik0">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>FAIR Pipeline Identifier</rdfs:label>
-    <rdfs:comment>The identifier of the pipeline that created the record from a federal source file (PROV agent identifier; the audit's system id).</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-uqeh9hkwd3a9ty77n1gvopxg">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Revision Of Reference</rdfs:label>
-    <rdfs:comment>The entity this entity revises (prov:wasRevisionOf). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/enterer">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
-    <rdfs:label>enterer</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/provenance-participant-type#enterer</rdfs:isDefinedBy>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-e7khcmjdtfyoodwedqo7l40w">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Entity Label</rdfs:label>
-    <rdfs:comment>A human-readable label for a PROV entity.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/D">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/R">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
-    <rdfs:label>D</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-action#D</rdfs:isDefinedBy>
+    <rdfs:label>R</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-action#R"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PUBHLTH">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HOPERAT">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>PUBHLTH</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#PUBHLTH</rdfs:isDefinedBy>
+    <rdfs:label>HOPERAT</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#HOPERAT"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-e2oitaxu8qmc3tmv354ytkz7">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-m5mmhesnjwbf52fwdo8jzqxp">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType"/>
+    <rdfs:label>Code System: NHANES Prevention Reason</rdfs:label>
+    <rdfs:comment>The code system of a coded value, fixed: NHANES's prevention reason codes, defined in the RXQ_RX_J documentation (https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RXQ_RX_J.htm). Not ICD-10-CM. FHIR Coding.system.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/system-nhanes-rx-reason"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <skos:exactMatch rdf:resource="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RXQ_RX_J.htm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-luytlavs40g71vp1hsf12ve0">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
+    <rdfs:label>Generated At</rdfs:label>
+    <rdfs:comment>When the entity was generated (prov:generatedAtTime).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/generated-at-time"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#generatedAtTime"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-yk5nrxndulhebpi3hiywk8u8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yfhcn4ujfgqko6zd1j0iodjz">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Agent Identifier</rdfs:label>
-    <rdfs:comment>The identifier of a PROV agent: a URI or another globally unique identifier.</rdfs:comment>
+    <rdfs:label>Activity Identifier</rdfs:label>
+    <rdfs:comment>The identifier of a PROV activity: a URI or another globally unique identifier.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/activity-identifier"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/identifier"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-wr06h54xqqw2q9id8i9673jy"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-r8yi1a5q5vamxa9oax3decwa">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-e81q10qaepnka2jia3apted1">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Associated With Reference</rdfs:label>
+    <rdfs:comment>The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-associated-with-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-r48alj7hc3797qfjnf2uj71n"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yht0x4rmqyu32sd90jl0rzbo">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Days</rdfs:label>
+    <rdfs:comment>A duration in days.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/units-days"/>
+    <dcterms:source rdf:resource="http://qudt.org/"/>
+    <skos:closeMatch rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-s7h1g0a5mndprwfk38ypflwu">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>Medication Reason 2</rdfs:label>
+    <rdfs:label>PROV Agent</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/prov-agent"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-c179ilk2ns15cd5rzzdfd6f6"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-s8glan51q6x9dcug4s5oltac">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Was Derived From Reference</rdfs:label>
-    <rdfs:comment>The entity this entity was derived from (prov:wasDerivedFrom). Holds the IRI of the referenced thing.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/4">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/M">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
-    <rdfs:label>4</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-outcome#4</rdfs:isDefinedBy>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
+    <rdfs:label>M</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality#M"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-zgnshka17odaq1oroprf59uq">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
     <rdfs:label>Agent Name</rdfs:label>
     <rdfs:comment>The name of the agent (foaf:name).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/agent-name"/>
+    <skos:exactMatch rdf:resource="http://xmlns.com/foaf/0.1/name"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-xxe21o9ojzmy9wxxky1tnmog"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-diazzuoyvp2ahyt34za2oct8">
-    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Agent Organization Name</rdfs:label>
-    <rdfs:comment>The organization the agent belongs to or is.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Entity">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/EmptyCollection">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
-    <rdfs:label>Entity</rdfs:label>
-    <rdfs:isDefinedBy>http://www.w3.org/ns/prov#Entity</rdfs:isDefinedBy>
+    <rdfs:label>EmptyCollection</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#EmptyCollection"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HOPERAT">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/4">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
-    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
-    <rdfs:label>HOPERAT</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-ActReason#HOPERAT</rdfs:isDefinedBy>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
+    <rdfs:label>4</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-outcome#4"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-rroiv41j2gljpn25ivl25i02">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transformer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>transformer</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#transformer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-g59d6kmh6yzt1o2ljjbwd1m1">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>Activity Type</rdfs:label>
-    <rdfs:comment>The kind of activity, in the vocabulary of the domain (prov:type).</rdfs:comment>
+    <rdfs:label>Acted On Behalf Of Reference</rdfs:label>
+    <rdfs:comment>The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/acted-on-behalf-of-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#actedOnBehalfOf"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-og08xf6bu928uuz6t3y0e23f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/SoftwareAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2"/>
+    <rdfs:label>SoftwareAgent</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/N">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
+    <rdfs:label>N</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/COC">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>COC</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#COC"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-b3vnpkq9r0jq5iaxfhkw2ik0">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>FAIR Pipeline Identifier</rdfs:label>
+    <rdfs:comment>The identifier of the pipeline that created the record from a federal source file (PROV agent identifier; the audit's system id).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="https://github.com/SemanticDataCharter/FAIR_Data_Demo"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/fair-system-identifier"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-k3rgauqfh9vs4bqq5q4nsbp4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/performer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>performer</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#performer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityOngoing">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
+    <rdfs:label>ActivityOngoing</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dpv#ActivityOngoing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/0">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
+    <rdfs:label>0</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-outcome#0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/TREAT">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>TREAT</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#TREAT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-uqeh9hkwd3a9ty77n1gvopxg">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Revision Of Reference</rdfs:label>
+    <rdfs:comment>The entity this entity revises (prov:wasRevisionOf). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-revision-of-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasRevisionOf"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lghqkvp7vapqk10l248kzqs8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xdi5zn4v7qusx3sxuevhn0pz">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
+    <rdfs:label>Audit Event</rdfs:label>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-event"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/StructureDefinition/AuditEvent"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-t2tvd3wylxrstdeu5aw6gkw1"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/C">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
     <rdfs:label>C</rdfs:label>
-    <rdfs:isDefinedBy>http://hl7.org/fhir/audit-event-action#C</rdfs:isDefinedBy>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-action#C"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-d2gn54secwgfuc02zjecjags">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-f0rsytc7qo3amp4fg4mkiv09">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#DMType"/>
-    <rdfs:label>NHANES Medication 4.5.0</rdfs:label>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Respondent Sequence Number (SEQN)</rdfs:label>
+    <rdfs:comment>The NHANES respondent sequence number, the identifier every NHANES file carries for a participant (SEQN).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-respondent-sequence-number"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/DEMO_J.htm#SEQN"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-uto4zszvpicva38wx77knz5y"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vfpaxur2fvf0tzwg94aotqed">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/enterer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>enterer</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#enterer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/8">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
+    <rdfs:label>8</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-outcome#8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-yej7nef77lfjfljpm36w5fx7">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
-    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"/>
-    <rdfs:label>FAIR Source File</rdfs:label>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"/>
+    <rdfs:label>Invalidated At</rdfs:label>
+    <rdfs:comment>When the entity ceased to be usable (prov:invalidatedAtTime).</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/invalidated-at-time"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#invalidatedAtTime"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-hswapeutuik067dokidnbv88"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/M">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lbz0n3t5ggbamot6ktib1vd0">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Audit Agent Reference</rdfs:label>
+    <rdfs:comment>The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-agent-reference"/>
+    <skos:exactMatch rdf:resource="http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.agent.who"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-dkc2ccj5te35z9gd4bu1blcq"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vl8b0lo3pkql6ek9xnmhhgxl">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Generic Drug Code (RXDDRGID)</rdfs:label>
+    <rdfs:comment>The NHANES generic drug code (RXDDRGID), the agency's own identifier from the Lexicon Plus database; not an RxNorm code, so it is not presented as one.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/fair/nhanes-generic-drug-code"/>
+    <dcterms:source rdf:resource="https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2017"/>
+    <rdfs:seeAlso rdf:resource="https://wwwn.cdc.gov/Nchs/Nhanes/2017-2018/RXQ_RX_J.htm#RXDDRGID"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-wypildaam8rrd87zkkjxl732"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-wajedlimje6qywslsmgjf7yu">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Audit Event Identifier</rdfs:label>
+    <rdfs:comment>The identifier of the audit event.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:source rdf:resource="http://hl7.org/fhir/R4/"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/audit-event-identifier"/>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/identifier"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-fjhgr5fyqxt2crmg2cb5c513"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-vebq05x1azwstngz1fiuipxe">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Ended By Reference</rdfs:label>
+    <rdfs:comment>The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-ended-by-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasEndedBy"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-ueb5g1ojzlwwt0mnds5zb6wl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/E">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
+    <rdfs:label>E</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-action#E"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transmitter">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>transmitter</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#transmitter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/R">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
-    <rdfs:label>M</rdfs:label>
-    <rdfs:isDefinedBy>http://terminology.hl7.org/CodeSystem/v3-Confidentiality#M</rdfs:isDefinedBy>
+    <rdfs:label>R</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality#R"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/editor">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl"/>
+    <rdfs:label>editor</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/provenance-participant-type#editor"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityPlanned">
     <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
     <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
     <rdfs:label>ActivityPlanned</rdfs:label>
-    <rdfs:isDefinedBy>https://w3id.org/dpv#ActivityPlanned</rdfs:isDefinedBy>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dpv#ActivityPlanned"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-cdbzc0blnnj8q2bjxrk5zz5c">
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45/xdtoken-value/No">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-dzwgxkvdg5qjj16cqih8qw45"/>
+    <rdfs:label>No</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://loinc.org/LA32-8/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityProposed">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew"/>
+    <rdfs:label>ActivityProposed</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dpv#ActivityProposed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/D">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk"/>
+    <rdfs:label>D</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-action#D"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HRESCH">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>HRESCH</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#HRESCH"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-oa9ri67mkfd2nnk9gqh1q7d0">
     <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
     <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
-    <rdfs:label>System Identifier</rdfs:label>
-    <rdfs:comment>The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).</rdfs:comment>
+    <rdfs:label>Was Attributed To Reference</rdfs:label>
+    <rdfs:comment>The agent this entity is attributed to (prov:wasAttributedTo). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-attributed-to-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasAttributedTo"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-kqlatg3rz00z58muv7j8toyl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HPAYMT">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>HPAYMT</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#HPAYMT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/ETREAT">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>ETREAT</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#ETREAT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-xuup8sfy7ed8noq4ilzsdzql">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"/>
+    <rdfs:label>Was Informed By Reference</rdfs:label>
+    <rdfs:comment>An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.</rdfs:comment>
+    <dcterms:publisher rdf:resource="https://axius-sdc.com"/>
+    <dcterms:identifier rdf:resource="https://axius-sdc.com/library/provgov/was-informed-by-reference"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/prov#wasInformedBy"/>
+    <dcterms:source rdf:resource="https://www.w3.org/TR/prov-o/"/>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-qh84jdzp1kxt85aq4ilo0svk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/12">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v"/>
+    <rdfs:label>12</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://hl7.org/fhir/audit-event-outcome#12"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PATRQT">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>PATRQT</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#PATRQT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn/xdstring-value/items">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-c3ycqqk7ns1bvmsc0ricnsbn"/>
+    <rdfs:label>items</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/vocab/unit/NUM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-d2gn54secwgfuc02zjecjags">
+    <rdf:type rdf:resource="https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"/>
+    <sdc4-meta:isConstrainedByRmComponent rdf:resource="https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#DMType"/>
+    <rdfs:label>NHANES Medication 4.5.0</rdfs:label>
+    <prov:wasRevisionOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-plc9gto1kzy244g1r2op257f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb/xdtoken-value/Entity">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-nl0mwmfibpkq2gbworew99fb"/>
+    <rdfs:label>Entity</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HMARKT">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>HMARKT</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#HMARKT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/L">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9"/>
+    <rdfs:label>L</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-Confidentiality#L"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn/xdtoken-value/Quotation">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-quojfccbkk4sp20pdk76vsgn"/>
+    <rdfs:label>Quotation</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov#Quotation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/CLINTRCH">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+    <rdfs:subPropertyOf rdf:resource="https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr"/>
+    <rdfs:label>CLINTRCH</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://terminology.hl7.org/CodeSystem/v3-ActReason#CLINTRCH"/>
   </rdf:Description>
 </rdf:RDF>

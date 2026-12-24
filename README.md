@@ -227,7 +227,7 @@ FAIR_Data_Demo/
 ├── records/                     # the 266 component records, as reviewed
 ├── review/                      # the review sheets (every record accepted, every first-build record retired)
 ├── sdcstudio_downloads/         # the seven model packages and generated apps, verbatim
-├── sparql/                      # the six cross-study queries and what they returned
+├── sparql/                      # the seven cross-study queries and what they returned
 ├── source_data/                 # the federal files (not committed; README says where)
 ├── scripts/                     # convert_xpt_to_csv.py, and the first build's pipeline as history
 └── models-4.2.0.json            # every model's ct_id and what it revises

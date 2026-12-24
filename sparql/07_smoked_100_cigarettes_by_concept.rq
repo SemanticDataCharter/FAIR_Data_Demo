@@ -1,0 +1,31 @@
+# Smoked at least 100 cigarettes, joined on the concept. NHANES (SMQ020) and BRFSS (SMOKE100) each
+# keep the question in a component of their own, and the two models share neither. Both components
+# link to the same LOINC term, 63581-3, so the query names the term and no component. To ask about
+# another concept, change the IRI in VALUES.
+#
+# Read link_strength before comparing. exactMatch says the component means the concept. closeMatch,
+# which both components carry here, says it is similar: check the wording, the answers and the units.
+# The counts are records, not prevalence: the surveys' weights are not applied.
+#
+# The links come from the models' own .ttl and .rdf files (mediafiles/dmlib), as SDCStudio 4.37.5 writes
+# them. Files from 4.37.3 or earlier have no SKOS links, and with those this returns no rows.
+PREFIX sdc4: <https://semanticdatacharter.com/ns/sdc4/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc:   <http://purl.org/dc/elements/1.1/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?study ?component_label ?link_strength ?answer (COUNT(DISTINCT ?inst) AS ?records) (SAMPLE(?inst) AS ?inst_2)
+WHERE {
+  # The components that link to the concept, found first so the record pattern below is bound.
+  {
+    SELECT DISTINCT ?mc ?link_strength WHERE {
+      VALUES ?concept { <https://loinc.org/63581-3/> }
+      VALUES (?match ?link_strength) { (skos:exactMatch "exactMatch") (skos:closeMatch "closeMatch") }
+      ?mc ?match ?concept .
+    }
+  }
+  ?r rdf:reifies <<?mc ?vp ?answer>> ; sdc4:inInstance ?inst ; sdc4:inDataModel ?dm ; rdfs:label ?component_label .
+  ?dm dc:title ?study . FILTER(CONTAINS(?study, " "))
+}
+GROUP BY ?study ?component_label ?link_strength ?answer
+ORDER BY ?study DESC(?records)

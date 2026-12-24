@@ -46,6 +46,12 @@ QUERY_CATALOG = {
         'description': 'Gender and race/ethnicity as every study carries them, harmonized on the Default and NIH CDE components.',
         'domains': ['NHANES', 'BRFSS', 'CMS'],
     },
+    7: {
+        'file': '07_smoked_100_cigarettes_by_concept.rq',
+        'title': 'Smoked 100 Cigarettes, by Concept',
+        'description': 'Two studies, two different components, one LOINC term. The query names the term and no component.',
+        'domains': ['NHANES', 'BRFSS'],
+    },
 }
 
 

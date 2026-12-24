@@ -2,11 +2,11 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
-## Unreleased
+## 4.5.1 (2026-12-24)
 
 **The graph files carry the models' concept links.** SDCStudio up to 4.37.3 left the SKOS links out of a model's `.ttl`,
 `.rdf` and `.gql`, and wrote them as text in the `.jsonld`. SDCStudio 4.37.5 rebuilt those four files for the published
-models, and the seven models' are replaced here. The schemas, templates and records are unchanged. Some enumeration
+models, and the seven models' are replaced here, in the app and in `sdcstudio_downloads/models/`. The schemas, templates and records are unchanged. Some enumeration
 value IRIs are corrected (`%2520` is now `%20`).
 
 - **New query 7, Smoked 100 Cigarettes by Concept:** NHANES and BRFSS each ask the question in a component of their own.
@@ -16,6 +16,9 @@ value IRIs are corrected (`%2520` is now `%20`).
   did not draw eight shared components. Each now names the current component.
 - **A test holds the queries and the entity graph to the models:** every component they name must be in one of the
   seven schemas, and the graph files must carry every SKOS link their schema has.
+- The enrichment client keeps SDCStudio's refusal text, and says the key it needs is a build key.
+
+A store that is already loaded keeps the old links until the model files are loaded again.
 
 ## 4.5.0 (2026-12-08)
 

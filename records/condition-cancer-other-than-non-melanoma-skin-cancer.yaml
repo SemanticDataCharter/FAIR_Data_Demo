@@ -1,0 +1,17 @@
+key: condition-cancer-other-than-non-melanoma-skin-cancer
+label: 'Condition: Cancer Other Than Non-Melanoma Skin Cancer'
+type: XdToken
+description: Whether the person has cancer other than non-melanoma skin cancer (part of SNOMED CT 363346000), on the basis the record states in
+  its Condition Indicator Basis. Asked as melanoma or any other types of cancer, after a question of its own on skin cancer that is not melanoma
+  (CHCSCNC1). Carried by BRFSS CHCOCNC1.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: skos:broadMatch
+  iri: http://snomed.info/id/363346000
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

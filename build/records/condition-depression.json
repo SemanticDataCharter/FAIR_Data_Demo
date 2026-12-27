@@ -1,7 +1,7 @@
 {
   "tiny_id": "condition-depression",
   "label": "Condition: Depression",
-  "description": "Whether the person has depression (Depression, SNOMED CT 35489007), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS ADDEPEV3, CMS SP_DEPRESSN.",
+  "description": "Whether the person has depression (SNOMED CT 35489007), on the basis the record states in its Condition Indicator Basis. Asked as a depressive disorder, including depression, major depression, dysthymia or minor depression. Carried by BRFSS ADDEPEV3.",
   "sdc_type": "XdToken",
   "excluded": false,
   "constraints": {
@@ -55,7 +55,7 @@
     }
   ],
   "identity_status": "none",
-  "supersedes_ct_id": null,
+  "supersedes_ct_id": "kq2x1sgy3wjwp5hbcucw2y5r",
   "members": [],
   "flags": [],
   "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"

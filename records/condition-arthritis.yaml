@@ -1,8 +1,8 @@
 key: condition-arthritis
 label: 'Condition: Arthritis'
 type: XdToken
-description: 'Whether the person has arthritis (Arthritis, SNOMED CT 3723001), on the basis the record states in its Condition Indicator Basis:
-  told by a health professional, or found in claims. Carried by NHANES MCQ160A, BRFSS HAVARTH4, CMS SP_RA_OA.'
+description: Whether the person has arthritis (SNOMED CT 3723001), on the basis the record states in its Condition Indicator Basis. Asked as arthritis;
+  gout is asked apart (MCQ160N). Carried by NHANES MCQ160A.
 source:
   name: FAIR Data Demo
 links:
@@ -14,3 +14,4 @@ enumeration:
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: pz3hm1xw6934t1ypypmljvnw

@@ -1,0 +1,16 @@
+key: condition-ischemic-heart-disease
+label: 'Condition: Ischemic Heart Disease'
+type: XdToken
+description: Whether the person has ischemic heart disease (SNOMED CT 414545008), on the basis the record states in its Condition Indicator Basis.
+  Heart attack, angina and other ischemic heart disease (ICD-9-CM 410 to 414), and bypass and stent procedures. Carried by CMS SP_ISCHMCHT.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/414545008
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

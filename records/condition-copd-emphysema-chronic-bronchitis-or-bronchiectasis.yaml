@@ -1,0 +1,25 @@
+key: condition-copd-emphysema-chronic-bronchitis-or-bronchiectasis
+label: 'Condition: COPD, Emphysema, Chronic Bronchitis or Bronchiectasis'
+type: XdToken
+description: Whether the person has COPD, emphysema, chronic bronchitis or bronchiectasis (SNOMED CT 13645005, 87433001, 63480004, 12295008),
+  on the basis the record states in its Condition Indicator Basis. ICD-9-CM 491, 492, 494 and 496. Carried by CMS SP_COPD.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/13645005
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/87433001
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/63480004
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/12295008
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

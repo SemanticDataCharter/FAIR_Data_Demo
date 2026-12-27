@@ -1,0 +1,80 @@
+{
+  "tiny_id": "condition-breast-colorectal-prostate-or-lung-cancer",
+  "label": "Condition: Breast, Colorectal, Prostate or Lung Cancer",
+  "description": "Whether the person has breast, colorectal, prostate or lung cancer (SNOMED CT 254837009, 1286877004, 399068003, 363358000), on the basis the record states in its Condition Indicator Basis. These four only, carcinoma in situ among them; the breast cancer codes are those for women. Carried by CMS SP_CNCR.",
+  "sdc_type": "XdToken",
+  "excluded": false,
+  "constraints": {
+    "enums": [
+      "Yes",
+      "No"
+    ],
+    "enum_descr": [
+      "Yes",
+      "No"
+    ],
+    "definitions": [
+      "https://loinc.org/LA33-6/",
+      "https://loinc.org/LA32-8/"
+    ]
+  },
+  "enumeration": [
+    {
+      "value": "Yes",
+      "definition": "https://loinc.org/LA33-6/"
+    },
+    {
+      "value": "No",
+      "definition": "https://loinc.org/LA32-8/"
+    }
+  ],
+  "links": [
+    {
+      "predicate": "dcterms:identifier",
+      "iri": "https://axius-sdc.com/library/fair/condition-breast-colorectal-prostate-or-lung-cancer",
+      "basis": "mechanical",
+      "note": "library slot; stable across revisions"
+    },
+    {
+      "predicate": "dcterms:source",
+      "iri": "https://github.com/SemanticDataCharter/FAIR_Data_Demo",
+      "basis": "mechanical",
+      "note": "FAIR Data Demo"
+    },
+    {
+      "predicate": "dcterms:publisher",
+      "iri": "https://axius-sdc.com",
+      "basis": "mechanical",
+      "note": "Axius SDC, Inc."
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/254837009",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/1286877004",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/399068003",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/363358000",
+      "basis": "concept",
+      "note": ""
+    }
+  ],
+  "identity_status": "none",
+  "supersedes_ct_id": null,
+  "members": [],
+  "flags": [],
+  "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"
+}

@@ -1,7 +1,7 @@
 {
   "tiny_id": "condition-indicator-basis",
   "label": "Condition Indicator Basis",
-  "description": "How a study established its chronic condition indicators: the person's report of what a health professional told them (NHANES, BRFSS) or the presence of qualifying diagnosis codes in claims (CMS). Stated once per record so the three studies compare on equal terms.",
+  "description": "How a study established its chronic condition indicators: the person's report of what a health professional ever told them (NHANES, BRFSS), or qualifying codes on the claims of one year (CMS, the reference year). Stated once per record, because an answer about a lifetime and a flag about a year are not the same evidence.",
   "sdc_type": "XdToken",
   "excluded": false,
   "constraints": {
@@ -55,7 +55,7 @@
     }
   ],
   "identity_status": "close",
-  "supersedes_ct_id": null,
+  "supersedes_ct_id": "t1xexhu8x793xjanwmrm56dq",
   "members": [],
   "flags": [],
   "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"

@@ -33,7 +33,7 @@
     }
   ],
   "identity_status": "exact",
-  "supersedes_ct_id": "sbzj7kpa1ew9aj60to9wjegm",
+  "supersedes_ct_id": null,
   "members": [
     "https://axius-sdc.com/library/default/administrative-gender",
     "nhanes-gender-code",

@@ -1,7 +1,7 @@
 {
   "tiny_id": "condition-kidney-disease",
   "label": "Condition: Kidney Disease",
-  "description": "Whether the person has kidney disease (Kidney Disease, SNOMED CT 709044004), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS CHCKDNY2, CMS SP_CHRNKIDN.",
+  "description": "Whether the person has kidney disease (SNOMED CT 90708001), on the basis the record states in its Condition Indicator Basis. Asked as kidney disease, not including kidney stones, bladder infection or incontinence. Carried by BRFSS CHCKDNY2.",
   "sdc_type": "XdToken",
   "excluded": false,
   "constraints": {
@@ -49,13 +49,13 @@
     },
     {
       "predicate": "dcterms:subject",
-      "iri": "http://snomed.info/id/709044004",
+      "iri": "http://snomed.info/id/90708001",
       "basis": "concept",
       "note": ""
     }
   ],
   "identity_status": "none",
-  "supersedes_ct_id": null,
+  "supersedes_ct_id": "fec7opy5hdofd8a97mwcaxjj",
   "members": [],
   "flags": [],
   "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"

@@ -1,0 +1,16 @@
+key: condition-heart-failure
+label: 'Condition: Heart Failure'
+type: XdToken
+description: Whether the person has heart failure (SNOMED CT 84114007), on the basis the record states in its Condition Indicator Basis. Every
+  kind of heart failure in ICD-9-CM 428, congestive or not, with rheumatic and hypertensive heart failure. Carried by CMS SP_CHF.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/84114007
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

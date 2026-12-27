@@ -1,8 +1,8 @@
 key: condition-coronary-heart-disease
 label: 'Condition: Coronary Heart Disease'
 type: XdToken
-description: 'Whether the person has coronary heart disease (Coronary Heart Disease, SNOMED CT 53741008), on the basis the record states in its
-  Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160C, BRFSS CVDCRHD4, CMS SP_ISCHMCHT.'
+description: Whether the person has coronary heart disease (SNOMED CT 53741008), on the basis the record states in its Condition Indicator Basis.
+  Angina is asked apart (MCQ160D). Carried by NHANES MCQ160C.
 source:
   name: FAIR Data Demo
 links:
@@ -14,3 +14,4 @@ enumeration:
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: jmo8nz2e7f655nhlf5psynlc

@@ -1,8 +1,8 @@
 key: brfss-chronic-conditions
 label: BRFSS Chronic Conditions
 type: Cluster
-description: 'The chronic health conditions section: the shared chronic condition indicators on a self-report basis, and whether asthma persists.
-  Members: Chronic Condition Indicators; Still Have Asthma (ASTHNOW).'
+description: 'The chronic health conditions section: the chronic condition indicators on a self-report basis, the agency''s own diabetes coding,
+  and whether asthma persists. Members: Chronic Condition Indicators; Diabetes Status (DIABETE4); Still Have Asthma (ASTHNOW).'
 source:
   name: BRFSS 2022
 links:
@@ -11,4 +11,6 @@ links:
   basis: standard
 members:
 - chronic-condition-indicators
+- brfss-diabetes-status
 - brfss-still-have-asthma
+supersedes: vutu8bgecc0beetscmdvk11c

@@ -1,7 +1,7 @@
 {
   "tiny_id": "condition-diabetes",
   "label": "Condition: Diabetes",
-  "description": "Whether the person has diabetes (Diabetes, SNOMED CT 73211009), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS DIABETE4, CMS SP_DIABETES.",
+  "description": "Whether the person has diabetes (SNOMED CT 73211009), on the basis the record states in its Condition Indicator Basis. Diabetes only during pregnancy, and pre-diabetes, are not counted: CMS's codes leave them out, and a BRFSS record keeps them in the agency's own coding (Diabetes Status, DIABETE4). Carried by BRFSS DIABETE4, CMS SP_DIABETES.",
   "sdc_type": "XdToken",
   "excluded": false,
   "constraints": {
@@ -55,7 +55,7 @@
     }
   ],
   "identity_status": "none",
-  "supersedes_ct_id": null,
+  "supersedes_ct_id": "bq1848nkj1vztl5ej911rqqs",
   "members": [],
   "flags": [],
   "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"

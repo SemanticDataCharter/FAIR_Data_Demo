@@ -1,0 +1,29 @@
+key: condition-arthritis-gout-lupus-or-fibromyalgia
+label: 'Condition: Arthritis, Gout, Lupus or Fibromyalgia'
+type: XdToken
+description: Whether the person has arthritis, gout, lupus or fibromyalgia (SNOMED CT 3723001, 69896004, 90560007, 200936003, 203082005), on the
+  basis the record states in its Condition Indicator Basis. Asked as some form of arthritis, rheumatoid arthritis, gout, lupus or fibromyalgia;
+  the interviewer's list also counts tendonitis, bursitis, carpal tunnel syndrome and others. Carried by BRFSS HAVARTH4.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/3723001
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/69896004
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/90560007
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/200936003
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/203082005
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

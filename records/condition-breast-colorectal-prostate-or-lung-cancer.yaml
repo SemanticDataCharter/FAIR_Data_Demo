@@ -1,0 +1,26 @@
+key: condition-breast-colorectal-prostate-or-lung-cancer
+label: 'Condition: Breast, Colorectal, Prostate or Lung Cancer'
+type: XdToken
+description: Whether the person has breast, colorectal, prostate or lung cancer (SNOMED CT 254837009, 1286877004, 399068003, 363358000), on the
+  basis the record states in its Condition Indicator Basis. These four only, carcinoma in situ among them; the breast cancer codes are those for
+  women. Carried by CMS SP_CNCR.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/254837009
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/1286877004
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/399068003
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/363358000
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

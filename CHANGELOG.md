@@ -2,6 +2,26 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
+## 4.6.0 (prepared, not released)
+
+**One condition indicator per definition.** Studies shared a condition component wherever the name matched, though the
+questions and code lists behind it differ. BRFSS asks about COPD, emphysema or chronic bronchitis in one question; NHANES
+asks about each apart; CMS's flag adds bronchiectasis. An indicator is now shared only where the sources ask the same thing.
+
+- **Shared:** asthma, heart attack and stroke (NHANES, BRFSS) and diabetes (BRFSS, CMS). The condition basis is still
+  shared by all three.
+- **Now apart, 12 new components:** arthritis, coronary heart disease, COPD and cancer each have one component per study;
+  heart failure, stroke or transient ischemic attack, depression or bipolar disorder, and chronic kidney disease are CMS's own.
+- **The SNOMED CT subjects say what each covers,** so a question about COPD can still reach all three studies by concept.
+- **Skin Cancer is Skin Cancer Other Than Melanoma,** as BRFSS asks it; melanoma is asked with the other cancers.
+- **Diabetes only during pregnancy is no longer a Yes on the shared indicator:** CMS's codes leave it out. A new component,
+  Diabetes Status (DIABETE4), keeps the agency's own answer, with pre-diabetes.
+- The basis says that a claims flag is about one year and a survey answer about a lifetime.
+- A test holds each generator to the definitions in `build/author.py`.
+
+The generators name components that are published with this release; until then they do not run against the 4.5.0 models.
+The component ids in query 4 and the counts in the guides are taken from the published models at release.
+
 ## 4.5.1 (2026-12-24)
 
 **The graph files carry the models' concept links.** SDCStudio up to 4.37.3 left the SKOS links out of a model's `.ttl`,

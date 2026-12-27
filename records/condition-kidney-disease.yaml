@@ -1,16 +1,17 @@
 key: condition-kidney-disease
 label: 'Condition: Kidney Disease'
 type: XdToken
-description: 'Whether the person has kidney disease (Kidney Disease, SNOMED CT 709044004), on the basis the record states in its Condition Indicator
-  Basis: told by a health professional, or found in claims. Carried by BRFSS CHCKDNY2, CMS SP_CHRNKIDN.'
+description: Whether the person has kidney disease (SNOMED CT 90708001), on the basis the record states in its Condition Indicator Basis. Asked
+  as kidney disease, not including kidney stones, bladder infection or incontinence. Carried by BRFSS CHCKDNY2.
 source:
   name: FAIR Data Demo
 links:
 - predicate: dcterms:subject
-  iri: http://snomed.info/id/709044004
+  iri: http://snomed.info/id/90708001
   basis: concept
 enumeration:
 - value: 'Yes'
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: fec7opy5hdofd8a97mwcaxjj

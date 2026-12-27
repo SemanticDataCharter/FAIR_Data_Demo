@@ -178,7 +178,7 @@ CONDITIONS = {   # key: (label, SNOMED CT concepts, NHANES variable, BRFSS varia
     "depression-or-bipolar-disorder": ("Depression or Bipolar Disorder", "35489007 13746004", None, None, "SP_DEPRESSN", "The codes count depressive disorders and, of the bipolar disorders, those whose latest episode was depressed or mixed and the other bipolar disorders (ICD-9-CM 296.5, 296.6, 296.89)."),
     "kidney-disease": ("Kidney Disease", "90708001", None, "CHCKDNY2", None, "Asked as kidney disease, not including kidney stones, bladder infection or incontinence."),
     "chronic-kidney-disease": ("Chronic Kidney Disease", "709044004", None, None, "SP_CHRNKIDN", "Chronic kidney disease is CMS's name for it; the codes also count acute kidney failure, tumors of the kidney and hydronephrosis."),
-    "diabetes": ("Diabetes", "73211009", None, "DIABETE4", "SP_DIABETES", "Diabetes only during pregnancy, and pre-diabetes, are not counted: CMS's codes leave them out, and a BRFSS record keeps them in the agency's own coding (Diabetes Status, DIABETE4)."),
+    "diabetes": ("Diabetes", "73211009", None, "DIABETE4", "SP_DIABETES", "Diabetes only during pregnancy, and pre-diabetes or borderline diabetes, are recorded as No here, because CMS's codes leave them out; a BRFSS record keeps the agency's own answer in Diabetes Status (DIABETE4)."),
     "alzheimers-disease": ("Alzheimer's Disease or Related Disorder", "26929004 52448006", None, None, "SP_ALZHDMTA", "The codes count Alzheimer's disease, the other dementias and senility."),
     "osteoporosis": ("Osteoporosis", "64859006", None, None, "SP_OSTEOPRS", ""),
     "high-blood-pressure": ("High Blood Pressure", "38341003", None, "BPHIGH6", None, ""),

@@ -123,10 +123,11 @@ marital status, income, insurance and employment; FHIR for blood pressure,
 vital signs, laboratory results, encounters, coverage and medication orders;
 ProvGov for provenance and audit. What the studies share and no library holds
 is authored once in this project: smoking status on the LOINC 72166-2 answer
-list, twenty-one chronic-condition indicators each with a SNOMED CT subject
+list, thirty-three chronic-condition indicators each with a SNOMED CT subject
 and a companion basis component ("told by a health professional" or "found in
-claims"), general health, veteran status. Every study that measures one
-composes the same one.
+claims"), general health, veteran status. Studies that ask the same thing
+compose the same component; where the question or the code list differs, each
+has its own.
 
 Measured on the loaded store by the console's first question:
 

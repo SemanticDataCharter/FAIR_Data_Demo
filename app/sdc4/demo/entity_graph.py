@@ -51,20 +51,21 @@ JOIN_KEYS: Dict[str, Dict[str, str]] = {
 #: component, an edge from every record that carries it, labelled with the record's
 #: value. That is the claim of this demonstration drawn as a thing on the screen.
 SHARED_COMPONENTS: Dict[str, str] = {
-    'fwel10t0k8pnxnpvh0sc3fug': 'Smoking Status',
-    't1xexhu8x793xjanwmrm56dq': 'Condition Indicator Basis',
-    'bq1848nkj1vztl5ej911rqqs': 'Condition: Diabetes',
-    'qbjcujtims84q9neeh8561li': 'Condition: Asthma',
-    'moqy6wwo2lailptfr29d4jgv': 'Condition: Stroke',
-    'lasx9q9q5wgyvtnwtzjth55m': 'Race/Ethnicity Self-Identification',
-    'z9rwcfn0e4esjq6nx1m50rh1': 'Administrative Gender',
-    'nhj0abes33kf3ku6jypw87ib': 'Age',
-    'rh1qa9pnic6px4p68wy4n3g0': 'Systolic Blood Pressure',
-    'l6c8c63zfuuur6hoy3mbje5e': 'Diastolic Blood Pressure',
-    'txjn2bktuo2rpq34sx9jf50c': 'Heart Rate',
-    'epkiv5tjehgc94m17sxyi4g6': 'Marital Status',
-    'foc9u5tdelz00c8duj4da09q': 'Current Educational Attainment',
-    'e57oiwd36dqgjfs25bxakvyy': 'Veteran Status',
+    'ux0ja75r42wwxr0zaa7f821t': 'Smoking Status',
+    'wm8ai78bka9f163785u3pm28': 'Condition Indicator Basis',
+    'hnagitqufjif3d7lge2b3vuf': 'Condition: Diabetes',
+    'hakj1nd12dt7a2z166sck7m0': 'Condition: Asthma',
+    'ila7kaxmpi0s5edpt8pjc9ab': 'Condition: Heart Attack',
+    'y4o5ecn7gd9wnenvxeoag1yj': 'Condition: Stroke',
+    'atui5jlnlhe66zl6stvma68u': 'Race/Ethnicity Self-Identification',
+    'wntfb7n5q8d2p2hqaq13zqcn': 'Administrative Gender',
+    'yvnug8v3613r2vpy69ql7xik': 'Age',
+    'uizk8qqqjc3awwrk8okk5kuf': 'Systolic Blood Pressure',
+    'atz2jr718f845isodgq7pqpb': 'Diastolic Blood Pressure',
+    'vaao3b5d5xdrmsxlm61p35f8': 'Heart Rate',
+    'a3mm93hv6zc05vxxi19r3nvz': 'Marital Status',
+    'swb66s0z5o4wdtzp9dyt3lss': 'Current Educational Attainment',
+    'zzfz87h2h6dsgngg8pmiewk7': 'Veteran Status',
 }
 
 #: Party references (a record's provider party) carry the registry number of a
@@ -74,13 +75,13 @@ PARTY_REF_PREFIX = 'urn:fair-data-demo:party:'   # no record carries a party ref
 #: Which components name a record on screen, per data model. First present wins,
 #: several are joined with a space (given name + surname).
 TITLE_LABELS: Dict[str, List[List[str]]] = {
-    'iaffblv1bi8vnevlw001yxln': [['Respondent Sequence Number (SEQN)']],                       # NHANES Participant
-    'd2gn54secwgfuc02zjecjags': [['Generic Drug Name (RXDDRUG)'], ['Respondent Sequence Number (SEQN)']],   # NHANES Medication
-    'evrcleb8cgcwvt6x4hc1s769': [['Annual Sequence Number (SEQNO)']],                          # BRFSS Respondent
-    'h5bxv1zp7498lkpe7l0n43dk': [['Beneficiary Code (DESYNPUF_ID)']],                          # CMS Beneficiary
-    'hsf1h3w6ltspa1u75zxiyqpk': [['Claim ID (CLM_ID)']],                                       # CMS Inpatient Claim
-    'zr1ocetljznrrn8cmc06t96g': [['Claim ID (CLM_ID)']],                                       # CMS Outpatient Claim
-    'ivxef4mw9zbocfvguzj3j7rw': [['Prescription Drug Event ID (PDE_ID)']],                     # CMS Prescription Drug Event
+    'gmlhgjf08z4xitgftov7h4zb': [['Respondent Sequence Number (SEQN)']],                       # NHANES Participant
+    'tndwtr3a7jjpqts8sfelkqac': [['Generic Drug Name (RXDDRUG)'], ['Respondent Sequence Number (SEQN)']],   # NHANES Medication
+    'hutkp0naj21odlwfviv4zo9z': [['Annual Sequence Number (SEQNO)']],                          # BRFSS Respondent
+    'qrdmr7j6g9n1mo3rktturtvb': [['Beneficiary Code (DESYNPUF_ID)']],                          # CMS Beneficiary
+    'ewips32i1pi9svc1uqklel21': [['Claim ID (CLM_ID)']],                                       # CMS Inpatient Claim
+    'gd1rti59u4x0suuwcdvokm2y': [['Claim ID (CLM_ID)']],                                       # CMS Outpatient Claim
+    'sp22kdgwybaumovmrbpw50tl': [['Prescription Drug Event ID (PDE_ID)']],                     # CMS Prescription Drug Event
 }
 
 MAX_RECORDS = 150

@@ -1,7 +1,8 @@
-# Chronic conditions by study and by the basis each study established them on. Every condition
-# indicator is one component composed by every study that carries it; the basis (a professional's
-# diagnosis as the person reports it, or a claims-based algorithm) is stated on each record, so the
-# comparison is honest about what is being compared. The twenty-one condition components are
+# Chronic conditions by study and by the basis each study established them on. A condition
+# indicator is one component wherever the sources ask the same thing (diabetes in BRFSS and CMS,
+# asthma, heart attack and stroke in NHANES and BRFSS) and a component of its own where the
+# questions or the code lists differ; the basis (a professional's diagnosis as the person reports
+# it, or a claims-based algorithm) is stated on each record. The 33 condition components are
 # named, and the basis reifier is reached by the IRI it has in each record.
 PREFIX sdc4: <https://semanticdatacharter.com/ns/sdc4/>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -9,15 +10,18 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dc:   <http://purl.org/dc/elements/1.1/>
 SELECT ?condition ?study ?basis (COUNT(DISTINCT ?inst) AS ?records) (SUM(IF(?v = "Yes", 1, 0)) AS ?yes) (SAMPLE(?inst) AS ?inst_2)
 WHERE {
-  VALUES ?mc { sdc4:mc-nto479q2wb1v88xgx5wrabq5 sdc4:mc-j6yvuajlufg912b5yh0qlsap sdc4:mc-pz3hm1xw6934t1ypypmljvnw sdc4:mc-qbjcujtims84q9neeh8561li
-               sdc4:mc-inuyw1b44xj8oqwcv0xhrqow sdc4:mc-vdaoheqhq8e9jrx73r56rx3f sdc4:mc-o07iiqjgn8g0f7phjrsktkaw sdc4:mc-wfjyxu8bnw2aggwtnhl805i8
-               sdc4:mc-jmo8nz2e7f655nhlf5psynlc sdc4:mc-kq2x1sgy3wjwp5hbcucw2y5r sdc4:mc-bq1848nkj1vztl5ej911rqqs sdc4:mc-u70io4uc9cye55b6bgefa01t
-               sdc4:mc-o93ekm0cj6z7d8tzu3ekcd0g sdc4:mc-zqfomrayrkb176ridrwllplg sdc4:mc-gb85czzxxb20vxe2idzxcnt1 sdc4:mc-fec7opy5hdofd8a97mwcaxjj
-               sdc4:mc-lidib2jgemps6wh9ykln9wuq sdc4:mc-tned4ih6v3471mhs6j7fx5ey sdc4:mc-ub3s17jv5dwkl2774jxzvjpd sdc4:mc-moqy6wwo2lailptfr29d4jgv
-               sdc4:mc-ixjb8fmwbvq7j7yzrs9eene9 }
+  VALUES ?mc { sdc4:mc-qnb1sg7b1zps3ue3pf59odt2 sdc4:mc-lwn7je31l4rxugq4isqii8xi sdc4:mc-jt2v7omaxkqlyei64ji52bjl sdc4:mc-sqjtfj5rwnw03k4a8pq1acgv
+               sdc4:mc-a7126rgxdkrk0tzn83kqxkej sdc4:mc-hakj1nd12dt7a2z166sck7m0 sdc4:mc-e6924jtds3juj82lfb2dbun6 sdc4:mc-evkr1oatsnfmeh1p3rw5fwp4
+               sdc4:mc-vckxe2o602e3jcioh1sba68z sdc4:mc-vbd4znhwcszdj5iy9jdki0m9 sdc4:mc-e74u2zu97qgi1ral829shepp sdc4:mc-vjgcuviq4gwmyejg40leaj7u
+               sdc4:mc-rp31ahg0x1kmmifhc76rasn6 sdc4:mc-c8gw725tzk4ihefmd7dxv4hs sdc4:mc-whzegrwi2h49pwrral83grg1 sdc4:mc-hrcykzojf24dat9botkeyvrf
+               sdc4:mc-l6d386901mctrgr1m207x8lj sdc4:mc-k2ml9pv4vrzi2aty3809zk4a sdc4:mc-hnagitqufjif3d7lge2b3vuf sdc4:mc-bt3fru5teu3z957710en54r9
+               sdc4:mc-ila7kaxmpi0s5edpt8pjc9ab sdc4:mc-kjr3iybttqtxfprlfveol110 sdc4:mc-xho2mtqqy5rcksx2ieygsyot sdc4:mc-fgsvqc3kae43j15altr21rgv
+               sdc4:mc-efzpkyznq73z8vvqy9y6kb96 sdc4:mc-mo0dcakk83lfr6blxma1mimy sdc4:mc-i01ibbuo7yot571lmtc5ebui sdc4:mc-ag3s55kvjoyljqc8acy2u1qs
+               sdc4:mc-rx1pumr4jf1x4xabyihnuc9i sdc4:mc-cgx6ghv2zmqcpht0scf1xosm sdc4:mc-y4o5ecn7gd9wnenvxeoag1yj sdc4:mc-ivviutshpddix6g2j1xzlnp8
+               sdc4:mc-wfucvzw2gw87uwt84kmb36hw }
   ?r rdf:reifies <<?mc ?vp ?v>> ; sdc4:inInstance ?inst ; sdc4:inDataModel ?dm ; rdfs:label ?condition .
-  BIND(IRI(CONCAT("https://semanticdatacharter.com/ns/dm/v_t1xexhu8x793xjanwmrm56dq_", STRAFTER(STR(?inst), "/i-"))) AS ?b)
-  ?b rdf:reifies <<sdc4:mc-t1xexhu8x793xjanwmrm56dq ?vpb ?basis>> .
+  BIND(IRI(CONCAT("https://semanticdatacharter.com/ns/dm/v_wm8ai78bka9f163785u3pm28_", STRAFTER(STR(?inst), "/i-"))) AS ?b)
+  ?b rdf:reifies <<sdc4:mc-wm8ai78bka9f163785u3pm28 ?vpb ?basis>> .
   ?dm dc:title ?study . FILTER(CONTAINS(?study, " "))
 }
 GROUP BY ?condition ?study ?basis

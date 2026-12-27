@@ -1,0 +1,2179 @@
+{
+  "@context": "https://semanticdatacharter.com/ns/sdc4/",
+  "dm_id": "gmlhgjf08z4xitgftov7h4zb",
+  "dm_type": "dm-gmlhgjf08z4xitgftov7h4zb",
+  "metadata": {
+    "dm_language": "en-US",
+    "dm_label": "NHANES Participant 4.6.0",
+    "dm_encoding": "utf-8",
+    "instance_id": "lwkjr1wbzbv2lv5xqtke9ss7",
+    "instance_version": "1.0",
+    "creation_timestamp": "2026-12-27T19:32:23.600961",
+    "current_state": ""
+  },
+  "data": {
+    "component_id": "n6vuvhqkvesnygewtv12geir",
+    "label": "NHANES Participant Governed Record",
+    "type": "Cluster",
+    "description": "An NHANES participant record. The governed record: the data cluster, the PROV activity and agent and the audit event from the ProvGov library by identifier. Members: NHANES Participant; prov-activity (Provgov); prov-agent (Provgov); audit-event (Provgov).",
+    "items": [
+      {
+        "component_id": "aozkd96zk9u4t9z05668k8l1",
+        "label": "Audit Event",
+        "type": "Cluster",
+        "description": "A logged access or custody event as data: what was done, by whom, on what, with what outcome and for what purpose. The audit-only case of sdc5 issue 002; state-changing operations are workflow transitions.",
+        "items": [
+          {
+            "component_id": "lbz0n3t5ggbamot6ktib1vd0",
+            "label": "Audit Agent Reference",
+            "type": "XdString",
+            "description": "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "dl72d4nnlio02iw0arfyf8b8",
+            "label": "Audit Entity Reference",
+            "type": "XdString",
+            "description": "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "wajedlimje6qywslsmgjf7yu",
+            "label": "Audit Event Identifier",
+            "type": "XdString",
+            "description": "The identifier of the audit event.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "qu30uaogycv7p18tb58alubk",
+            "label": "Data Subject Reference",
+            "type": "XdString",
+            "description": "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lgam25khvx0jgajxrp2nc5mv",
+            "label": "On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "cdbzc0blnnj8q2bjxrk5zz5c",
+            "label": "System Identifier",
+            "type": "XdString",
+            "description": "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "eh0rrl3vu0lppj2gsx75bdz2",
+            "label": "System Location Name",
+            "type": "XdString",
+            "description": "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "onf0uh541aijlr6j5b2q05l3",
+            "label": "Audit Event Action",
+            "type": "XdToken",
+            "description": "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.",
+            "value": "C",
+            "constraints": {
+              "enumerations": [
+                "C",
+                "R",
+                "U",
+                "D",
+                "E"
+              ]
+            }
+          },
+          {
+            "component_id": "ksobwkqrx6rblj6czeahefbp",
+            "label": "Audit Event Outcome",
+            "type": "XdToken",
+            "description": "The result of an audited event (FHIR AuditEvent.outcome).",
+            "value": "0",
+            "constraints": {
+              "enumerations": [
+                "0",
+                "4",
+                "8",
+                "12"
+              ]
+            }
+          },
+          {
+            "component_id": "yncglp51maok8xs5qsppaomb",
+            "label": "Confidentiality",
+            "type": "XdToken",
+            "description": "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.",
+            "value": "R",
+            "constraints": {
+              "enumerations": [
+                "U",
+                "L",
+                "M",
+                "N",
+                "R",
+                "V"
+              ]
+            }
+          },
+          {
+            "component_id": "cf1cwvvronw7zbzjor4mu4fd",
+            "label": "Provenance Agent Type",
+            "type": "XdToken",
+            "description": "The functional role of an agent in an activity (FHIR Provenance.agent.type).",
+            "value": "transformer",
+            "constraints": {
+              "enumerations": [
+                "enterer",
+                "performer",
+                "author",
+                "editor",
+                "verifier",
+                "legal",
+                "attester",
+                "informant",
+                "custodian",
+                "transmitter",
+                "assembler",
+                "transformer",
+                "composer"
+              ]
+            }
+          },
+          {
+            "component_id": "xy4wnrskgkbpj03g519g6yqh",
+            "label": "Purpose of Use",
+            "type": "XdToken",
+            "description": "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.",
+            "value": "HOPERAT",
+            "constraints": {
+              "enumerations": [
+                "TREAT",
+                "ETREAT",
+                "COC",
+                "HPAYMT",
+                "HOPERAT",
+                "HRESCH",
+                "CLINTRCH",
+                "PUBHLTH",
+                "PATRQT",
+                "HLEGAL",
+                "HMARKT"
+              ]
+            }
+          },
+          {
+            "component_id": "xhwniq5a43lg0f3e8yu7bydv",
+            "label": "Audit Recorded At",
+            "type": "XdTemporal",
+            "description": "When the audit event was recorded (FHIR AuditEvent.recorded).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "ltphmgl9c725jchcxd3b0ru8",
+        "label": "NHANES Participant",
+        "type": "Cluster",
+        "description": "One NHANES 2017-2018 participant: the sequence number, the survey design, demographics, the blood pressure examination, laboratory results, smoking, medical conditions and physical functioning, joined on SEQN across the eight source files. Members: Respondent Sequence Number (SEQN); NHANES Survey Design; NHANES Demographics; NHANES Blood Pressure; NHANES Laboratory Results; NHANES Smoking; NHANES Medical Conditions; NHANES Physical Functioning.",
+        "items": [
+          {
+            "component_id": "f0rsytc7qo3amp4fg4mkiv09",
+            "label": "Respondent Sequence Number (SEQN)",
+            "type": "XdString",
+            "description": "The NHANES respondent sequence number, the identifier every NHANES file carries for a participant (SEQN).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 8
+            }
+          },
+          {
+            "component_id": "nbrzzzv1k0ipb2mpdyf2opsz",
+            "label": "NHANES Blood Pressure",
+            "type": "Cluster",
+            "description": "The blood pressure examination (BPX_J): the arm and cuff, the 60-second pulse as the FHIR heart rate by identifier and its regularity, the maximum inflation level, and up to three readings each as the FHIR blood pressure cluster. Members: Arm Selected (BPAARM); Coded Cuff Size (BPACSZ); heart-rate (FHIR); Pulse Regular or Irregular (BPXPULS); Maximum Inflation Level (BPXML1); Blood Pressure Reading 1; Blood Pressure Reading 2; Blood Pressure Reading 3.",
+            "items": [
+              {
+                "component_id": "buvskjzd7akcpe6crtpxhes4",
+                "label": "Arm Selected (BPAARM)",
+                "type": "XdToken",
+                "description": "The arm the blood pressure was measured on (BPAARM).",
+                "value": "Left",
+                "constraints": {
+                  "enumerations": [
+                    "Right",
+                    "Left"
+                  ]
+                }
+              },
+              {
+                "component_id": "i9al1qskfnb6su5n7afgn6vx",
+                "label": "Coded Cuff Size (BPACSZ)",
+                "type": "XdToken",
+                "description": "The blood pressure cuff size used (BPACSZ).",
+                "value": "Child (12 x 22 cm)",
+                "constraints": {
+                  "enumerations": [
+                    "Infant (9 x 18 cm)",
+                    "Child (12 x 22 cm)",
+                    "Adult (15 x 32 cm)",
+                    "Large (17 x 36 cm)",
+                    "Thigh (23 x 38 cm)"
+                  ]
+                }
+              },
+              {
+                "component_id": "eo2sjs5uywvt9v0akm8n2z26",
+                "label": "Pulse Regular or Irregular (BPXPULS)",
+                "type": "XdToken",
+                "description": "Whether the pulse was regular or irregular (BPXPULS).",
+                "value": "Irregular",
+                "constraints": {
+                  "enumerations": [
+                    "Regular",
+                    "Irregular"
+                  ]
+                }
+              },
+              {
+                "component_id": "vaao3b5d5xdrmsxlm61p35f8",
+                "label": "Heart Rate",
+                "type": "XdQuantity",
+                "description": "Heart Rate (LOINC 8867-4), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 22.2,
+                "magnitude": {
+                  "value": 22.2,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Rate",
+                  "value": "/min"
+                }
+              },
+              {
+                "component_id": "aofoe31k0gwu18xuynhmhgp8",
+                "label": "Maximum Inflation Level (BPXML1)",
+                "type": "XdQuantity",
+                "description": "The maximum inflation level used, in mm Hg (BPXML1).",
+                "value": 10.7,
+                "magnitude": {
+                  "value": 10.7,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Pressure",
+                  "value": "mmHg"
+                }
+              },
+              {
+                "component_id": "yadbsms9ujebp76vxnjcsrgm",
+                "label": "Blood Pressure Reading 1",
+                "type": "Cluster",
+                "description": "The first of the seated blood pressure readings (BPXSY1, BPXDI1): the FHIR blood pressure cluster by identifier. Members: blood-pressure (FHIR).",
+                "items": [
+                  {
+                    "component_id": "rdps8ii2yqz60h1tni79lwn6",
+                    "label": "Blood Pressure",
+                    "type": "Cluster",
+                    "description": "A blood pressure reading: systolic and diastolic, body site, status and time.",
+                    "items": [
+                      {
+                        "component_id": "vtmlg7z128roob4fri3mccvq",
+                        "label": "Observation Status",
+                        "type": "XdToken",
+                        "description": "The status of the observation result. FHIR Observation.status; ObservationStatus, version 4.0.1.",
+                        "value": "corrected",
+                        "constraints": {
+                          "enumerations": [
+                            "registered",
+                            "preliminary",
+                            "final",
+                            "amended",
+                            "corrected",
+                            "cancelled",
+                            "entered-in-error",
+                            "unknown"
+                          ]
+                        }
+                      },
+                      {
+                        "component_id": "atz2jr718f845isodgq7pqpb",
+                        "label": "Diastolic Blood Pressure",
+                        "type": "XdQuantity",
+                        "description": "Diastolic Blood Pressure (LOINC 8462-4), in the Default units by slot. FHIR Observation.valueQuantity.",
+                        "value": 90.2,
+                        "magnitude": {
+                          "value": 90.2,
+                          "min_inclusive": 0.0
+                        },
+                        "units": {
+                          "label": "Pressure",
+                          "value": "mmHg"
+                        }
+                      },
+                      {
+                        "component_id": "uizk8qqqjc3awwrk8okk5kuf",
+                        "label": "Systolic Blood Pressure",
+                        "type": "XdQuantity",
+                        "description": "Systolic Blood Pressure (LOINC 8480-6), in the Default units by slot. FHIR Observation.valueQuantity.",
+                        "value": 41.8,
+                        "magnitude": {
+                          "value": 41.8,
+                          "min_inclusive": 0.0
+                        },
+                        "units": {
+                          "label": "Pressure",
+                          "value": "mmHg"
+                        }
+                      },
+                      {
+                        "component_id": "enf348vi1kuulzeh019i281j",
+                        "label": "Observation Date Time",
+                        "type": "XdTemporal",
+                        "description": "The clinically relevant time of the observation. FHIR Observation.effectiveDateTime.",
+                        "value": "2024-01-01T00:00:00"
+                      },
+                      {
+                        "component_id": "e5vq1ed74p46u3xffkg33t97",
+                        "label": "Body Site (SNOMED CT)",
+                        "type": "Cluster",
+                        "description": "The body site the observation was made on. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Observation.bodySite.",
+                        "items": [
+                          {
+                            "component_id": "q75pzzv36or6dxgjrrbvmun5",
+                            "label": "Code System: SNOMED CT",
+                            "type": "XdLink",
+                            "description": "The code system of a coded value, fixed: SNOMED CT (http://snomed.info/sct). FHIR Coding.system.",
+                            "value": "http://example.org/resource"
+                          },
+                          {
+                            "component_id": "bicm0jcigdjnwe2e9njbd0sy",
+                            "label": "Body Site Code (SNOMED CT)",
+                            "type": "XdString",
+                            "description": "The SNOMED CT code for the body site the observation was made on. FHIR Observation.bodySite, coded in http://snomed.info/sct.",
+                            "value": "DefaultString",
+                            "constraints": {
+                              "max_length": 40
+                            }
+                          },
+                          {
+                            "component_id": "sd8mz3gkz5fz0udjdzy3fz11",
+                            "label": "Code Display Text",
+                            "type": "XdString",
+                            "description": "The human-readable display of a coded value, as recorded with the code (FHIR Coding.display).",
+                            "value": "DefaultString",
+                            "constraints": {
+                              "max_length": 500
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "component_id": "h9bdnzf0892mvxmno9g6u8vo",
+                "label": "Blood Pressure Reading 2",
+                "type": "Cluster",
+                "description": "The second of the seated blood pressure readings (BPXSY2, BPXDI2): the FHIR blood pressure cluster by identifier. Members: blood-pressure (FHIR).",
+                "items": []
+              },
+              {
+                "component_id": "xe0xfrwl22jes542wioq2ntm",
+                "label": "Blood Pressure Reading 3",
+                "type": "Cluster",
+                "description": "The third of the seated blood pressure readings (BPXSY3, BPXDI3): the FHIR blood pressure cluster by identifier. Members: blood-pressure (FHIR).",
+                "items": []
+              }
+            ]
+          },
+          {
+            "component_id": "pbzw26y9w5pr9rp2ojw4lz6c",
+            "label": "NHANES Demographics",
+            "type": "Cluster",
+            "description": "The participant's demographics: the Default administrative gender and the NHANES gender code, the NIH CDE age with age in months for infants, race/ethnicity as the NIH CDE and as NHANES codes it, country of birth, citizenship, education and marital status as the NIH CDE and as NHANES codes them, pregnancy status, household size, the agency's income range and the income-to-poverty ratio. Members: administrative-gender (Default); Gender (RIAGENDR); Age (NIH CDE); Age in Months at Screening (RIDAGEMN); Race/Ethnicity Self-Identification (NIH CDE); Race/Hispanic Origin with NH Asian (RIDRETH3); Country of Birth (DMDBORN4); Citizenship Status (DMDCITZN); Current Educational Attainment (NIH CDE); Education Level - Adults 20+ (DMDEDUC2); Marital Status (NIH CDE); Marital Status (DMDMARTL); Are you pregnant now? (NIH CDE); Pregnancy Status at Exam (RIDEXPRG); Veteran Status; Total Number of People in the Household (DMDHHSIZ); Annual Household Income (INDHHIN2); Ratio of Family Income to Poverty (INDFMPIR).",
+            "items": [
+              {
+                "component_id": "fhn0txvj7ea1ogrkp31c6mi6",
+                "label": "Are you pregnant now?",
+                "type": "XdToken",
+                "description": "A textual description of the person's current pregnancy status. Also known as: Current Pregnancy Indicator. NIH CDE Repository, steward Project 5, tinyId LiUWCWluP, NIH endorsed. Corrected from the NIH CDE Repository record, whose LOINC answer codes are each one off (Yes was bound to LA26683-5 Not pregnant, No to LA4489-6 Unknown, Unknown to LA15173-0 Pregnant); the record's own NCI Thesaurus meanings (C49488 Yes, C49487 No, C17998 Unknown) agree with the codes used here.",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No",
+                    "Unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "swb66s0z5o4wdtzp9dyt3lss",
+                "label": "Current Educational Attainment",
+                "type": "XdToken",
+                "description": "A textual description of the grade or highest level of education attained by a human being. Question text: What is the highest grade or level of school you have completed or the highest degree you have received? NIH CDE Repository, steward Project 5, tinyId Co2d1RyYS3, NIH endorsed. Corrected from the NIH CDE Repository record, whose text carries the Windows-1252 apostrophe as the control character U+0092; it is the right single quotation mark (U+2019), as Windows-1252 defines byte 0x92.",
+                "value": "Doctoral Degree (Example: PhD, EdD)",
+                "constraints": {
+                  "enumerations": [
+                    "Never Attended/ Kindergarten Only",
+                    "1st Grade",
+                    "2nd Grade",
+                    "3rd Grade",
+                    "4th Grade",
+                    "5th Grade",
+                    "6th Grade",
+                    "7th Grade",
+                    "8th Grade",
+                    "9th Grade",
+                    "10th Grade",
+                    "11th Grade",
+                    "12th Grade/No HS diploma",
+                    "GED or Equivalent",
+                    "HS Graduate",
+                    "Some College, No Degree",
+                    "Occupational, Technical, or Vocational Program",
+                    "Associates Degree - Academic Program",
+                    "Bachelor’s Degree (Example: BA, AB, BS, BBA)",
+                    "Master’s Degree (Example:  MA, MS, MEng, MEd, MBA)",
+                    "Professional Degree (Example: MD, DDS, JD)",
+                    "Doctoral Degree (Example: PhD, EdD)",
+                    "Refused to Answer",
+                    "Don’t Know"
+                  ]
+                }
+              },
+              {
+                "component_id": "a3mm93hv6zc05vxxi19r3nvz",
+                "label": "Marital Status",
+                "type": "XdToken",
+                "description": "A demographic parameter indicating a person's current conjugal status. Question text: What is your current marital status? NIH CDE Repository, steward NIMHD, tinyId C6SezX_mKG, NIH endorsed.",
+                "value": "Married",
+                "constraints": {
+                  "enumerations": [
+                    "Married",
+                    "Living as married or living with a romantic partner",
+                    "Married or partnered, but not living together",
+                    "Divorced",
+                    "Widowed",
+                    "Separated",
+                    "Single, never been married-not living with romantic partner",
+                    "Prefer not to answer"
+                  ]
+                }
+              },
+              {
+                "component_id": "atui5jlnlhe66zl6stvma68u",
+                "label": "Race/Ethnicity Self-Identification",
+                "type": "XdToken",
+                "description": "A textual description of a person's race. C17049 |The ethnicity of a person. C16564 | An individual's perspective or subjective interpretation of an event or information. C74528 Question text: Please select the racial/ethnic category or categories with which you most closely identify. Select all that apply. NIH CDE Repository, steward NIMHD, tinyId LakF0YkywC, NIH endorsed.",
+                "value": "Hispanic, Latino, or Spanish",
+                "constraints": {
+                  "enumerations": [
+                    "American Indian or Alaska Native",
+                    "Asian or Asian American",
+                    "Black or African American",
+                    "Hispanic, Latino, or Spanish",
+                    "Native Hawaiian or Other Pacific Islander",
+                    "Middle Eastern or North African",
+                    "White"
+                  ]
+                }
+              },
+              {
+                "component_id": "vkljtcznazm03r168icv0vnj",
+                "label": "Annual Household Income (INDHHIN2)",
+                "type": "XdToken",
+                "description": "Annual household income in the agency's ranges (INDHHIN2). Not harmonized: the NHANES, BRFSS and NIH CDE income ranges do not nest, so each study keeps its own.",
+                "value": "$75,000 to $99,999",
+                "constraints": {
+                  "enumerations": [
+                    "$0 to $4,999",
+                    "$5,000 to $9,999",
+                    "$10,000 to $14,999",
+                    "$15,000 to $19,999",
+                    "$20,000 to $24,999",
+                    "$25,000 to $34,999",
+                    "$35,000 to $44,999",
+                    "$45,000 to $54,999",
+                    "$55,000 to $64,999",
+                    "$65,000 to $74,999",
+                    "$20,000 and Over",
+                    "Under $20,000",
+                    "$75,000 to $99,999",
+                    "$100,000 and Over"
+                  ]
+                }
+              },
+              {
+                "component_id": "mohjoka69irqkwxt01ybeatq",
+                "label": "Citizenship Status (DMDCITZN)",
+                "type": "XdToken",
+                "description": "Citizenship status (DMDCITZN).",
+                "value": "Citizen by birth or naturalization",
+                "constraints": {
+                  "enumerations": [
+                    "Citizen by birth or naturalization",
+                    "Not a citizen of the US"
+                  ]
+                }
+              },
+              {
+                "component_id": "e8e9cjuiuks2fpm5m7t43z54",
+                "label": "Country of Birth (DMDBORN4)",
+                "type": "XdToken",
+                "description": "Whether the participant was born in the 50 US states or Washington, DC, or elsewhere (DMDBORN4).",
+                "value": "Others",
+                "constraints": {
+                  "enumerations": [
+                    "Born in 50 US states or Washington, DC",
+                    "Others"
+                  ]
+                }
+              },
+              {
+                "component_id": "xca6e8fe8ijf9cvvxhbv6yn2",
+                "label": "Education Level - Adults 20+ (DMDEDUC2)",
+                "type": "XdToken",
+                "description": "The highest grade or level of school completed, adults 20 and over (DMDEDUC2). Kept beside the NIH CDE Current Educational Attainment it is mapped to.",
+                "value": "High school graduate/GED or equivalent",
+                "constraints": {
+                  "enumerations": [
+                    "Less than 9th grade",
+                    "9-11th grade (includes 12th grade with no diploma)",
+                    "High school graduate/GED or equivalent",
+                    "Some college or AA degree",
+                    "College graduate or above"
+                  ]
+                }
+              },
+              {
+                "component_id": "r2puibebss1kg26x6g31c9hs",
+                "label": "Gender (RIAGENDR)",
+                "type": "XdToken",
+                "description": "The participant's gender as NHANES codes it (RIAGENDR). Kept beside the Default administrative gender it is mapped to.",
+                "value": "Female",
+                "constraints": {
+                  "enumerations": [
+                    "Male",
+                    "Female"
+                  ]
+                }
+              },
+              {
+                "component_id": "l5j5bgtmesg1lkr2q0ebbyeb",
+                "label": "Marital Status (DMDMARTL)",
+                "type": "XdToken",
+                "description": "Marital status as NHANES codes it (DMDMARTL). Kept beside the NIH CDE Marital Status it is mapped to.",
+                "value": "Widowed",
+                "constraints": {
+                  "enumerations": [
+                    "Married",
+                    "Widowed",
+                    "Divorced",
+                    "Separated",
+                    "Never married",
+                    "Living with partner"
+                  ]
+                }
+              },
+              {
+                "component_id": "nfl93v64jo06mwyqubrirx4y",
+                "label": "Pregnancy Status at Exam (RIDEXPRG)",
+                "type": "XdToken",
+                "description": "Pregnancy status at the examination, females 20-44 (RIDEXPRG). Kept beside the NIH CDE pregnancy question it is mapped to.",
+                "value": "Cannot ascertain if pregnant at exam",
+                "constraints": {
+                  "enumerations": [
+                    "Yes, positive lab pregnancy test or self-reported pregnant at exam",
+                    "Not pregnant at exam",
+                    "Cannot ascertain if pregnant at exam"
+                  ]
+                }
+              },
+              {
+                "component_id": "xxxxd052i9kpyhdbwzi1nqfb",
+                "label": "Race/Hispanic Origin with NH Asian (RIDRETH3)",
+                "type": "XdToken",
+                "description": "Race and Hispanic origin as NHANES codes it (RIDRETH3). Kept beside the NIH CDE Race/Ethnicity Self-Identification it is mapped to; the mapping is in the generator and Other Race including multi-racial has no CDE value.",
+                "value": "Other Hispanic",
+                "constraints": {
+                  "enumerations": [
+                    "Mexican American",
+                    "Other Hispanic",
+                    "Non-Hispanic White",
+                    "Non-Hispanic Black",
+                    "Non-Hispanic Asian",
+                    "Other Race - Including Multi-Racial"
+                  ]
+                }
+              },
+              {
+                "component_id": "zzfz87h2h6dsgngg8pmiewk7",
+                "label": "Veteran Status",
+                "type": "XdToken",
+                "description": "Whether the person has ever served on active duty in the United States Armed Forces (NHANES DMQMILIZ; BRFSS VETERAN3).",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "wntfb7n5q8d2p2hqaq13zqcn",
+                "label": "Administrative Gender",
+                "type": "XdToken",
+                "description": "The gender a person is recorded as for administrative purposes. Not clinical or biological sex; see Sex (Recorded).",
+                "value": "female",
+                "constraints": {
+                  "enumerations": [
+                    "male",
+                    "female",
+                    "other",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "yvnug8v3613r2vpy69ql7xik",
+                "label": "Age",
+                "type": "XdCount",
+                "description": "The number of years (if more than 24 months old) or months (if 24 months or younger) that the person has been alive. Question text: What is the person's age (in years if more than 24 months old or months if 24 months or younger)? NIH CDE Repository, steward NIMHD, tinyId PDjBiGXjO, NIH endorsed.",
+                "value": 83,
+                "units": {
+                  "label": "years or months",
+                  "value": "years"
+                }
+              },
+              {
+                "component_id": "meu1u2lf7pypz5tqh4ksudni",
+                "label": "Age in Months at Screening (RIDAGEMN)",
+                "type": "XdCount",
+                "description": "Age in months at screening, reported for participants aged 0 to 24 months (RIDAGEMN).",
+                "value": 65,
+                "units": {
+                  "label": "Months",
+                  "value": "months"
+                }
+              },
+              {
+                "component_id": "o7o9m3qd46jjyqjclwus47pr",
+                "label": "Total Number of People in the Household (DMDHHSIZ)",
+                "type": "XdCount",
+                "description": "Total number of people in the household (DMDHHSIZ; 7 means 7 or more).",
+                "value": 52,
+                "units": {
+                  "label": "Items",
+                  "value": "items"
+                }
+              },
+              {
+                "component_id": "brmyoxcw03pu9lnk3538yjpm",
+                "label": "Ratio of Family Income to Poverty (INDFMPIR)",
+                "type": "XdQuantity",
+                "description": "The ratio of family income to the poverty guideline (INDFMPIR; 5 means 5 or more).",
+                "value": 28.0,
+                "magnitude": {
+                  "value": 28.0,
+                  "min_inclusive": 0.0,
+                  "max_inclusive": 5.0
+                },
+                "units": {
+                  "label": "Sample Weight",
+                  "value": "1"
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "yqc2wi4e8ufcyhfwdxnvn1u8",
+            "label": "NHANES Laboratory Results",
+            "type": "Cluster",
+            "description": "The laboratory results carried: total cholesterol (TCHOL_J) and the complete blood count with differential (CBC_J), each analyte a quantity identified by its LOINC code. Members: Total Cholesterol; Total Cholesterol (SI); White Blood Cell Count; Lymphocyte Percent; Monocyte Percent; Segmented Neutrophils Percent; Eosinophils Percent; Basophils Percent; Lymphocyte Number; Monocyte Number; Segmented Neutrophils Number; Eosinophils Number; Basophils Number; Red Blood Cell Count; Hemoglobin; Hematocrit; Mean Cell Volume; Mean Cell Hemoglobin; Mean Cell Hemoglobin Concentration; Red Cell Distribution Width; Platelet Count; Mean Platelet Volume; Nucleated Red Blood Cells.",
+            "items": [
+              {
+                "component_id": "k7ttxu6fvr2fn5q4agl34u4v",
+                "label": "Basophils Number",
+                "type": "XdQuantity",
+                "description": "Basophils Number (LBDBANO, LOINC 704-7).",
+                "value": 50.7,
+                "magnitude": {
+                  "value": 50.7,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              },
+              {
+                "component_id": "o9mjl3p2qs8o94lyyd0c3565",
+                "label": "Basophils Percent",
+                "type": "XdQuantity",
+                "description": "Basophils Percent (LBXBAPCT, LOINC 706-2).",
+                "value": 94.6,
+                "magnitude": {
+                  "value": 94.6,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "tu4k05xgh7zfkwxsqqon0u9l",
+                "label": "Eosinophils Number",
+                "type": "XdQuantity",
+                "description": "Eosinophils Number (LBDEONO, LOINC 711-2).",
+                "value": 59.7,
+                "magnitude": {
+                  "value": 59.7,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              },
+              {
+                "component_id": "ldkyvbqowf52yh9l21d8lgha",
+                "label": "Eosinophils Percent",
+                "type": "XdQuantity",
+                "description": "Eosinophils Percent (LBXEOPCT, LOINC 713-8).",
+                "value": 24.1,
+                "magnitude": {
+                  "value": 24.1,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "lpyo5n7ha931fi7pi0kf839s",
+                "label": "Hematocrit",
+                "type": "XdQuantity",
+                "description": "Hematocrit (LBXHCT, LOINC 4544-3).",
+                "value": 36.9,
+                "magnitude": {
+                  "value": 36.9,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "mbbog78ajhfjjtnkr4bk0l6x",
+                "label": "Hemoglobin",
+                "type": "XdQuantity",
+                "description": "Hemoglobin (LBXHGB, LOINC 718-7).",
+                "value": 31.9,
+                "magnitude": {
+                  "value": 31.9,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Grams per Decilitre",
+                  "value": "g/dL"
+                }
+              },
+              {
+                "component_id": "glunufkeq8tmenpfzp9z51hw",
+                "label": "Lymphocyte Number",
+                "type": "XdQuantity",
+                "description": "Lymphocyte Number (LBDLYMNO, LOINC 731-0).",
+                "value": 84.5,
+                "magnitude": {
+                  "value": 84.5,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              },
+              {
+                "component_id": "kbc241t3q3rcxbzhrh01w3jm",
+                "label": "Lymphocyte Percent",
+                "type": "XdQuantity",
+                "description": "Lymphocyte Percent (LBXLYPCT, LOINC 736-9).",
+                "value": 10.8,
+                "magnitude": {
+                  "value": 10.8,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "nfwbvs1bkclz3yl47ldorcd5",
+                "label": "Mean Cell Hemoglobin",
+                "type": "XdQuantity",
+                "description": "Mean Cell Hemoglobin (LBXMCHSI, LOINC 785-6).",
+                "value": 38.7,
+                "magnitude": {
+                  "value": 38.7,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Picograms",
+                  "value": "pg"
+                }
+              },
+              {
+                "component_id": "t1mokrl1ywhybahq6dbdb0il",
+                "label": "Mean Cell Hemoglobin Concentration",
+                "type": "XdQuantity",
+                "description": "Mean Cell Hemoglobin Concentration (LBXMC, LOINC 786-4).",
+                "value": 63.4,
+                "magnitude": {
+                  "value": 63.4,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Grams per Decilitre",
+                  "value": "g/dL"
+                }
+              },
+              {
+                "component_id": "pvs9wmlrqxdypq1efnk0uypu",
+                "label": "Mean Cell Volume",
+                "type": "XdQuantity",
+                "description": "Mean Cell Volume (LBXMCVSI, LOINC 787-2).",
+                "value": 56.1,
+                "magnitude": {
+                  "value": 56.1,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Femtolitres",
+                  "value": "fL"
+                }
+              },
+              {
+                "component_id": "ixo944ffr7iz1ctw5up8jc98",
+                "label": "Mean Platelet Volume",
+                "type": "XdQuantity",
+                "description": "Mean Platelet Volume (LBXMPSI, LOINC 32623-1).",
+                "value": 80.8,
+                "magnitude": {
+                  "value": 80.8,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Femtolitres",
+                  "value": "fL"
+                }
+              },
+              {
+                "component_id": "quj0hlza5bgiuxco464qt1r6",
+                "label": "Monocyte Number",
+                "type": "XdQuantity",
+                "description": "Monocyte Number (LBDMONO, LOINC 742-7).",
+                "value": 89.6,
+                "magnitude": {
+                  "value": 89.6,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              },
+              {
+                "component_id": "wtoqch2qwfzsg63736fdteij",
+                "label": "Monocyte Percent",
+                "type": "XdQuantity",
+                "description": "Monocyte Percent (LBXMOPCT, LOINC 5905-5).",
+                "value": 14.1,
+                "magnitude": {
+                  "value": 14.1,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "bajgr6951e9g8x2bzeurgegg",
+                "label": "Nucleated Red Blood Cells",
+                "type": "XdQuantity",
+                "description": "Nucleated red blood cells per 100 white blood cells (LBXNRBC).",
+                "value": 63.0,
+                "magnitude": {
+                  "value": 63.0,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Per 100 Cells",
+                  "value": "/100{WBCs}"
+                }
+              },
+              {
+                "component_id": "tv5qca9v633irbp6p0a0q6yq",
+                "label": "Platelet Count",
+                "type": "XdQuantity",
+                "description": "Platelet Count (LBXPLTSI, LOINC 777-3).",
+                "value": 26.2,
+                "magnitude": {
+                  "value": 26.2,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              },
+              {
+                "component_id": "mkpstr53eweghfofk1yhf2p6",
+                "label": "Red Blood Cell Count",
+                "type": "XdQuantity",
+                "description": "Red Blood Cell Count (LBXRBCSI, LOINC 789-8).",
+                "value": 73.1,
+                "magnitude": {
+                  "value": 73.1,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Millions per Microlitre",
+                  "value": "10*6/uL"
+                }
+              },
+              {
+                "component_id": "yrwngf0jsjng5wiuvtk62bp6",
+                "label": "Red Cell Distribution Width",
+                "type": "XdQuantity",
+                "description": "Red Cell Distribution Width (LBXRDW, LOINC 788-0).",
+                "value": 62.6,
+                "magnitude": {
+                  "value": 62.6,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "qr5gkpkbiolj83dnuev92x89",
+                "label": "Segmented Neutrophils Number",
+                "type": "XdQuantity",
+                "description": "Segmented Neutrophils Number (LBDNENO, LOINC 751-8).",
+                "value": 19.0,
+                "magnitude": {
+                  "value": 19.0,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              },
+              {
+                "component_id": "lb29hyogu83q0w8upij00wzz",
+                "label": "Segmented Neutrophils Percent",
+                "type": "XdQuantity",
+                "description": "Segmented Neutrophils Percent (LBXNEPCT, LOINC 770-8).",
+                "value": 74.4,
+                "magnitude": {
+                  "value": 74.4,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "value": "%"
+                }
+              },
+              {
+                "component_id": "vpmzpa70s7yqmbqmo2n731zn",
+                "label": "Total Cholesterol",
+                "type": "XdQuantity",
+                "description": "Total cholesterol in serum, mg/dL (LBXTC, LOINC 2093-3).",
+                "value": 33.5,
+                "magnitude": {
+                  "value": 33.5,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Milligrams per Decilitre",
+                  "value": "mg/dL"
+                }
+              },
+              {
+                "component_id": "puh4lh35i386ghms9vgizacc",
+                "label": "Total Cholesterol (SI)",
+                "type": "XdQuantity",
+                "description": "Total cholesterol in serum, mmol/L (the agency's conversion of LBXTC) (LBDTCSI, LOINC 14647-2).",
+                "value": 14.2,
+                "magnitude": {
+                  "value": 14.2,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Millimoles per Litre",
+                  "value": "mmol/L"
+                }
+              },
+              {
+                "component_id": "ucrna2k653y81rbjq0z7p409",
+                "label": "White Blood Cell Count",
+                "type": "XdQuantity",
+                "description": "White Blood Cell Count (LBXWBCSI, LOINC 6690-2).",
+                "value": 30.1,
+                "magnitude": {
+                  "value": 30.1,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Thousands per Microlitre",
+                  "value": "10*3/uL"
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "u37nh1muwu3vcdsev3mgn2dq",
+            "label": "NHANES Medical Conditions",
+            "type": "Cluster",
+            "description": "The medical conditions questionnaire (MCQ_J): the shared chronic condition indicators on a self-report basis, whether asthma persists, and whether a doctor said the participant was overweight. Members: Chronic Condition Indicators; Still Have Asthma (MCQ035); Doctor Ever Said You Were Overweight (MCQ080).",
+            "items": [
+              {
+                "component_id": "non8buft3z9v6r1b9y449buo",
+                "label": "Doctor Ever Said You Were Overweight (MCQ080)",
+                "type": "XdToken",
+                "description": "Whether a doctor or health professional ever said the participant was overweight (MCQ080).",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "jqejkoau515p6sj74hj94qpr",
+                "label": "Still Have Asthma (MCQ035)",
+                "type": "XdToken",
+                "description": "Whether the participant still has asthma (MCQ035).",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "d4ajbl8h6f8w0ylw9jqcjnrr",
+                "label": "Chronic Condition Indicators",
+                "type": "Cluster",
+                "description": "The chronic conditions a study records for a person, one indicator per definition, with the basis on which the study established them. Two studies carry the same indicator only where they ask about the same thing: a question or a code list that covers more, or less, is an indicator of its own. Members: Condition Indicator Basis; Condition: Asthma; Condition: Arthritis; Condition: Arthritis, Gout, Lupus or Fibromyalgia; Condition: Rheumatoid Arthritis or Osteoarthritis; Condition: Congestive Heart Failure; Condition: Heart Failure; Condition: Coronary Heart Disease; Condition: Angina or Coronary Heart Disease; Condition: Ischemic Heart Disease; Condition: Angina; Condition: Heart Attack; Condition: Stroke; Condition: Stroke or Transient Ischemic Attack; Condition: Emphysema; Condition: Chronic Bronchitis; Condition: COPD; Condition: COPD, Emphysema or Chronic Bronchitis; Condition: COPD, Emphysema, Chronic Bronchitis or Bronchiectasis; Condition: Liver Condition; Condition: Thyroid Problem; Condition: Cancer; Condition: Cancer Other Than Non-Melanoma Skin Cancer; Condition: Breast, Colorectal, Prostate or Lung Cancer; Condition: Skin Cancer Other Than Melanoma; Condition: Depression; Condition: Depression or Bipolar Disorder; Condition: Kidney Disease; Condition: Chronic Kidney Disease; Condition: Diabetes; Condition: Alzheimer's Disease or Related Disorder; Condition: Osteoporosis; Condition: High Blood Pressure; Condition: High Cholesterol.",
+                "items": [
+                  {
+                    "component_id": "qnb1sg7b1zps3ue3pf59odt2",
+                    "label": "Condition: Alzheimer's Disease or Related Disorder",
+                    "type": "XdToken",
+                    "description": "Whether the person has Alzheimer's disease or related disorder (SNOMED CT 26929004, 52448006), on the basis the record states in its Condition Indicator Basis. The codes count Alzheimer's disease, the other dementias and senility. Carried by CMS SP_ALZHDMTA.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "lwn7je31l4rxugq4isqii8xi",
+                    "label": "Condition: Angina",
+                    "type": "XdToken",
+                    "description": "Whether the person has angina (Angina, SNOMED CT 194828000), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160D.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "jt2v7omaxkqlyei64ji52bjl",
+                    "label": "Condition: Angina or Coronary Heart Disease",
+                    "type": "XdToken",
+                    "description": "Whether the person has angina or coronary heart disease (SNOMED CT 194828000, 53741008), on the basis the record states in its Condition Indicator Basis. One question asks about both. Carried by BRFSS CVDCRHD4.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "sqjtfj5rwnw03k4a8pq1acgv",
+                    "label": "Condition: Arthritis",
+                    "type": "XdToken",
+                    "description": "Whether the person has arthritis (SNOMED CT 3723001), on the basis the record states in its Condition Indicator Basis. Asked as arthritis; gout is asked apart (MCQ160N). Carried by NHANES MCQ160A.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "a7126rgxdkrk0tzn83kqxkej",
+                    "label": "Condition: Arthritis, Gout, Lupus or Fibromyalgia",
+                    "type": "XdToken",
+                    "description": "Whether the person has arthritis, gout, lupus or fibromyalgia (SNOMED CT 3723001, 69896004, 90560007, 200936003, 203082005), on the basis the record states in its Condition Indicator Basis. Asked as some form of arthritis, rheumatoid arthritis, gout, lupus or fibromyalgia; the interviewer's list also counts tendonitis, bursitis, carpal tunnel syndrome and others. Carried by BRFSS HAVARTH4.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "hakj1nd12dt7a2z166sck7m0",
+                    "label": "Condition: Asthma",
+                    "type": "XdToken",
+                    "description": "Whether the person has asthma (Asthma, SNOMED CT 195967001), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ010, BRFSS ASTHMA3.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "e6924jtds3juj82lfb2dbun6",
+                    "label": "Condition: Breast, Colorectal, Prostate or Lung Cancer",
+                    "type": "XdToken",
+                    "description": "Whether the person has breast, colorectal, prostate or lung cancer (SNOMED CT 254837009, 1286877004, 399068003, 363358000), on the basis the record states in its Condition Indicator Basis. These four only, carcinoma in situ among them; the breast cancer codes are those for women. Carried by CMS SP_CNCR.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "e74u2zu97qgi1ral829shepp",
+                    "label": "Condition: Cancer",
+                    "type": "XdToken",
+                    "description": "Whether the person has cancer (SNOMED CT 363346000), on the basis the record states in its Condition Indicator Basis. Asked as cancer or a malignancy of any kind, skin cancer among them. Carried by NHANES MCQ220.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "vjgcuviq4gwmyejg40leaj7u",
+                    "label": "Condition: Cancer Other Than Non-Melanoma Skin Cancer",
+                    "type": "XdToken",
+                    "description": "Whether the person has cancer other than non-melanoma skin cancer (part of SNOMED CT 363346000), on the basis the record states in its Condition Indicator Basis. Asked as melanoma or any other types of cancer, after a question of its own on skin cancer that is not melanoma (CHCSCNC1). Carried by BRFSS CHCOCNC1.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "rp31ahg0x1kmmifhc76rasn6",
+                    "label": "Condition: Chronic Bronchitis",
+                    "type": "XdToken",
+                    "description": "Whether the person has chronic bronchitis (Chronic Bronchitis, SNOMED CT 63480004), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160K.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "c8gw725tzk4ihefmd7dxv4hs",
+                    "label": "Condition: Chronic Kidney Disease",
+                    "type": "XdToken",
+                    "description": "Whether the person has chronic kidney disease (SNOMED CT 709044004), on the basis the record states in its Condition Indicator Basis. Chronic kidney disease is CMS's name for it; the codes also count acute kidney failure, tumors of the kidney and hydronephrosis. Carried by CMS SP_CHRNKIDN.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "whzegrwi2h49pwrral83grg1",
+                    "label": "Condition: Congestive Heart Failure",
+                    "type": "XdToken",
+                    "description": "Whether the person has congestive heart failure (Congestive Heart Failure, SNOMED CT 42343007), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160B.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "evkr1oatsnfmeh1p3rw5fwp4",
+                    "label": "Condition: COPD",
+                    "type": "XdToken",
+                    "description": "Whether the person has COPD (SNOMED CT 13645005), on the basis the record states in its Condition Indicator Basis. Emphysema and chronic bronchitis are asked apart (MCQ160G, MCQ160K). Carried by NHANES MCQ160O.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "vbd4znhwcszdj5iy9jdki0m9",
+                    "label": "Condition: COPD, Emphysema, Chronic Bronchitis or Bronchiectasis",
+                    "type": "XdToken",
+                    "description": "Whether the person has COPD, emphysema, chronic bronchitis or bronchiectasis (SNOMED CT 13645005, 87433001, 63480004, 12295008), on the basis the record states in its Condition Indicator Basis. ICD-9-CM 491, 492, 494 and 496. Carried by CMS SP_COPD.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "vckxe2o602e3jcioh1sba68z",
+                    "label": "Condition: COPD, Emphysema or Chronic Bronchitis",
+                    "type": "XdToken",
+                    "description": "Whether the person has COPD, emphysema or chronic bronchitis (SNOMED CT 13645005, 87433001, 63480004), on the basis the record states in its Condition Indicator Basis. One question asks about all three. Carried by BRFSS CHCCOPD3.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "hrcykzojf24dat9botkeyvrf",
+                    "label": "Condition: Coronary Heart Disease",
+                    "type": "XdToken",
+                    "description": "Whether the person has coronary heart disease (SNOMED CT 53741008), on the basis the record states in its Condition Indicator Basis. Angina is asked apart (MCQ160D). Carried by NHANES MCQ160C.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "l6d386901mctrgr1m207x8lj",
+                    "label": "Condition: Depression",
+                    "type": "XdToken",
+                    "description": "Whether the person has depression (SNOMED CT 35489007), on the basis the record states in its Condition Indicator Basis. Asked as a depressive disorder, including depression, major depression, dysthymia or minor depression. Carried by BRFSS ADDEPEV3.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "k2ml9pv4vrzi2aty3809zk4a",
+                    "label": "Condition: Depression or Bipolar Disorder",
+                    "type": "XdToken",
+                    "description": "Whether the person has depression or bipolar disorder (SNOMED CT 35489007, 13746004), on the basis the record states in its Condition Indicator Basis. The codes count depressive disorders and, of the bipolar disorders, those whose latest episode was depressed or mixed and the other bipolar disorders (ICD-9-CM 296.5, 296.6, 296.89). Carried by CMS SP_DEPRESSN.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "hnagitqufjif3d7lge2b3vuf",
+                    "label": "Condition: Diabetes",
+                    "type": "XdToken",
+                    "description": "Whether the person has diabetes (SNOMED CT 73211009), on the basis the record states in its Condition Indicator Basis. Diabetes only during pregnancy, and pre-diabetes or borderline diabetes, are recorded as No here, because CMS's codes leave them out; a BRFSS record keeps the agency's own answer in Diabetes Status (DIABETE4). Carried by BRFSS DIABETE4, CMS SP_DIABETES.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "bt3fru5teu3z957710en54r9",
+                    "label": "Condition: Emphysema",
+                    "type": "XdToken",
+                    "description": "Whether the person has emphysema (Emphysema, SNOMED CT 87433001), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160G.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "ila7kaxmpi0s5edpt8pjc9ab",
+                    "label": "Condition: Heart Attack",
+                    "type": "XdToken",
+                    "description": "Whether the person has heart attack (Heart Attack, SNOMED CT 22298006), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160E, BRFSS CVDINFR4.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "kjr3iybttqtxfprlfveol110",
+                    "label": "Condition: Heart Failure",
+                    "type": "XdToken",
+                    "description": "Whether the person has heart failure (SNOMED CT 84114007), on the basis the record states in its Condition Indicator Basis. Every kind of heart failure in ICD-9-CM 428, congestive or not, with rheumatic and hypertensive heart failure. Carried by CMS SP_CHF.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "xho2mtqqy5rcksx2ieygsyot",
+                    "label": "Condition: High Blood Pressure",
+                    "type": "XdToken",
+                    "description": "Whether the person has high blood pressure (High Blood Pressure, SNOMED CT 38341003), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS BPHIGH6.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "fgsvqc3kae43j15altr21rgv",
+                    "label": "Condition: High Cholesterol",
+                    "type": "XdToken",
+                    "description": "Whether the person has high cholesterol (High Cholesterol, SNOMED CT 13644009), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by BRFSS TOLDHI3.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "wm8ai78bka9f163785u3pm28",
+                    "label": "Condition Indicator Basis",
+                    "type": "XdToken",
+                    "description": "How a study established its chronic condition indicators: the person's report of what a health professional ever told them (NHANES, BRFSS), or qualifying codes on the claims of one year (CMS, the reference year). Stated once per record, because an answer about a lifetime and a flag about a year are not the same evidence.",
+                    "value": "Claims-based algorithm",
+                    "constraints": {
+                      "enumerations": [
+                        "Self-report of a professional diagnosis",
+                        "Claims-based algorithm"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "efzpkyznq73z8vvqy9y6kb96",
+                    "label": "Condition: Ischemic Heart Disease",
+                    "type": "XdToken",
+                    "description": "Whether the person has ischemic heart disease (SNOMED CT 414545008), on the basis the record states in its Condition Indicator Basis. Heart attack, angina and other ischemic heart disease (ICD-9-CM 410 to 414), and bypass and stent procedures. Carried by CMS SP_ISCHMCHT.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "mo0dcakk83lfr6blxma1mimy",
+                    "label": "Condition: Kidney Disease",
+                    "type": "XdToken",
+                    "description": "Whether the person has kidney disease (SNOMED CT 90708001), on the basis the record states in its Condition Indicator Basis. Asked as kidney disease, not including kidney stones, bladder infection or incontinence. Carried by BRFSS CHCKDNY2.",
+                    "value": "No",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "i01ibbuo7yot571lmtc5ebui",
+                    "label": "Condition: Liver Condition",
+                    "type": "XdToken",
+                    "description": "Whether the person has liver condition (Liver Condition, SNOMED CT 235856003), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160L.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "ag3s55kvjoyljqc8acy2u1qs",
+                    "label": "Condition: Osteoporosis",
+                    "type": "XdToken",
+                    "description": "Whether the person has osteoporosis (Osteoporosis, SNOMED CT 64859006), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by CMS SP_OSTEOPRS.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "rx1pumr4jf1x4xabyihnuc9i",
+                    "label": "Condition: Rheumatoid Arthritis or Osteoarthritis",
+                    "type": "XdToken",
+                    "description": "Whether the person has rheumatoid arthritis or osteoarthritis (SNOMED CT 69896004, 396275006), on the basis the record states in its Condition Indicator Basis. ICD-9-CM 714 and 715. Carried by CMS SP_RA_OA.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "cgx6ghv2zmqcpht0scf1xosm",
+                    "label": "Condition: Skin Cancer Other Than Melanoma",
+                    "type": "XdToken",
+                    "description": "Whether the person has skin cancer other than melanoma (part of SNOMED CT 372130007), on the basis the record states in its Condition Indicator Basis. Melanoma is asked with the other cancers (CHCOCNC1). Carried by BRFSS CHCSCNC1.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "y4o5ecn7gd9wnenvxeoag1yj",
+                    "label": "Condition: Stroke",
+                    "type": "XdToken",
+                    "description": "Whether the person has had a stroke (SNOMED CT 230690007), on the basis the record states in its Condition Indicator Basis. Asked as a stroke; a transient ischemic attack is not named. Carried by NHANES MCQ160F, BRFSS CVDSTRK3.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "ivviutshpddix6g2j1xzlnp8",
+                    "label": "Condition: Stroke or Transient Ischemic Attack",
+                    "type": "XdToken",
+                    "description": "Whether the person has had a stroke or a transient ischemic attack (SNOMED CT 230690007, 266257000), on the basis the record states in its Condition Indicator Basis. ICD-9-CM 430, 431, 434, 435, 436 and 997.02. Carried by CMS SP_STRKETIA.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "wfucvzw2gw87uwt84kmb36hw",
+                    "label": "Condition: Thyroid Problem",
+                    "type": "XdToken",
+                    "description": "Whether the person has thyroid problem (Thyroid Problem, SNOMED CT 14304000), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160M.",
+                    "value": "Yes",
+                    "constraints": {
+                      "enumerations": [
+                        "Yes",
+                        "No"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "es7mr0u5efy05vl7je4g2pdc",
+            "label": "NHANES Physical Functioning",
+            "type": "Cluster",
+            "description": "Physical functioning (PFQ_J): work limitation, equipment to walk, confusion or memory problems, and nine activity items on the four-point difficulty scale. Members: Limitations Keeping You from Working (PFQ049); Need Special Equipment to Walk (PFQ054); Experience Confusion or Memory Problems (PFQ057); Difficulty Walking a Quarter Mile (PFQ061B); Difficulty Walking Up Ten Stairs (PFQ061C); Difficulty Stooping, Crouching or Kneeling (PFQ061D); Difficulty Lifting or Carrying (PFQ061E); Difficulty Walking Between Rooms (PFQ061H); Difficulty Standing Up from an Armless Chair (PFQ061I); Difficulty Getting In and Out of Bed (PFQ061J); Difficulty Dressing Yourself (PFQ061L); Difficulty Standing for Long Periods (PFQ061M).",
+            "items": [
+              {
+                "component_id": "zk8adqrl87z31o1ojfk0n5wz",
+                "label": "Difficulty Dressing Yourself (PFQ061L)",
+                "type": "XdToken",
+                "description": "Difficulty Dressing Yourself (PFQ061L), on the four-point difficulty scale.",
+                "value": "Much difficulty",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "sjyo73kqjxmt3dw4n0egxitt",
+                "label": "Difficulty Getting In and Out of Bed (PFQ061J)",
+                "type": "XdToken",
+                "description": "Difficulty Getting In and Out of Bed (PFQ061J), on the four-point difficulty scale.",
+                "value": "Some difficulty",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "jzupxc0uwz0oai42rvcaus14",
+                "label": "Difficulty Lifting or Carrying (PFQ061E)",
+                "type": "XdToken",
+                "description": "Difficulty Lifting or Carrying (PFQ061E), on the four-point difficulty scale.",
+                "value": "Unable to do",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "n9rfciqwzezn16jrsk8yp4zh",
+                "label": "Difficulty Standing for Long Periods (PFQ061M)",
+                "type": "XdToken",
+                "description": "Difficulty Standing for Long Periods (PFQ061M), on the four-point difficulty scale.",
+                "value": "Unable to do",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "v9v85z7pvi0umljb9b0el6j7",
+                "label": "Difficulty Standing Up from an Armless Chair (PFQ061I)",
+                "type": "XdToken",
+                "description": "Difficulty Standing Up from an Armless Chair (PFQ061I), on the four-point difficulty scale.",
+                "value": "Some difficulty",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "tu31sc2msq2qazc4trz7nfut",
+                "label": "Difficulty Stooping, Crouching or Kneeling (PFQ061D)",
+                "type": "XdToken",
+                "description": "Difficulty Stooping, Crouching or Kneeling (PFQ061D), on the four-point difficulty scale.",
+                "value": "Do not do this activity",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "navqzjcqf0pogo4j0n0kcrj3",
+                "label": "Difficulty Walking a Quarter Mile (PFQ061B)",
+                "type": "XdToken",
+                "description": "Difficulty Walking a Quarter Mile (PFQ061B), on the four-point difficulty scale.",
+                "value": "Do not do this activity",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "lh10kyl7u5nva9dksbf4r94c",
+                "label": "Difficulty Walking Between Rooms (PFQ061H)",
+                "type": "XdToken",
+                "description": "Difficulty Walking Between Rooms (PFQ061H), on the four-point difficulty scale.",
+                "value": "Some difficulty",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "pyknsl5o2i2netiyv9iuhqnp",
+                "label": "Difficulty Walking Up Ten Stairs (PFQ061C)",
+                "type": "XdToken",
+                "description": "Difficulty Walking Up Ten Stairs (PFQ061C), on the four-point difficulty scale.",
+                "value": "Unable to do",
+                "constraints": {
+                  "enumerations": [
+                    "No difficulty",
+                    "Some difficulty",
+                    "Much difficulty",
+                    "Unable to do",
+                    "Do not do this activity"
+                  ]
+                }
+              },
+              {
+                "component_id": "jkqkvrqdi68j2shmhuhrhshw",
+                "label": "Experience Confusion or Memory Problems (PFQ057)",
+                "type": "XdToken",
+                "description": "Whether the participant experiences confusion or memory problems (PFQ057).",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "wz91ng8qdnnmlc3c1xw83i6r",
+                "label": "Limitations Keeping You from Working (PFQ049)",
+                "type": "XdToken",
+                "description": "Whether a physical, mental or emotional problem keeps the participant from working (PFQ049).",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "abn1p169nkujbpej2evihi1n",
+                "label": "Need Special Equipment to Walk (PFQ054)",
+                "type": "XdToken",
+                "description": "Whether the participant needs special equipment to walk (PFQ054).",
+                "value": "No",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "y1hhud2tlzdi99nq3cutyrjt",
+            "label": "NHANES Smoking",
+            "type": "Cluster",
+            "description": "Cigarette use (SMQ_J): the two questions the smoking status derives from, the status itself as the shared component, the age started, the recent daily count and e-cigarette use. Members: Smoked at Least 100 Cigarettes in Life (SMQ020); Do You Now Smoke Cigarettes (SMQ040); Smoking Status; Age Started Smoking Cigarettes Regularly (SMD030); Average Cigarettes per Day, Past 30 Days (SMD650); Ever Used an E-cigarette (SMQ900).",
+            "items": [
+              {
+                "component_id": "imdqixdp38t3c5jqy9sk8moe",
+                "label": "Do You Now Smoke Cigarettes (SMQ040)",
+                "type": "XdToken",
+                "description": "Whether the participant now smokes cigarettes every day, some days or not at all (SMQ040).",
+                "value": "Every day",
+                "constraints": {
+                  "enumerations": [
+                    "Every day",
+                    "Some days",
+                    "Not at all"
+                  ]
+                }
+              },
+              {
+                "component_id": "usdg1bl4iiven5eiol2xxlt6",
+                "label": "Ever Used an E-cigarette (SMQ900)",
+                "type": "XdToken",
+                "description": "Whether the participant has ever used an e-cigarette (SMQ900).",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "loptbqt33dk3vhvnh9ji05wc",
+                "label": "Smoked at Least 100 Cigarettes in Life (SMQ020)",
+                "type": "XdToken",
+                "description": "Whether the participant has smoked at least 100 cigarettes in their life (SMQ020).",
+                "value": "Yes",
+                "constraints": {
+                  "enumerations": [
+                    "Yes",
+                    "No"
+                  ]
+                }
+              },
+              {
+                "component_id": "ux0ja75r42wwxr0zaa7f821t",
+                "label": "Smoking Status",
+                "type": "XdToken",
+                "description": "Tobacco smoking status (LOINC 72166-2) as the survey establishes it: NHANES from SMQ020 and SMQ040, BRFSS from SMOKE100 and SMOKDAY2 (the agency's _SMOKER3 is kept beside it). The LOINC answer list LL2201-3.",
+                "value": "Former smoker",
+                "constraints": {
+                  "enumerations": [
+                    "Current every day smoker",
+                    "Current some day smoker",
+                    "Former smoker",
+                    "Never smoker",
+                    "Smoker, current status unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "egunhcuplwluu33eiukh8plv",
+                "label": "Age Started Smoking Cigarettes Regularly (SMD030)",
+                "type": "XdCount",
+                "description": "The age the participant started smoking cigarettes regularly (SMD030).",
+                "value": 89,
+                "units": {
+                  "label": "Years",
+                  "value": "years"
+                }
+              },
+              {
+                "component_id": "ed83flw22fukx3uo6f4ciisp",
+                "label": "Average Cigarettes per Day, Past 30 Days (SMD650)",
+                "type": "XdCount",
+                "description": "The average number of cigarettes smoked per day during the past 30 days (SMD650).",
+                "value": 63,
+                "units": {
+                  "label": "Cigarettes",
+                  "value": "cigarettes"
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "evx1mdqdrnb5zogq99mdzr88",
+            "label": "NHANES Survey Design",
+            "type": "Cluster",
+            "description": "The survey design fields a weighted estimate needs: the release cycle, interview and examination status, the interview and MEC weights, the pseudo-PSU and pseudo-stratum. Members: Data Release Cycle (SDDSRVYR); Interview/Examination Status (RIDSTATR); Full Sample 2 Year Interview Weight (WTINT2YR); Full Sample 2 Year MEC Exam Weight (WTMEC2YR); Masked Variance Pseudo-PSU (SDMVPSU); Masked Variance Pseudo-Stratum (SDMVSTRA).",
+            "items": [
+              {
+                "component_id": "gdxhxy8oolzvax9o9xg1n1ag",
+                "label": "Data Release Cycle (SDDSRVYR)",
+                "type": "XdToken",
+                "description": "The NHANES data release cycle (SDDSRVYR).",
+                "value": "NHANES 2017-2018 public release",
+                "constraints": {
+                  "enumerations": [
+                    "NHANES 2017-2018 public release"
+                  ]
+                }
+              },
+              {
+                "component_id": "lgz1e3supy9qohgoa3k6naza",
+                "label": "Interview/Examination Status (RIDSTATR)",
+                "type": "XdToken",
+                "description": "Whether the participant was interviewed only, or interviewed and examined at the mobile examination center (RIDSTATR).",
+                "value": "Interviewed only",
+                "constraints": {
+                  "enumerations": [
+                    "Interviewed only",
+                    "Both interviewed and MEC examined"
+                  ]
+                }
+              },
+              {
+                "component_id": "o5g4gb45r0e1afipmcepdtph",
+                "label": "Masked Variance Pseudo-PSU (SDMVPSU)",
+                "type": "XdCount",
+                "description": "The masked variance pseudo primary sampling unit (SDMVPSU).",
+                "value": 68,
+                "units": {
+                  "label": "Items",
+                  "value": "items"
+                }
+              },
+              {
+                "component_id": "cjgbarb10kuinn3m0winu0ma",
+                "label": "Masked Variance Pseudo-Stratum (SDMVSTRA)",
+                "type": "XdCount",
+                "description": "The masked variance pseudo stratum (SDMVSTRA).",
+                "value": 55,
+                "units": {
+                  "label": "Items",
+                  "value": "items"
+                }
+              },
+              {
+                "component_id": "mtq6htfxasvswkvn3ho75l4t",
+                "label": "Full Sample 2 Year Interview Weight (WTINT2YR)",
+                "type": "XdQuantity",
+                "description": "The full-sample two-year interview weight (WTINT2YR), for weighted estimates of the interviewed sample.",
+                "value": 73.6,
+                "magnitude": {
+                  "value": 73.6,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Sample Weight",
+                  "value": "1"
+                }
+              },
+              {
+                "component_id": "hrlf3bs4liaiq05r2p4bhvxs",
+                "label": "Full Sample 2 Year MEC Exam Weight (WTMEC2YR)",
+                "type": "XdQuantity",
+                "description": "The full-sample two-year MEC examination weight (WTMEC2YR); zero for participants not examined.",
+                "value": 44.0,
+                "magnitude": {
+                  "value": 44.0,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Sample Weight",
+                  "value": "1"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "component_id": "obi1l10rrrw70oquyiq2w5xe",
+        "label": "PROV Activity",
+        "type": "Cluster",
+        "description": "A PROV activity: what it was, when it ran, its status, and the entities, activities, agent and plan it relates to.",
+        "items": [
+          {
+            "component_id": "urbto5aks1vceh8evrhzziep",
+            "label": "Activity Description",
+            "type": "XdString",
+            "description": "A description of what the activity does and why.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "yfhcn4ujfgqko6zd1j0iodjz",
+            "label": "Activity Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV activity: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "xtl5i6u2xoz0f2eelyv5rmg0",
+            "label": "Activity Label",
+            "type": "XdString",
+            "description": "A human-readable label for a PROV activity.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ap28gmkpaudhgotuoug0ufzv",
+            "label": "Activity Location",
+            "type": "XdString",
+            "description": "Where the activity took place (prov:atLocation), as text.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "rroiv41j2gljpn25ivl25i02",
+            "label": "Activity Type",
+            "type": "XdString",
+            "description": "The kind of activity, in the vocabulary of the domain (prov:type).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ithawno454b9s0icatoz70kg",
+            "label": "Error Message",
+            "type": "XdString",
+            "description": "The error the activity reported, if it failed.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "y6gmgdstub2r1k1rm565awtk",
+            "label": "Had Plan Reference",
+            "type": "XdString",
+            "description": "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vutnulo7rwl7cjvmbj1adprz",
+            "label": "Used Entity Reference",
+            "type": "XdString",
+            "description": "An entity the activity used (prov:used). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "e81q10qaepnka2jia3apted1",
+            "label": "Was Associated With Reference",
+            "type": "XdString",
+            "description": "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vebq05x1azwstngz1fiuipxe",
+            "label": "Was Ended By Reference",
+            "type": "XdString",
+            "description": "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "xuup8sfy7ed8noq4ilzsdzql",
+            "label": "Was Informed By Reference",
+            "type": "XdString",
+            "description": "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "z6b6bm8vwva4qxaylwunz5im",
+            "label": "Was Started By Reference",
+            "type": "XdString",
+            "description": "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "ekmosaqqds7ibefqlxfms6pr",
+            "label": "Activity Status",
+            "type": "XdToken",
+            "description": "The state of an activity, from the Data Privacy Vocabulary activity status concepts.",
+            "value": "ActivityProposed",
+            "constraints": {
+              "enumerations": [
+                "ActivityProposed",
+                "ActivityPlanned",
+                "ActivityOngoing",
+                "ActivityHalted",
+                "ActivityCompleted",
+                "ActivityNotCompleted"
+              ]
+            }
+          },
+          {
+            "component_id": "fwffccxv8esthcgff02lf1z3",
+            "label": "Ended At",
+            "type": "XdTemporal",
+            "description": "When the activity ended (prov:endedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "jzo85vycye8l4vdshgrgpbm1",
+            "label": "Started At",
+            "type": "XdTemporal",
+            "description": "When the activity started (prov:startedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "vo10c7o9j3d7zwhuebsr6wxt",
+        "label": "PROV Agent",
+        "type": "Cluster",
+        "description": "A PROV agent: a person, organization or software agent, with its identity, contact and delegation.",
+        "items": [
+          {
+            "component_id": "g59d6kmh6yzt1o2ljjbwd1m1",
+            "label": "Acted On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lhttl1j5dijqwitqrsiwf3n2",
+            "label": "Agent Description",
+            "type": "XdString",
+            "description": "A description of the agent and its responsibilities.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "bvxa7u1gx89nrlyjl4l0x4rb",
+            "label": "Agent Email",
+            "type": "XdString",
+            "description": "The agent's email address (foaf:mbox).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "e2oitaxu8qmc3tmv354ytkz7",
+            "label": "Agent Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV agent: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "zgnshka17odaq1oroprf59uq",
+            "label": "Agent Name",
+            "type": "XdString",
+            "description": "The name of the agent (foaf:name).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "diazzuoyvp2ahyt34za2oct8",
+            "label": "Agent Organization Name",
+            "type": "XdString",
+            "description": "The organization the agent belongs to or is.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "z11a8fxljsa85hl9vya7oxds",
+            "label": "Software Name",
+            "type": "XdString",
+            "description": "The name of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "tyqb17v2attbuu35cvpd07vy",
+            "label": "Software Version",
+            "type": "XdString",
+            "description": "The version of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 60
+            }
+          },
+          {
+            "component_id": "zqe8l1nwljmettzojqus9hut",
+            "label": "PROV Agent Type",
+            "type": "XdToken",
+            "description": "The kind of PROV agent: person, organization or software agent.",
+            "value": "SoftwareAgent",
+            "constraints": {
+              "enumerations": [
+                "Person",
+                "Organization",
+                "SoftwareAgent"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

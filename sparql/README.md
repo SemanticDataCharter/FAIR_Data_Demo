@@ -10,7 +10,7 @@ study model that measures the concept. Query 7 joins two different components by
 | 1 | `01_shared_component_audit.rq` | Every component that records of more than one model carry, with the models and records that carry it | NHANES, BRFSS, CMS |
 | 2 | `02_smoking_status_by_study.rq` | Smoking status (one component, LOINC 72166-2 answers) by study | NHANES, BRFSS |
 | 3 | `03_blood_pressure_by_study.rq` | The FHIR systolic, diastolic and heart rate components by study, with ranges | NHANES, BRFSS |
-| 4 | `04_chronic_conditions_by_study_and_basis.rq` | Twenty-one condition indicators by study and by the basis each study established them on | NHANES, BRFSS, CMS |
+| 4 | `04_chronic_conditions_by_study_and_basis.rq` | Thirty-three condition indicators by study and by the basis each study established them on | NHANES, BRFSS, CMS |
 | 5 | `05_medication_coding_by_study.rq` | How NHANES and CMS code a medication, and why those two do not join | NHANES, CMS |
 | 6 | `06_demographics_side_by_side.rq` | Gender and race/ethnicity, harmonized on the Default and NIH CDE components, by study | NHANES, BRFSS, CMS |
 | 7 | `07_smoked_100_cigarettes_by_concept.rq` | Two components the studies do not share, joined by the LOINC term both link to (63581-3) | NHANES, BRFSS |
@@ -44,7 +44,7 @@ is `https://semanticdatacharter.com/ns/dm/v_<component ct_id>_<instance id>`.
 
 **Bind the component.** A triple term with the component unbound (`rdf:reifies <<?mc ?p ?v>>` with
 nothing else fixing `?mc`) makes the store scan every reifier; the same query with the component
-named (`<<sdc4:mc-fwel10t0k8pnxnpvh0sc3fug ?p ?v>>`, or a `VALUES ?mc` list placed before the
+named (`<<sdc4:mc-ux0ja75r42wwxr0zaa7f821t ?p ?v>>`, or a `VALUES ?mc` list placed before the
 pattern) answers in a fraction of a second. When the component is not known in advance, read it
 from the reifier's IRI (`STRBEFORE(STRAFTER(STR(?r), "/dm/v_"), "_")`, as query 1 does) or address
 the reifier directly by building that IRI from the component and the record (as query 4 does for

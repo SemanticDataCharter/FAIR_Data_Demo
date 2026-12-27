@@ -21,11 +21,11 @@ def test_paths_resolve_by_label_and_ambiguity_is_refused():
     s = _by_title("NHANES Participant")
     assert s.cluster("NHANES Blood Pressure").startswith("ms-")
     comp, adapter = s.leaf("NHANES Demographics/Administrative Gender")
-    assert comp == "ms-z9rwcfn0e4esjq6nx1m50rh1" and adapter.startswith("ms-")   # the Default library's component, its adapter minted per model
+    assert comp == "ms-wntfb7n5q8d2p2hqaq13zqcn" and adapter.startswith("ms-")   # the Default library's component, its adapter minted per model
     assert s.enums("NHANES Smoking/Smoking Status")[0] == "Current every day smoker"
     assert s.units("NHANES Laboratory Results/Hemoglobin") == "Grams per Decilitre"
     assert s.temporal_kinds("Blood Pressure Reading 1/Blood Pressure/Observation Date Time") == ["xdtemporal-datetime"]
-    assert s.leaf(("NHANES Demographics", "Race/Ethnicity Self-Identification"))[0] == "ms-lasx9q9q5wgyvtnwtzjth55m"   # the NIH CDE, addressed as a tuple
+    assert s.leaf(("NHANES Demographics", "Race/Ethnicity Self-Identification"))[0] == "ms-atui5jlnlhe66zl6stvma68u"   # the NIH CDE, addressed as a tuple
     assert s.leaf("Systolic Blood Pressure") == s.leaf("Blood Pressure Reading 2/Blood Pressure/Systolic Blood Pressure")   # one component, one adapter, three readings
     try:
         s.leaf("No Such Leaf")

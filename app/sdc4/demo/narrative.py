@@ -54,9 +54,10 @@ BEATS = [
         'color': 'info',
         'narrative': (
             'A self-reported "ever told you had diabetes" and a claims-based diabetes flag are not the '
-            'same measurement. They are the same concept. Each condition is one component every study '
-            'composes, and every record states the basis it was established on, so the comparison is '
-            'honest about what it compares: NHANES and BRFSS by self-report, CMS by claims.'
+            'same measurement. They are the same concept. Both studies compose one component for it, '
+            'and every record states the basis it was established on: BRFSS by self-report, CMS by claims. '
+            'Where the studies ask different things, as for COPD or cancer, each has a component of its own '
+            'and the SNOMED CT concept still relates them.'
         ),
         'query_label': 'Compare conditions',
     },

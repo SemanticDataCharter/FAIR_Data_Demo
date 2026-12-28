@@ -1,0 +1,22 @@
+key: condition-copd-emphysema-or-chronic-bronchitis
+label: 'Condition: COPD, Emphysema or Chronic Bronchitis'
+type: XdToken
+description: Whether the person has COPD, emphysema or chronic bronchitis (SNOMED CT 13645005, 87433001, 63480004), on the basis the record states
+  in its Condition Indicator Basis. One question asks about all three. Carried by BRFSS CHCCOPD3.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/13645005
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/87433001
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/63480004
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

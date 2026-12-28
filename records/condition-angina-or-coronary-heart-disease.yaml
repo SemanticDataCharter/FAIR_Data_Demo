@@ -1,0 +1,19 @@
+key: condition-angina-or-coronary-heart-disease
+label: 'Condition: Angina or Coronary Heart Disease'
+type: XdToken
+description: Whether the person has angina or coronary heart disease (SNOMED CT 194828000, 53741008), on the basis the record states in its Condition
+  Indicator Basis. One question asks about both. Carried by BRFSS CVDCRHD4.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/194828000
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/53741008
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

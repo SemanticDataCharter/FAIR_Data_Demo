@@ -1,8 +1,8 @@
 key: condition-cancer
 label: 'Condition: Cancer'
 type: XdToken
-description: 'Whether the person has cancer (Cancer, SNOMED CT 363346000), on the basis the record states in its Condition Indicator Basis: told
-  by a health professional, or found in claims. Carried by NHANES MCQ220, BRFSS CHCOCNC1, CMS SP_CNCR.'
+description: Whether the person has cancer (SNOMED CT 363346000), on the basis the record states in its Condition Indicator Basis. Asked as cancer
+  or a malignancy of any kind, skin cancer among them. Carried by NHANES MCQ220.
 source:
   name: FAIR Data Demo
 links:
@@ -14,3 +14,4 @@ enumeration:
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: inuyw1b44xj8oqwcv0xhrqow

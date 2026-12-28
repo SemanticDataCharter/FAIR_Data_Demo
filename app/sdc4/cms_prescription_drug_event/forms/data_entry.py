@@ -10,8 +10,7 @@ and validation rules. Labels and constraints are read-only (from schema).
 """
 from django import forms
 from datetime import datetime, date, time
-from decimal import Decimal, InvalidOperation
-import json
+from decimal import Decimal
 
 from ..utils.wizard_config import FIELD_METADATA, COMPONENT_TREE
 
@@ -121,10 +120,14 @@ class DataEntryForm(forms.Form):
                 )
 
         elif field_type == 'XdBoolean':
-            field = forms.BooleanField(
+            # The model's own words for true and false. A list and not a checkbox: a box left unchecked would
+            # not say whether the answer is no or was not given.
+            words = constraints.get('trues', ['true']) + constraints.get('falses', ['false'])
+            field = forms.ChoiceField(
                 **common_attrs,
-                widget=forms.CheckboxInput(attrs={
-                    'class': 'form-check-input',
+                choices=[('', '-- Select --')] + [(w, w) for w in words],
+                widget=forms.Select(attrs={
+                    'class': 'form-select',
                     'data-ct-id': ct_id,
                 })
             )
@@ -243,12 +246,14 @@ class DataEntryForm(forms.Form):
                     })
                 )
             else:
-                # Default to date
-                field = forms.DateField(
+                # A duration, or part of a date
+                example = {'duration': 'P1DT2H', 'year': '2026', 'year_month': '2026-12', 'month': '--12',
+                           'month_day': '--12-24', 'day': '---24'}.get(temporal_type, '')
+                field = forms.CharField(
                     **common_attrs,
-                    widget=forms.DateInput(attrs={
+                    widget=forms.TextInput(attrs={
                         'class': widget_class,
-                        'type': 'date',
+                        'placeholder': example,
                         'data-ct-id': ct_id,
                     })
                 )
@@ -256,7 +261,7 @@ class DataEntryForm(forms.Form):
         elif field_type == 'XdOrdinal':
             # Ordinal has predefined choices
             choices = constraints.get('choices', [])
-            choice_list = [(str(i), c) for i, c in enumerate(choices)]
+            choice_list = [(c, c) for c in choices]
 
             field = forms.ChoiceField(
                 **common_attrs,
@@ -268,46 +273,20 @@ class DataEntryForm(forms.Form):
             )
 
         elif field_type == 'XdLink':
-            field = forms.URLField(
-                **common_attrs,
-                widget=forms.URLInput(attrs={
-                    'class': widget_class,
-                    'placeholder': 'https://...',
-                    'data-ct-id': ct_id,
-                })
-            )
-
-        elif field_type == 'XdFile':
-            # File handling - store as base64 or file reference
-            field = forms.FileField(
-                **common_attrs,
-                widget=forms.FileInput(attrs={
-                    'class': widget_class,
-                    'data-ct-id': ct_id,
-                })
-            )
-
-        elif field_type == 'XdInterval':
-            # Interval needs two values - handled as JSON string for now
+            # The model fixes the link: it is shown, not asked for
             field = forms.CharField(
                 **common_attrs,
-                help_text=help_text or 'Enter as JSON: {"lower": value, "upper": value}',
-                widget=forms.Textarea(attrs={
-                    'class': widget_class,
-                    'rows': 2,
-                    'data-ct-id': ct_id,
-                })
-            )
-
-        else:
-            # Default to text field for unknown types
-            field = forms.CharField(
-                **common_attrs,
+                initial=constraints.get('link', ''),
+                disabled=True,
                 widget=forms.TextInput(attrs={
                     'class': widget_class,
                     'data-ct-id': ct_id,
                 })
             )
+
+        else:
+            # Files, intervals and lists: this form has no way to enter one, and the page says so
+            return None
 
         return field
 
@@ -332,5 +311,33 @@ class DataEntryForm(forms.Form):
             elif isinstance(value, Decimal):
                 cleaned_data[ct_id] = str(value)
 
+        self._check_components(cleaned_data)
         return cleaned_data
+
+    def _check_components(self, cleaned_data):
+        """
+        Check what the page posts beside each value: units, Exceptional Value, times and place.
+        """
+        for ct_id, meta in FIELD_METADATA.items():
+            if ct_id not in self.fields or ct_id in self.errors:
+                continue
+            field_type = meta.get('type')
+            entered = {name: self.data.get(f'{ct_id}_{name}') for name in
+                       ('ev', 'units', 'vtb', 'vte', 'latitude', 'longitude')}
+            keys = [ct_id] + [f'{ct_id}_{name}' for name in entered]
+            if any(len(set(self.data.getlist(key))) > 1 for key in keys if hasattr(self.data, 'getlist')):
+                self.add_error(ct_id, 'This component is in the model in more than one place, and this form cannot '
+                                      'record a different value for each. Use bulk import for this record.')
+                continue
+            if field_type == 'XdLink':
+                continue
+            has_value = cleaned_data.get(ct_id) not in (None, '')
+            if not has_value and entered['ev'] and field_type in ('XdBoolean', 'XdOrdinal'):
+                self.add_error(ct_id, 'The model requires a value here, also beside an Exceptional Value.')
+            elif not has_value and not entered['ev']:
+                # Units alone are not an entry: where the model has one unit, the page always sends it
+                if any(v for name, v in entered.items() if name != 'units'):
+                    self.add_error(ct_id, 'Enter a value, or choose an Exceptional Value.')
+            elif meta.get('units') and not entered['units'] and len(meta['units'].get('symbols') or []) != 1:
+                self.add_error(ct_id, 'Choose the units.')
 

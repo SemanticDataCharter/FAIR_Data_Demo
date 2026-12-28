@@ -5,10 +5,18 @@ These tests feed the builder canned triple-store answers and check the shape
 it hands the page.
 """
 import html
+import importlib
 import re
+from importlib.metadata import requires, version
 
 from django.conf import settings
+from django.shortcuts import resolve_url
 from django.test import SimpleTestCase, override_settings
+from django.urls import resolve
+from packaging.requirements import Requirement
+
+from console.question import conditions_query
+from sdc4_shared.utils.dm_components import reifier_iri
 
 from . import entity_graph as eg
 from .sparql_loader import QUERY_CATALOG, load_query
@@ -47,14 +55,14 @@ PART = f'{SDC4}i-nhanesp0000000000000001'
 MED = f'{SDC4}i-nhanesm0000000000000001'
 RESP = f'{SDC4}i-brfss000000000000000001'
 BENE = f'{SDC4}i-cmsbene00000000000000001'
-DM_PART = f'{SDC4}dm-iaffblv1bi8vnevlw001yxln'
-DM_MED = f'{SDC4}dm-d2gn54secwgfuc02zjecjags'
-DM_RESP = f'{SDC4}dm-evrcleb8cgcwvt6x4hc1s769'
-DM_BENE = f'{SDC4}dm-h5bxv1zp7498lkpe7l0n43dk'
+DM_PART = f'{SDC4}dm-eu6yusgq2pgxgrjtyyfxb148'
+DM_MED = f'{SDC4}dm-tndwtr3a7jjpqts8sfelkqac'
+DM_RESP = f'{SDC4}dm-nbj8jjou284fnttropldxlxx'
+DM_BENE = f'{SDC4}dm-rh01ba3d43fede9233iq3p56'
 SEQN = f'{SDC4}mc-f0rsytc7qo3amp4fg4mkiv09'
-SMOKING = f'{SDC4}mc-fwel10t0k8pnxnpvh0sc3fug'
-DIABETES = f'{SDC4}mc-bq1848nkj1vztl5ej911rqqs'
-SYSTOLIC = f'{SDC4}mc-rh1qa9pnic6px4p68wy4n3g0'
+SMOKING = f'{SDC4}mc-ux0ja75r42wwxr0zaa7f821t'
+DIABETES = f'{SDC4}mc-hnagitqufjif3d7lge2b3vuf'
+SYSTOLIC = f'{SDC4}mc-fpt3z9us817us78ksr84zz91'
 
 
 def client():
@@ -87,7 +95,7 @@ class EntityGraphTests(SimpleTestCase):
         self.assertEqual(set(by), {PART, MED, RESP, BENE})
         self.assertEqual(by[PART]['title'], '93705')
         self.assertEqual(by[MED]['title'], 'ATORVASTATIN')   # the drug name names the record, the SEQN is the fallback
-        self.assertEqual(by[PART]['console_url'], '/console/instance/iaffblv1bi8vnevlw001yxln/i-nhanesp0000000000000001/')
+        self.assertEqual(by[PART]['console_url'], '/console/instance/eu6yusgq2pgxgrjtyyfxb148/i-nhanesp0000000000000001/')
         self.assertEqual(by[MED]['status'], 'invalid')
         self.assertEqual(by[BENE]['workbench_url'],
                          'http://wb.example:7200/graphs-visualizations?uri=' + BENE.replace(':', '%3A').replace('/', '%2F'))
@@ -202,3 +210,40 @@ class ModelFilesTests(SimpleTestCase):
             for name, iri in re.findall(r'^@prefix (\S*:) <([^>]+)> \.', ttl, re.M):     # prov:Plan is <http://www.w3.org/ns/prov#Plan>
                 ttl = re.sub(rf'(?<=\s){re.escape(name)}([\w-]+)', lambda m, iri=iri: f'<{iri}{m.group(1)}>', ttl)
             self.assertEqual([o for _, o in links if f'<{o}>' not in ttl], [], f'{stem}.ttl')
+
+
+class DataEntryTests(SimpleTestCase):
+    """What a data-entry form needs before it can store a record."""
+    APPS = ('brfss_respondent', 'cms_beneficiary', 'cms_inpatient_claim', 'cms_outpatient_claim',
+            'cms_prescription_drug_event', 'nhanes_medication', 'nhanes_participant')
+
+    def test_an_answer_chosen_from_a_list_can_be_written(self):
+        for app in self.APPS:
+            builder = importlib.import_module(f'{app}.utils.xml_builder').XMLBuilder
+            config = importlib.import_module(f'{app}.utils.wizard_config')
+            ct = next(ct for ct, m in config.FIELD_METADATA.items() if m['type'] == 'XdToken')
+            xml = builder(dm_ct_id=config.COMPONENT_TREE['ct_id'], field_metadata=config.FIELD_METADATA).build_from_wizard(
+                'i-test', {'setup': {}, 'data': {ct: 'x'}})
+            self.assertIn('<xdtoken-value>x</xdtoken-value>', xml, app)
+
+    def test_the_largest_form_is_under_the_field_limit(self):
+        self.assertGreaterEqual(settings.DATA_UPLOAD_MAX_NUMBER_FIELDS, 5000)
+
+    def test_the_sign_in_page_exists(self):
+        self.assertTrue(resolve(resolve_url(settings.LOGIN_URL)))
+
+    def test_the_task_queue_accepts_the_redis_client(self):
+        wanted = [Requirement(r) for r in requires('kombu') if r.startswith('redis')]
+        self.assertTrue(wanted)
+        for r in wanted:
+            self.assertIn(version('redis'), r.specifier)
+
+
+class ReifierTests(SimpleTestCase):
+    def test_a_record_that_states_an_absence_has_the_same_address(self):
+        for prefix in ('i-', 'i-ev-'):
+            self.assertEqual(reifier_iri('c' * 24, f'{SDC4}{prefix}abc'), f'https://semanticdatacharter.com/ns/dm/v_{"c" * 24}_abc')
+
+    def test_no_query_builds_an_address_that_keeps_the_ev_prefix(self):
+        for text in [load_query(n) for n in QUERY_CATALOG] + [conditions_query()]:
+            self.assertNotIn('"/i-")', text)

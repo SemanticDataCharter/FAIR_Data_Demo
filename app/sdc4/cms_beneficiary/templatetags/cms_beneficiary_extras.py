@@ -47,3 +47,13 @@ def addclass(field, css_class):
     if field is None:
         return field
     return field.as_widget(attrs={'class': css_class})
+
+
+@register.filter
+def entered(form, key):
+    """
+    What was entered for an input the page writes itself, beside the form's own fields.
+    Usage: form|entered:key
+    """
+    source = form.data if form.is_bound else form.initial
+    return source.get(key) or ''

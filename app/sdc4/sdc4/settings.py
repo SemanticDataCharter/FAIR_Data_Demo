@@ -230,7 +230,12 @@ GRAPHDB_WORKBENCH_URL = config('GRAPHDB_WORKBENCH_URL', default='http://localhos
 GRAPHDB_USER = config('GRAPHDB_USER', default='admin')
 GRAPHDB_PASSWORD = config('GRAPHDB_PASSWORD', default='admin123')
 
+# A data-entry form sends eight or nine values per field, so the larger models pass Django's limit of 1,000.
+DATA_UPLOAD_MAX_NUMBER_FIELDS = 10000
+
 # Authentication
+# The apps that hold a person's record ask for a sign-in; the admin's page is the one this demo has.
+LOGIN_URL = 'admin:login'
 LOGIN_REDIRECT_URL = '/'
 LOGOUT_REDIRECT_URL = '/'
 

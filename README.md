@@ -7,11 +7,11 @@
 
 **Three federal health studies, one component library, and a cross-study question that is a join on the component.**
 
-![The FAIR Data Demo dashboard, captured before 4.3.0 at 84,352 records: seven study models, one knowledge graph](docs/images/dashboard.png)
+![The FAIR Data Demo 4.6.1 dashboard: 84,486 records, seven study models, one knowledge graph](docs/images/dashboard.png)
 
-This is version 4.5.1 ([releases](https://github.com/SemanticDataCharter/FAIR_Data_Demo/releases)), the second build of the FAIR Data Demo and the first in which the studies actually share their components. It takes three real federal releases, the CDC's NHANES 2017-2018 and BRFSS 2022 surveys and the CMS DE-SynPUF Medicare claims sample, and models each as [SDC4](https://semanticdatacharter.com) data models composed from the published component libraries: the person, gender and money from the Default library, race, age, education, marital status and insurance from the NIH CDE library, blood pressure, vital signs, laboratory results, encounters, coverage and medication orders from the FHIR library, provenance and audit from the ProvGov library, each named by its identifier slot. What the studies share and no library holds, smoking status, twenty-one chronic-condition indicators with their SNOMED CT subjects, general health, veteran status, is authored once in this project with LOINC and SNOMED CT links, and every study that measures the concept composes the same one. What one study alone needs stays that study's, coded as it was recorded: ICD-9-CM, HCPCS and NDC for the 2008-2010 claims, the survey identifiers, weights, strata and the agencies' own codes beside every harmonized value.
+This is version 4.6.1 ([releases](https://github.com/SemanticDataCharter/FAIR_Data_Demo/releases)), the second build of the FAIR Data Demo and the first in which the studies actually share their components. It takes three real federal releases, the CDC's NHANES 2017-2018 and BRFSS 2022 surveys and the CMS DE-SynPUF Medicare claims sample, and models each as [SDC4](https://semanticdatacharter.com) data models composed from the published component libraries: the person, gender and money from the Default library, race, age, education, marital status and insurance from the NIH CDE library, blood pressure, vital signs, laboratory results, encounters, coverage and medication orders from the FHIR library, provenance and audit from the ProvGov library, each named by its identifier slot. What no library holds is authored once in this project with LOINC and SNOMED CT links: smoking status, general health, veteran status, and thirty-three chronic-condition indicators linked to SNOMED CT. Studies that ask the same thing compose the same component. Where the question or the code list differs, each has its own, and the SNOMED CT subject still relates them. What one study alone needs stays that study's, coded as it was recorded: ICD-9-CM, HCPCS and NDC for the 2008-2010 claims, the survey identifiers, weights, strata and the agencies' own codes beside every harmonized value.
 
-The seven models and the seven applications SDCStudio generated from them are in the repository exactly as downloaded, under `sdcstudio_downloads/`, so anyone who clones can read the raw models and apps before reading anything we wrote around them. The model packages were downloaded again on 24 December 2026, after SDCStudio 4.37.5 rebuilt their graph files with the models' concept links; the generated apps' zips are the originals and keep the earlier graph files. The data is not invented: every record is generated from a row of the federal file by the template engine, validated on the way out against the model's XSD 1.1 schema, and states where it came from. Alongside its data each record carries its **Provenance** (the PROV-O activity that made it, whose used entity is the federal file by URL and release, and the pipeline as agent), an **Audit Event**, and a structural **Audit** naming the system and the source file, bound to the data at the source rather than bolted on afterward. The record's subject is the study's own participant identifier, so a reviewer can trace any value to its row.
+The seven models and the seven applications SDCStudio generated from them are in the repository exactly as downloaded, under `sdcstudio_downloads/`, so anyone who clones can read the raw models and apps before reading anything we wrote around them. The models were published in December 2026 and SDCStudio 4.37.17 generated the applications from them: six models are 4.6.1, and NHANES Medication, which that revision did not change, is 4.6.0. The data is not invented: every record is generated from a row of the federal file by the template engine, validated on the way out against the model's XSD 1.1 schema, and states where it came from. Alongside its data each record carries its **Provenance** (the PROV-O activity that made it, whose used entity is the federal file by URL and release, and the pipeline as agent), an **Audit Event**, and a structural **Audit** naming the system and the source file, bound to the data at the source rather than bolted on afterward. The record's subject is the study's own participant identifier, so a reviewer can trace any value to its row.
 
 ## Two guides, depending on why you are here
 
@@ -25,14 +25,14 @@ You need Docker (or Podman) with the compose plugin, about 10GB of free RAM (Gra
 ```bash
 git clone https://github.com/SemanticDataCharter/FAIR_Data_Demo.git
 cd FAIR_Data_Demo
-git checkout v4.5.1
+git checkout v4.6.1
 # download the source files into source_data/ (see source_data/README.md), then
 python3 -m pip install pyreadstat pandas
 python3 scripts/convert_xpt_to_csv.py     # NHANES and BRFSS ship as SAS transport files
 make demo
 ```
 
-`git checkout v4.5.1` pins the release this README describes; skip it to run the current `main`. Every release also publishes the web image as `ghcr.io/semanticdatacharter/fair-data-demo:<version>`, and `make pull` fetches it instead of building locally.
+`git checkout v4.6.1` pins the release this README describes; skip it to run the current `main`. Every release also publishes the web image as `ghcr.io/semanticdatacharter/fair-data-demo:<version>`, and `make pull` fetches it instead of building locally.
 
 `make demo` starts the stack, generates the sampled dataset from the source files, and loads it. There are no accounts to create and nothing to send anywhere. The first run needs the network to pull container images and the host-side Python packages; after that the stack runs disconnected. When it finishes there are two front doors:
 
@@ -40,6 +40,8 @@ make demo
 |---|---|
 | **http://localhost:18100/console/** | The record console. Seven models, one record shown as table, document and graph, and the governance behind every field. Start here. |
 | **http://localhost:18100/demo/** | The dashboard, the "Three Studies, One Component" walk-through, and the SPARQL explorer. Every result has a **Graph** tab: the records behind the rows as nodes, every subject identifier two of them share drawn as a node between them, and every component two studies compose drawn as a node the records of both studies meet at, labeled with each record's value. Click a record to open it in the console. |
+
+Each application also has a data-entry form at `/<application>/wizard/`, for example http://localhost:18100/cms_beneficiary/wizard/. The four models about a person or their medicines ask for a sign-in first; the stack seeds one local account, `admin`, in `app/sdc4/core/management/commands/create_default_superuser.py`.
 
 ### Check it worked
 
@@ -50,9 +52,9 @@ The generators are seeded, so every run on every machine produces the same recor
 | Records loaded | **84,486** |
 | Named graphs in GraphDB | **84,486** (one per record, no drift; the loader prints the count per model, and a `COUNT(DISTINCT ?g)` over `GRAPH ?g` in the explorer confirms it) |
 | Models | **7** |
-| Refused | **0** |
+| Stating an absence | **3,118** (NHANES and BRFSS answers that were refused, unknown or not named) |
 
-None refused is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,812 Exceptional Values (BRFSS Respondent 1,659 records and 3,168 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,768, ASKR 1,947, UNK 97). The console lists some of them under "Records the platform refused" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
+Every record is valid, and that is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,824 Exceptional Values (BRFSS Respondent 1,659 records and 3,180 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,774, ASKR 1,953, UNK 97). The console lists some of them under "Records that state an absence" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
 
 ### Choose your dataset
 
@@ -60,7 +62,7 @@ Generation takes about three minutes; **loading is the cost**: each instance is 
 
 | Command | Dataset | Records | Load time |
 |---|---|---|---|
-| `make demo` (default) | every NHANES participant and medication row, a seeded sample of 5,000 BRFSS respondents, a seeded sample of 1,000 CMS beneficiaries with every one of their claims and prescription events | 84,486 | about 107 minutes on a laptop, on the batch path (measured on the 84,352 records before 4.3.0 added 134: 106.6 minutes, 0 failed) |
+| `make demo` (default) | every NHANES participant and medication row, a seeded sample of 5,000 BRFSS respondents, a seeded sample of 1,000 CMS beneficiaries with every one of their claims and prescription events | 84,486 | about 125 minutes on a laptop, on the batch path (measured for 4.6.1: 125.2 minutes, 0 failed) |
 | `make demo-full` | every row of every file | about 7.0 million | days at the measured rate; it is there so a reader can see the generators handle every row, not as a target for a laptop |
 
 | Model | Source rows | Records in `make demo` |
@@ -100,27 +102,20 @@ Where two studies mean the same thing, their models compose the *same published 
 | Administrative Gender | BRFSS, CMS, NHANES | 15,254 |
 | Condition Indicator Basis | BRFSS, CMS, NHANES | 14,897 |
 | Race/Ethnicity Self-Identification | BRFSS, CMS, NHANES | 14,438 |
-| Condition: Stroke | BRFSS, CMS, NHANES | 11,544 |
-| Condition: Cancer | BRFSS, CMS, NHANES | 11,539 |
-| Condition: COPD | BRFSS, CMS, NHANES | 11,532 |
-| Condition: Arthritis | BRFSS, CMS, NHANES | 11,513 |
-| Condition: Coronary Heart Disease | BRFSS, CMS, NHANES | 11,492 |
 | Age | BRFSS, NHANES | 14,254 |
-| Condition: Asthma | BRFSS, NHANES | 13,863 |
+| Condition: Asthma | BRFSS, NHANES | 13,897 |
 | Observation Status | BRFSS, NHANES | 11,420 |
-| Veteran Status | BRFSS, NHANES | 10,925 |
-| Condition: Heart Attack | BRFSS, NHANES | 10,516 |
-| Marital Status | BRFSS, NHANES | 10,495 |
+| Veteran Status | BRFSS, NHANES | 10,949 |
+| Condition: Heart Attack | BRFSS, NHANES | 10,569 |
+| Condition: Stroke | BRFSS, NHANES | 10,569 |
+| Marital Status | BRFSS, NHANES | 10,563 |
 | Smoking Status | BRFSS, NHANES | 10,457 |
-| Condition: Congestive Heart Failure | CMS, NHANES | 6,552 |
-| Condition: Diabetes | BRFSS, CMS | 5,988 |
-| Condition: Depression | BRFSS, CMS | 5,969 |
-| Condition: Kidney Disease | BRFSS, CMS | 5,967 |
-| Are you pregnant now? | BRFSS, NHANES | 1,980 |
+| Condition: Diabetes | BRFSS, CMS | 6,000 |
+| Are you pregnant now? | BRFSS, NHANES | 1,988 |
 
-20 components are carried by more than one study, 8 of them by all three. Another 18 are shared between one study's own models (the CMS claim fields both claim models carry, the beneficiary identifier every CMS record carries, the NHANES participant identifier), which is also true and also visible.
+13 components are carried by more than one study, 3 of them by all three. The conditions whose questions or code lists differ (COPD, cancer, arthritis, heart failure and others) are separate components that SNOMED CT relates. Another 18 are shared between one study's own models (the CMS claim fields both claim models carry, the beneficiary identifier every CMS record carries, the NHANES participant identifier), which is also true and also visible.
 
-Counted from the records in the triple store, not from a README. The console page prints the query beside the answer. The first visit after a load computes it, which takes about two minutes over 33 million triples; the answer is cached until the next load. The study-local components (the CMS claim codes, the survey weights, NHANES's drug identifier) are carried by one study each, which is also true and also visible.
+Counted from the records in the triple store, not from a README. The console page prints the query beside the answer. The first visit after a load computes it, which takes about 20 seconds over 33 million triples (20 million the records state and 13 million GraphDB infers from them); the answer is cached until the next load. The study-local components (the CMS claim codes, the survey weights, NHANES's drug identifier) are carried by one study each, which is also true and also visible.
 
 ## Three Studies, One Component
 
@@ -129,7 +124,7 @@ The walk-through at `/demo/narrative/` runs six beats, each answered by one of t
 1. **The audit: what the studies share.** The table above, computed.
 2. **Smoking status, two questionnaires, one component.** NHANES and BRFSS ask different questions; both records carry the same LOINC 72166-2 answer set in the same component.
 3. **Blood pressure: what was measured and what was asked.** NHANES measured it with a cuff, in FHIR's systolic and diastolic components; BRFSS 2022 did not ask, and the query says so instead of finding a substitute.
-4. **Chronic conditions, and the basis each study has for them.** Twenty-one indicators, one component each; the record says whether a health professional said so or a claim was paid for it.
+4. **Chronic conditions, and the basis each study has for them.** One component per definition, shared only where the studies ask the same thing; the record says whether a health professional said so or a claim was paid for it.
 5. **Medications: where the join does not exist, and why.** NHANES names the drug and carries its own identifier; CMS carries an NDC. Neither is RxNorm, so the two do not join, and the page says that rather than staging it.
 6. **Demographics side by side.** Gender on the Default component, race and ethnicity on the NIH CDE component, by study.
 
@@ -157,7 +152,7 @@ model never changes, so the links in it stay as they were published, and the rec
 
 ## SPARQL queries
 
-Six pre-built queries in `sparql/` run against the store the seven applications project, one named graph per record. Each anchors on a published component by its `ct_id` or its label, and the join across studies is the component itself.
+Seven pre-built queries in `sparql/` run against the store the seven applications project, one named graph per record. The first six anchor on a published component by its `ct_id` or its label, and the join across studies is the component itself; the seventh joins two components by the LOINC term both link to.
 
 | # | Query | Studies |
 |---|---|---|
@@ -167,6 +162,7 @@ Six pre-built queries in `sparql/` run against the store the seven applications 
 | 4 | Chronic conditions by study and basis | NHANES, BRFSS, CMS |
 | 5 | Medication coding by study | NHANES, CMS |
 | 6 | Demographics side by side | NHANES, BRFSS, CMS |
+| 7 | Smoked 100 cigarettes, by concept | NHANES, BRFSS |
 
 Every query was run against the loaded store before this release; [sparql/README.md](sparql/README.md) has what each returned. The console's cross-study page at `/console/question/` runs the audit and the chronic-condition question with the query printed beside the answer.
 
@@ -174,7 +170,7 @@ Every query was run against the loaded store before this release; [sparql/README
 
 The curation is in this repository as code, the way the component libraries themselves are built:
 
-1. `build/author.py` writes the 266 component records (81 tokens, 70 clusters, 49 quantities, 23 strings, 22 counts, 14 units, 4 temporals, 3 links), each with its source, its definition, and its links: 98 `skos:exactMatch` and 44 `skos:closeMatch` to LOINC, SNOMED CT, the NCI Thesaurus and the agencies' codebooks (every code looked up in its terminology: `build/verify_codes.py`), 22 `dcterms:subject` SNOMED CT conditions, 152 `rdfs:seeAlso`. Members are composed by identifier slot (`https://axius-sdc.com/library/<library>/<key>`) or by `ct_id` for the NIH CDE library, which has no slot.
+1. `build/author.py` writes the 282 component records (94 tokens, 71 clusters, 49 quantities, 24 strings, 22 counts, 14 units, 4 temporals, 4 links), each with its source, its definition, and its links: 101 `skos:exactMatch`, 44 `skos:closeMatch` and 2 `skos:broadMatch` to LOINC, SNOMED CT, the NCI Thesaurus and the agencies' codebooks (every code looked up in its terminology: `build/verify_codes.py`), 50 `dcterms:subject` to SNOMED CT, 154 `rdfs:seeAlso`. Members are composed by identifier slot (`https://axius-sdc.com/library/<library>/<key>`) or by `ct_id` for the NIH CDE library, which has no slot.
 2. `review/fair.csv` is the human review of every record; nothing loads without an accept.
 3. `load_component_records` on SDCStudio loads the bundles into the production project **FAIR Data Demo** and publishes them; the seven data models are assembled from the published components with the governance envelope; packages and applications are generated and downloaded verbatim into `sdcstudio_downloads/`.
 4. `datagen/` generates the records: one generator per model names the facts a row has by their label path in the published model, and `datagen/engine.py` fills the model's own instance template, drops what was not given, and refuses a value of a shape the schema does not allow. No generator carries an element identifier or an XML envelope.
@@ -194,6 +190,7 @@ That is the finding: the join across studies is a modeling decision a person mak
 
 - **Medications do not join across studies.** NHANES carries the drug name and its own identifier; CMS carries an NDC. An RxNorm mapping of both would make the join, and neither source ships one. Beat 5 shows the gap instead of hiding it.
 - **Education and income are not harmonized.** The NIH CDE lists (24 education levels by grade and degree; income bands) do not nest with the NHANES and BRFSS bands, so those models carry the agency's own codes only, beside the harmonized values where nesting was clean (gender, race and ethnicity, marital status, pregnancy, smoking, the conditions).
+- **Diabetes only during pregnancy is recorded as No on the shared diabetes indicator.** BRFSS and CMS share that indicator, and CMS's codes leave diabetes of pregnancy out. So BRFSS's "yes, but female told only during pregnancy" (`DIABETE4` code 2) is No there, as is pre-diabetes or borderline diabetes (code 4). The agency's own answer is in the same record, in Diabetes Status (DIABETE4).
 - **BRFSS 2022 has no blood pressure or cholesterol history.** Those modules were not in the 2022 core questionnaire, so beat 3 compares NHANES's measurements with what BRFSS asked, which is nothing.
 - **The CMS claims are coded as recorded.** Diagnoses and procedures are ICD-9-CM, procedures on lines are HCPCS; nothing is mapped to ICD-10-CM or CPT. Codes that do not match the code system's pattern in the slot the file put them in are left out and counted (244 procedure slots in the inpatient sample carry diagnosis-shaped codes).
 - **There is no person-level join across studies.** The three populations are different people. The join is the component, and the graph draws it as one.

@@ -1,7 +1,7 @@
 {
   "tiny_id": "condition-alzheimers-disease",
   "label": "Condition: Alzheimer's Disease or Related Disorder",
-  "description": "Whether the person has alzheimer's disease or related disorder (Alzheimer's Disease or Related Disorder, SNOMED CT 26929004), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by CMS SP_ALZHDMTA.",
+  "description": "Whether the person has Alzheimer's disease or related disorder (SNOMED CT 26929004, 52448006), on the basis the record states in its Condition Indicator Basis. The codes count Alzheimer's disease, the other dementias and senility. Carried by CMS SP_ALZHDMTA.",
   "sdc_type": "XdToken",
   "excluded": false,
   "constraints": {
@@ -52,10 +52,16 @@
       "iri": "http://snomed.info/id/26929004",
       "basis": "concept",
       "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/52448006",
+      "basis": "concept",
+      "note": ""
     }
   ],
   "identity_status": "none",
-  "supersedes_ct_id": null,
+  "supersedes_ct_id": "nto479q2wb1v88xgx5wrabq5",
   "members": [],
   "flags": [],
   "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"

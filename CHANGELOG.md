@@ -2,6 +2,54 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
+## 4.6.1 (2026-12-28)
+
+There is no 4.6.0 of the demo: its models were published as 4.6.0 and revised as 4.6.1 before a release was made.
+`models-4.6.0.json` and `models-4.6.1.json` record both steps.
+
+**Every number limit is in the schema.** SDCStudio 4.37.17 writes every limit a component states into the published schema:
+total and fraction digits, exclusive bounds and bounds of zero. Six of the seven models are revised for it; NHANES
+Medication already carried all of its limits and stays at 4.6.0.
+
+- **The survey weights allow the digits the agencies publish:** _LLCPWT, WTINT2YR and WTMEC2YR are 18 digits with 16
+  decimals; they stated 12 and 4.
+- **The FHIR body measures and temperature, and BMI, allow the decimals the records carry.**
+
+**The console says what a stated absence is.** Its front page listed records that carry an Exceptional Value under
+"Records the platform refused" and called them invalid. They are valid, and the page now counts and explains them as
+records that state an absence.
+
+**One condition indicator per definition.** Studies shared a condition component wherever the name matched, though the
+questions and code lists behind it differ. BRFSS asks about COPD, emphysema or chronic bronchitis in one question; NHANES
+asks about each apart; CMS's flag adds bronchiectasis. An indicator is now shared only where the sources ask the same thing.
+
+- **Shared:** asthma, heart attack and stroke (NHANES, BRFSS) and diabetes (BRFSS, CMS). The condition basis is still
+  shared by all three.
+- **Now apart, 12 new components:** arthritis, coronary heart disease, COPD and cancer each have one component per study;
+  heart failure, stroke or transient ischemic attack, depression or bipolar disorder, and chronic kidney disease are CMS's own.
+- **The SNOMED CT subjects say what each covers,** so a question about COPD can still reach all three studies by concept.
+- **Skin Cancer is Skin Cancer Other Than Melanoma,** as BRFSS asks it; melanoma is asked with the other cancers.
+- **Diabetes only during pregnancy is no longer a Yes on the shared indicator:** CMS's codes leave it out. A new component,
+  Diabetes Status (DIABETE4), keeps the agency's own answer, with pre-diabetes.
+- The basis says that a claims flag is about one year and a survey answer about a lifetime.
+- A test holds each generator to the definitions in `build/author.py`.
+
+The generators, the queries and the entity graph name the published components.
+
+**The seven applications are generated again** by SDCStudio 4.37.17 from the published models.
+
+**Fixes:**
+
+- **Query 4, the console's conditions question and the entity graph left out records that state an absence.** Their
+  identifiers start `i-ev-`, and the address built from them kept the `ev-`. In 4.6.1's records that was 1,659 BRFSS and
+  608 NHANES participants. Every such record is counted and drawn now.
+- **Saving a record from a data-entry form failed.** The image installed a redis client older than its task queue accepts.
+  redis is 6.4.0 and celery 5.7.0.
+- **A form with an answer chosen from a list could not be saved,** and the BRFSS and NHANES Participant forms sent more
+  values than Django accepts by default. Both save; all seven forms were filled and saved.
+- **The sign-in the person-level applications ask for led to a page that does not exist.** It is the admin's sign-in page.
+- The walk-through said BRFSS asked about high blood pressure. The 2022 questionnaire did not.
+
 ## 4.5.1 (2026-12-24)
 
 **The graph files carry the models' concept links.** SDCStudio up to 4.37.3 left the SKOS links out of a model's `.ttl`,

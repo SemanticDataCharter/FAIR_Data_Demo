@@ -1,0 +1,17 @@
+key: condition-chronic-kidney-disease
+label: 'Condition: Chronic Kidney Disease'
+type: XdToken
+description: Whether the person has chronic kidney disease (SNOMED CT 709044004), on the basis the record states in its Condition Indicator Basis.
+  Chronic kidney disease is CMS's name for it; the codes also count acute kidney failure, tumors of the kidney and hydronephrosis. Carried by
+  CMS SP_CHRNKIDN.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/709044004
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

@@ -1,0 +1,54 @@
+{
+ "audit": "xsv7c5o5zbrcm0ds8sh9j4o3",
+ "models": {
+  "BRFSS Respondent 4.6.0": {
+   "ct_id": "hutkp0naj21odlwfviv4zo9z",
+   "was_revision_of": "evrcleb8cgcwvt6x4hc1s769",
+   "app": "brfss_respondent",
+   "study": "BRFSS",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "CMS Beneficiary 4.6.0": {
+   "ct_id": "qrdmr7j6g9n1mo3rktturtvb",
+   "was_revision_of": "h5bxv1zp7498lkpe7l0n43dk",
+   "app": "cms_beneficiary",
+   "study": "CMS",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "CMS Inpatient Claim 4.6.0": {
+   "ct_id": "ewips32i1pi9svc1uqklel21",
+   "was_revision_of": "hsf1h3w6ltspa1u75zxiyqpk",
+   "app": "cms_inpatient_claim",
+   "study": "CMS",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "CMS Outpatient Claim 4.6.0": {
+   "ct_id": "gd1rti59u4x0suuwcdvokm2y",
+   "was_revision_of": "zr1ocetljznrrn8cmc06t96g",
+   "app": "cms_outpatient_claim",
+   "study": "CMS",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "CMS Prescription Drug Event 4.6.0": {
+   "ct_id": "sp22kdgwybaumovmrbpw50tl",
+   "was_revision_of": "ivxef4mw9zbocfvguzj3j7rw",
+   "app": "cms_prescription_drug_event",
+   "study": "CMS",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "NHANES Medication 4.6.0": {
+   "ct_id": "tndwtr3a7jjpqts8sfelkqac",
+   "was_revision_of": "d2gn54secwgfuc02zjecjags",
+   "app": "nhanes_medication",
+   "study": "NHANES",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "NHANES Participant 4.6.0": {
+   "ct_id": "gmlhgjf08z4xitgftov7h4zb",
+   "was_revision_of": "iaffblv1bi8vnevlw001yxln",
+   "app": "nhanes_participant",
+   "study": "NHANES",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  }
+ }
+}

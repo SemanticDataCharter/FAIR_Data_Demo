@@ -1,0 +1,19 @@
+key: condition-stroke-or-transient-ischemic-attack
+label: 'Condition: Stroke or Transient Ischemic Attack'
+type: XdToken
+description: Whether the person has had a stroke or a transient ischemic attack (SNOMED CT 230690007, 266257000), on the basis the record states
+  in its Condition Indicator Basis. ICD-9-CM 430, 431, 434, 435, 436 and 997.02. Carried by CMS SP_STRKETIA.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/230690007
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/266257000
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

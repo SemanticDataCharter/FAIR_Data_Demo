@@ -26,7 +26,7 @@ class NhanesMedicationInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: d2gn54secwgfuc02zjecjags
+    DM CT_ID: tndwtr3a7jjpqts8sfelkqac
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class NhanesMedicationInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'd2gn54secwgfuc02zjecjags'
+    DM_CT_ID = 'tndwtr3a7jjpqts8sfelkqac'
     DM_LABEL = 'NhanesMedication'
 
     class Meta:

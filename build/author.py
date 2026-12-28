@@ -35,11 +35,16 @@ KEPT: dict[str, str] = {}        # ct_id -> label (NIH CDEs composed by ct_id)
 COVERED: dict[str, str] = {}     # old ct_id -> what covers it
 
 
+#: Answers revised on production since the inventory was taken: the inventory's ct_id -> the one the 4.5.0 models hold.
+CDE_REVISED = {"wuvdeiwoe5bna7nlhcl1c4h9": "nhj0abes33kf3ku6jypw87ib"}
+
+
 def CDE(tiny: str, label: str) -> str:
     r = CDES[tiny]
     assert r["label"] == label, (tiny, r["label"], label)
-    KEPT[r["ct_id"]] = label
-    return f"ct:{r['ct_id']}"
+    ct = CDE_REVISED.get(r["ct_id"], r["ct_id"])
+    KEPT[ct] = label
+    return f"ct:{ct}"
 
 
 def put(rec: dict) -> str:
@@ -134,42 +139,68 @@ smoking = leaf("smoking-status", "Smoking Status", "XdToken",
                enumeration=enum(("Current every day smoker", LOINC + "LA18976-3/"), ("Current some day smoker", LOINC + "LA18977-1/"), ("Former smoker", LOINC + "LA15920-4/"),
                                 ("Never smoker", LOINC + "LA18978-9/"), ("Smoker, current status unknown", LOINC + "LA18979-7/")))
 basis = leaf("condition-indicator-basis", "Condition Indicator Basis", "XdToken",
-             "How a study established its chronic condition indicators: the person's report of what a health professional told them (NHANES, BRFSS) or the presence of qualifying diagnosis codes in claims (CMS). Stated once per record so the three studies compare on equal terms.",
+             "How a study established its chronic condition indicators: the person's report of what a health professional ever told them (NHANES, BRFSS), or qualifying codes on the claims of one year (CMS, the reference year). Stated once per record, because an answer about a lifetime and a flag about a year are not the same evidence.",
              links=[("skos:closeMatch", NCIT + "C16493", "concept")],
              enumeration=enum(("Self-report of a professional diagnosis", NCIT + "C188309"), ("Claims-based algorithm", NCIT + "C221359")))
 
-CONDITIONS = {   # key: (label, SNOMED CT disorder, NHANES variable, BRFSS variable, CMS variable)
-    "asthma": ("Asthma", "195967001", "MCQ010", "ASTHMA3", None),
-    "arthritis": ("Arthritis", "3723001", "MCQ160A", "HAVARTH4", "SP_RA_OA"),
-    "congestive-heart-failure": ("Congestive Heart Failure", "42343007", "MCQ160B", None, "SP_CHF"),
-    "coronary-heart-disease": ("Coronary Heart Disease", "53741008", "MCQ160C", "CVDCRHD4", "SP_ISCHMCHT"),
-    "angina": ("Angina", "194828000", "MCQ160D", None, None),
-    "heart-attack": ("Heart Attack", "22298006", "MCQ160E", "CVDINFR4", None),
-    "stroke": ("Stroke", "230690007", "MCQ160F", "CVDSTRK3", "SP_STRKETIA"),
-    "emphysema": ("Emphysema", "87433001", "MCQ160G", None, None),
-    "chronic-bronchitis": ("Chronic Bronchitis", "63480004", "MCQ160K", None, None),
-    "copd": ("COPD", "13645005", "MCQ160O", "CHCCOPD3", "SP_COPD"),
-    "liver-condition": ("Liver Condition", "235856003", "MCQ160L", None, None),
-    "thyroid-problem": ("Thyroid Problem", "14304000", "MCQ160M", None, None),
-    "cancer": ("Cancer", "363346000", "MCQ220", "CHCOCNC1", "SP_CNCR"),
-    "skin-cancer": ("Skin Cancer", "372130007", None, "CHCSCNC1", None),
-    "depression": ("Depression", "35489007", None, "ADDEPEV3", "SP_DEPRESSN"),
-    "kidney-disease": ("Kidney Disease", "709044004", None, "CHCKDNY2", "SP_CHRNKIDN"),
-    "diabetes": ("Diabetes", "73211009", None, "DIABETE4", "SP_DIABETES"),
-    "alzheimers-disease": ("Alzheimer's Disease or Related Disorder", "26929004", None, None, "SP_ALZHDMTA"),
-    "osteoporosis": ("Osteoporosis", "64859006", None, None, "SP_OSTEOPRS"),
-    "high-blood-pressure": ("High Blood Pressure", "38341003", None, "BPHIGH6", None),
-    "high-cholesterol": ("High Cholesterol", "13644009", None, "TOLDHI3", None),
+# One component per DEFINITION, not per name. Two studies share an indicator only where they ask about the same thing; how each
+# established it, and over what time, is the basis's to say. Sources: CDC's MCQ_J codebook, the BRFSS 2022 codebook, and Appendix 1
+# of the DE-SynPUF codebook (its ICD-9-CM, procedure and HCPCS lists). Codes are what the component is about, looked up in SNOMED CT.
+CONDITIONS = {   # key: (label, SNOMED CT concepts, NHANES variable, BRFSS variable, CMS variable, what it covers where a name alone does not say)
+    "asthma": ("Asthma", "195967001", "MCQ010", "ASTHMA3", None, ""),
+    "arthritis": ("Arthritis", "3723001", "MCQ160A", None, None, "Asked as arthritis; gout is asked apart (MCQ160N)."),
+    "arthritis-gout-lupus-or-fibromyalgia": ("Arthritis, Gout, Lupus or Fibromyalgia", "3723001 69896004 90560007 200936003 203082005", None, "HAVARTH4", None,
+        "Asked as some form of arthritis, rheumatoid arthritis, gout, lupus or fibromyalgia; the interviewer's list also counts tendonitis, bursitis, carpal tunnel syndrome and others."),
+    "rheumatoid-arthritis-or-osteoarthritis": ("Rheumatoid Arthritis or Osteoarthritis", "69896004 396275006", None, None, "SP_RA_OA", "ICD-9-CM 714 and 715."),
+    "congestive-heart-failure": ("Congestive Heart Failure", "42343007", "MCQ160B", None, None, ""),
+    "heart-failure": ("Heart Failure", "84114007", None, None, "SP_CHF", "Every kind of heart failure in ICD-9-CM 428, congestive or not, with rheumatic and hypertensive heart failure."),
+    "coronary-heart-disease": ("Coronary Heart Disease", "53741008", "MCQ160C", None, None, "Angina is asked apart (MCQ160D)."),
+    "angina-or-coronary-heart-disease": ("Angina or Coronary Heart Disease", "194828000 53741008", None, "CVDCRHD4", None, "One question asks about both."),
+    "ischemic-heart-disease": ("Ischemic Heart Disease", "414545008", None, None, "SP_ISCHMCHT", "Heart attack, angina and other ischemic heart disease (ICD-9-CM 410 to 414), and bypass and stent procedures."),
+    "angina": ("Angina", "194828000", "MCQ160D", None, None, ""),
+    "heart-attack": ("Heart Attack", "22298006", "MCQ160E", "CVDINFR4", None, ""),
+    "stroke": ("Stroke", "230690007", "MCQ160F", "CVDSTRK3", None, "Asked as a stroke; a transient ischemic attack is not named."),
+    "stroke-or-transient-ischemic-attack": ("Stroke or Transient Ischemic Attack", "230690007 266257000", None, None, "SP_STRKETIA", "ICD-9-CM 430, 431, 434, 435, 436 and 997.02."),
+    "emphysema": ("Emphysema", "87433001", "MCQ160G", None, None, ""),
+    "chronic-bronchitis": ("Chronic Bronchitis", "63480004", "MCQ160K", None, None, ""),
+    "copd": ("COPD", "13645005", "MCQ160O", None, None, "Emphysema and chronic bronchitis are asked apart (MCQ160G, MCQ160K)."),
+    "copd-emphysema-or-chronic-bronchitis": ("COPD, Emphysema or Chronic Bronchitis", "13645005 87433001 63480004", None, "CHCCOPD3", None, "One question asks about all three."),
+    "copd-emphysema-chronic-bronchitis-or-bronchiectasis": ("COPD, Emphysema, Chronic Bronchitis or Bronchiectasis", "13645005 87433001 63480004 12295008", None, None, "SP_COPD", "ICD-9-CM 491, 492, 494 and 496."),
+    "liver-condition": ("Liver Condition", "235856003", "MCQ160L", None, None, ""),
+    "thyroid-problem": ("Thyroid Problem", "14304000", "MCQ160M", None, None, ""),
+    "cancer": ("Cancer", "363346000", "MCQ220", None, None, "Asked as cancer or a malignancy of any kind, skin cancer among them."),
+    "cancer-other-than-non-melanoma-skin-cancer": ("Cancer Other Than Non-Melanoma Skin Cancer", ">363346000", None, "CHCOCNC1", None,
+        "Asked as melanoma or any other types of cancer, after a question of its own on skin cancer that is not melanoma (CHCSCNC1)."),
+    "breast-colorectal-prostate-or-lung-cancer": ("Breast, Colorectal, Prostate or Lung Cancer", "254837009 1286877004 399068003 363358000", None, None, "SP_CNCR",
+        "These four only, carcinoma in situ among them; the breast cancer codes are those for women."),
+    "skin-cancer": ("Skin Cancer Other Than Melanoma", ">372130007", None, "CHCSCNC1", None, "Melanoma is asked with the other cancers (CHCOCNC1)."),
+    "depression": ("Depression", "35489007", None, "ADDEPEV3", None, "Asked as a depressive disorder, including depression, major depression, dysthymia or minor depression."),
+    "depression-or-bipolar-disorder": ("Depression or Bipolar Disorder", "35489007 13746004", None, None, "SP_DEPRESSN", "The codes count depressive disorders and, of the bipolar disorders, those whose latest episode was depressed or mixed and the other bipolar disorders (ICD-9-CM 296.5, 296.6, 296.89)."),
+    "kidney-disease": ("Kidney Disease", "90708001", None, "CHCKDNY2", None, "Asked as kidney disease, not including kidney stones, bladder infection or incontinence."),
+    "chronic-kidney-disease": ("Chronic Kidney Disease", "709044004", None, None, "SP_CHRNKIDN", "Chronic kidney disease is CMS's name for it; the codes also count acute kidney failure, tumors of the kidney and hydronephrosis."),
+    "diabetes": ("Diabetes", "73211009", None, "DIABETE4", "SP_DIABETES", "Diabetes only during pregnancy, and pre-diabetes or borderline diabetes, are recorded as No here, because CMS's codes leave them out; a BRFSS record keeps the agency's own answer in Diabetes Status (DIABETE4)."),
+    "alzheimers-disease": ("Alzheimer's Disease or Related Disorder", "26929004 52448006", None, None, "SP_ALZHDMTA", "The codes count Alzheimer's disease, the other dementias and senility."),
+    "osteoporosis": ("Osteoporosis", "64859006", None, None, "SP_OSTEOPRS", ""),
+    "high-blood-pressure": ("High Blood Pressure", "38341003", None, "BPHIGH6", None, ""),
+    "high-cholesterol": ("High Cholesterol", "13644009", None, "TOLDHI3", None, ""),
 }
+PHRASE = {"stroke": "has had a stroke", "stroke-or-transient-ischemic-attack": "has had a stroke or a transient ischemic attack"}
 COND = {}
-for key, (label, sct, nh, br, cm) in CONDITIONS.items():
+for key, (label, sct, nh, br, cm, covers) in CONDITIONS.items():
     where = ", ".join(w for w in ((f"NHANES {nh}" if nh else ""), (f"BRFSS {br}" if br else ""), (f"CMS {cm}" if cm else "")) if w)
-    COND[key] = leaf(f"condition-{key}", f"Condition: {label}", "XdToken",
-                     f"Whether the person has {label.lower()} ({label}, SNOMED CT {sct}), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by {where}.",
-                     links=[("dcterms:subject", SCT + sct, "concept")], enumeration=yesno())
+    # ">" is a concept wider than the component: the component leaves some of it out, so it is not simply about it.
+    links = [("skos:broadMatch" if c.startswith(">") else "dcterms:subject", SCT + c.lstrip(">"), "concept") for c in sct.split()]
+    codes = "SNOMED CT " + ", ".join(c.lstrip(">") for c in sct.split())
+    if covers:   # a component whose name alone does not say what it covers
+        words = PHRASE.get(key) or "has " + label.lower().replace("copd", "COPD").replace("alzheimer", "Alzheimer")
+        says = f"Whether the person {words} ({'part of ' if '>' in sct else ''}{codes}), on the basis the record states in its Condition Indicator Basis. {covers} Carried by {where}."
+    else:
+        says = f"Whether the person has {label.lower()} ({label}, {codes}), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by {where}."
+    COND[key] = leaf(f"condition-{key}", f"Condition: {label}", "XdToken", says,
+                     links=links, enumeration=yesno())
 conditions_members = [basis] + list(COND.values())
 conditions = C("chronic-condition-indicators", "Chronic Condition Indicators",
-               "The chronic conditions a study records for a person, one indicator per condition, with the basis on which the study established them. NHANES and BRFSS carry the ones their questionnaires ask; CMS carries the eleven its chronic conditions flags define; every study that carries an indicator carries the same component.",
+               "The chronic conditions a study records for a person, one indicator per definition, with the basis on which the study established them. Two studies carry the same indicator only where they ask about the same thing: a question or a code list that covers more, or less, is an indicator of its own.",
                conditions_members, exact=NCIT + "C2991")
 
 pregnancy = CDE("LiUWCWluP", "Are you pregnant now?")
@@ -225,8 +256,8 @@ nh_income = leaf("nhanes-annual-household-income", "Annual Household Income (IND
                  enumeration=enum(*[(v, NHANES + "DEMO_J.htm#INDHHIN2") for v in ("$0 to $4,999", "$5,000 to $9,999", "$10,000 to $14,999", "$15,000 to $19,999", "$20,000 to $24,999", "$25,000 to $34,999", "$35,000 to $44,999", "$45,000 to $54,999", "$55,000 to $64,999", "$65,000 to $74,999", "$20,000 and Over", "Under $20,000", "$75,000 to $99,999", "$100,000 and Over")]), source=NH)
 nh_pir = leaf("nhanes-family-income-poverty-ratio", "Ratio of Family Income to Poverty (INDFMPIR)", "XdQuantity", "The ratio of family income to the poverty guideline (INDFMPIR; 5 means 5 or more).", links=[nh("INDFMPIR", "DEMO_J")],
               constraints={"units": U_WEIGHT, "total_digits": 4, "fraction_digits": 2, "min_inclusive": 0, "max_inclusive": 5}, source=NH)
-nh_wtint = leaf("nhanes-interview-weight", "Full Sample 2 Year Interview Weight (WTINT2YR)", "XdQuantity", "The full-sample two-year interview weight (WTINT2YR), for weighted estimates of the interviewed sample.", links=[nh("WTINT2YR", "DEMO_J")], constraints={"units": U_WEIGHT, "total_digits": 12, "fraction_digits": 4, "min_inclusive": 0}, source=NH)
-nh_wtmec = leaf("nhanes-mec-exam-weight", "Full Sample 2 Year MEC Exam Weight (WTMEC2YR)", "XdQuantity", "The full-sample two-year MEC examination weight (WTMEC2YR); zero for participants not examined.", links=[nh("WTMEC2YR", "DEMO_J")], constraints={"units": U_WEIGHT, "total_digits": 12, "fraction_digits": 4, "min_inclusive": 0}, source=NH)
+nh_wtint = leaf("nhanes-interview-weight", "Full Sample 2 Year Interview Weight (WTINT2YR)", "XdQuantity", "The full-sample two-year interview weight (WTINT2YR), for weighted estimates of the interviewed sample.", links=[nh("WTINT2YR", "DEMO_J")], constraints={"units": U_WEIGHT, "total_digits": 18, "fraction_digits": 16, "min_inclusive": 0}, source=NH)
+nh_wtmec = leaf("nhanes-mec-exam-weight", "Full Sample 2 Year MEC Exam Weight (WTMEC2YR)", "XdQuantity", "The full-sample two-year MEC examination weight (WTMEC2YR); zero for participants not examined.", links=[nh("WTMEC2YR", "DEMO_J")], constraints={"units": U_WEIGHT, "total_digits": 18, "fraction_digits": 16, "min_inclusive": 0}, source=NH)
 nh_psu = leaf("nhanes-masked-variance-psu", "Masked Variance Pseudo-PSU (SDMVPSU)", "XdCount", "The masked variance pseudo primary sampling unit (SDMVPSU).", links=[nh("SDMVPSU", "DEMO_J")], constraints={"units": D + "units-items", "min_inclusive": 1, "max_inclusive": 2}, source=NH)
 nh_stra = leaf("nhanes-masked-variance-stratum", "Masked Variance Pseudo-Stratum (SDMVSTRA)", "XdCount", "The masked variance pseudo stratum (SDMVSTRA).", links=[nh("SDMVSTRA", "DEMO_J")], constraints={"units": D + "units-items", "min_inclusive": 100, "max_inclusive": 200}, source=NH)
 nh_design = C("nhanes-survey-design", "NHANES Survey Design", "The survey design fields a weighted estimate needs: the release cycle, interview and examination status, the interview and MEC weights, the pseudo-PSU and pseudo-stratum.",
@@ -339,7 +370,7 @@ br_state = leaf("brfss-state-fips-code", "State FIPS Code (_STATE)", "XdString",
 br_idate = leaf("brfss-interview-date", "Interview Date (IDATE)", "XdTemporal", "The interview date (IDATE).", links=[br("IDATE")], constraints={"allow": ["date"]}, source=BR)
 br_psu = leaf("brfss-primary-sampling-unit", "Primary Sampling Unit (_PSU)", "XdString", "The primary sampling unit (_PSU), equal to the sequence number.", links=[br("_PSU")], constraints={"max_length": 12}, source=BR)
 br_ststr = leaf("brfss-sample-design-stratum", "Sample Design Stratification Variable (_STSTR)", "XdString", "The sample design stratum (_STSTR).", links=[br("_STSTR")], constraints={"max_length": 8}, source=BR)
-br_wt = leaf("brfss-final-weight", "Final Weight: Land-line and Cell-phone Data (_LLCPWT)", "XdQuantity", "The final raked weight for the combined landline and cellphone sample (_LLCPWT).", links=[br("_LLCPWT")], constraints={"units": U_WEIGHT, "total_digits": 12, "fraction_digits": 4, "min_inclusive": 0}, source=BR)
+br_wt = leaf("brfss-final-weight", "Final Weight: Land-line and Cell-phone Data (_LLCPWT)", "XdQuantity", "The final raked weight for the combined landline and cellphone sample (_LLCPWT).", links=[br("_LLCPWT")], constraints={"units": U_WEIGHT, "total_digits": 18, "fraction_digits": 16, "min_inclusive": 0}, source=BR)
 br_design = C("brfss-survey-design", "BRFSS Survey Design", "The survey design fields a weighted estimate needs: the state, interview date, PSU, stratum and final weight.", [br_state, br_idate, br_psu, br_ststr, br_wt], close=NCIT + "C71492", source=BR)
 
 br_sex = leaf("brfss-sex-of-respondent", "Sex of Respondent (SEXVAR)", "XdToken", "The sex of the respondent as BRFSS codes it (SEXVAR). Kept beside the Default administrative gender it is mapped to.", links=[br("SEXVAR")], enumeration=enum(("Male", NCIT + "C20197"), ("Female", NCIT + "C16576")), source=BR)
@@ -371,7 +402,10 @@ br_health = C("brfss-health-status", "BRFSS Health Status and Access", "General 
               [general_health, br_physhlth, br_menthlth, br_checkup, br_exerany], exact=NCIT + "C16669", source=BR)
 
 br_asthnow = leaf("brfss-still-have-asthma", "Still Have Asthma (ASTHNOW)", "XdToken", "Whether the respondent still has asthma (ASTHNOW).", links=[br("ASTHNOW")], enumeration=yesno(), source=BR)
-br_conditions = C("brfss-chronic-conditions", "BRFSS Chronic Conditions", "The chronic health conditions section: the shared chronic condition indicators on a self-report basis, and whether asthma persists.", [conditions, br_asthnow], exact=NCIT + "C2991", source=BR)
+br_diabetes = leaf("brfss-diabetes-status", "Diabetes Status (DIABETE4)", "XdToken", "Whether the respondent was ever told they had diabetes, as BRFSS codes it (DIABETE4): only during pregnancy, and pre-diabetes or borderline, are answers of their own. Kept beside the shared diabetes indicator it is mapped to.",
+                   links=[br("DIABETE4"), ("dcterms:subject", SCT + "73211009", "concept")],
+                   enumeration=enum(("Yes", LOINC + "LA33-6/"), ("Yes, but only during pregnancy", SCT + "11687002"), ("No", LOINC + "LA32-8/"), ("No, pre-diabetes or borderline diabetes", SCT + "714628002")), source=BR)
+br_conditions = C("brfss-chronic-conditions", "BRFSS Chronic Conditions", "The chronic health conditions section: the chronic condition indicators on a self-report basis, the agency's own diabetes coding, and whether asthma persists.", [conditions, br_diabetes, br_asthnow], exact=NCIT + "C2991", source=BR)
 
 br_weight = leaf("brfss-reported-weight-in-pounds", "Reported Weight in Pounds (WEIGHT2)", "XdQuantity", "Self-reported weight without shoes, in pounds as reported (WEIGHT2; the agency's kilogram reports are converted). The FHIR body weight beside it carries the same value in kilograms.", links=[br("WEIGHT2")], constraints={"units": D + "units-mass-us", "total_digits": 4, "fraction_digits": 0, "min_inclusive": 50, "max_inclusive": 999}, source=BR)
 br_height = leaf("brfss-reported-height", "Reported Height in Feet and Inches (HEIGHT3)", "XdString", "Self-reported height as coded (HEIGHT3: feet and inches as FII, or 9xxx for metres and centimetres). The FHIR body height beside it carries the value in centimetres.", links=[br("HEIGHT3")], constraints={"max_length": 4, "str_fmt": "[0-9]{3,4}"}, source=BR)
@@ -554,19 +588,23 @@ def retire_rows():
     return rows
 
 
-# The records revised for the current release, each to the published holder of its slot. 4.3.1: the three demographics
-# clusters compose the NIH CDE answers revised in R-2026-10-27 (a compound NIH concept claims no exact match), and the
-# clusters above them.
+# The published components these records replace, by the ct_id the 4.5.0 models hold. Every other record says what is already
+# published. The clusters above these are copied by the rebuild that loads them (SDCStudio revise_models --records).
 REVISIONS = {
-    "brfss-demographics": "orywhiwtxp7meups9u64b0vp",
-    "brfss-respondent": "ekby0xlvhn8kxkkczk6z3wm4",
-    "brfss-respondent-governed-record": "nmsbjxjd2n2thv3wy1c0gz1i",
-    "cms-beneficiary": "ce5aqr7g21uqtbidjv14i1t0",
-    "cms-beneficiary-demographics": "frvayvpr4jkzykc8ykchaev6",
-    "cms-beneficiary-governed-record": "ovmmbdy2c30qbjopzbdhtuje",
-    "nhanes-demographics": "sbzj7kpa1ew9aj60to9wjegm",
-    "nhanes-participant": "mp7s7y891cu2qsvp2d1sztbb",
-    "nhanes-participant-governed-record": "rpwfemq2mts42x09nn050hi4",
+    "condition-alzheimers-disease": "nto479q2wb1v88xgx5wrabq5",
+    "condition-arthritis": "pz3hm1xw6934t1ypypmljvnw",
+    "condition-cancer": "inuyw1b44xj8oqwcv0xhrqow",
+    "condition-congestive-heart-failure": "o07iiqjgn8g0f7phjrsktkaw",
+    "condition-copd": "wfjyxu8bnw2aggwtnhl805i8",
+    "condition-coronary-heart-disease": "jmo8nz2e7f655nhlf5psynlc",
+    "condition-depression": "kq2x1sgy3wjwp5hbcucw2y5r",
+    "condition-diabetes": "bq1848nkj1vztl5ej911rqqs",
+    "condition-kidney-disease": "fec7opy5hdofd8a97mwcaxjj",
+    "condition-skin-cancer": "ub3s17jv5dwkl2774jxzvjpd",
+    "condition-stroke": "moqy6wwo2lailptfr29d4jgv",
+    "condition-indicator-basis": "t1xexhu8x793xjanwmrm56dq",
+    "chronic-condition-indicators": "a8b6olgnbmby673eslk9oz0v",
+    "brfss-chronic-conditions": "vutu8bgecc0beetscmdvk11c",
 }
 
 

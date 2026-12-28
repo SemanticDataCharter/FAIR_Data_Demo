@@ -33,14 +33,8 @@ class SetupForm(forms.Form):
 
     current_state = forms.ChoiceField(
         label='Current State',
-        choices=[
-            ('draft', 'Draft'),
-            ('active', 'Active'),
-            ('completed', 'Completed'),
-            ('amended', 'Amended'),
-            ('cancelled', 'Cancelled'),
-        ],
-        initial='draft',
+        choices=WizardStepConfig.STATES,
+        initial=WizardStepConfig.INITIAL_STATE,
         help_text='Current lifecycle state of this instance',
         widget=forms.Select(attrs={
             'class': 'form-select',

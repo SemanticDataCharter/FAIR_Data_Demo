@@ -1,0 +1,19 @@
+key: condition-rheumatoid-arthritis-or-osteoarthritis
+label: 'Condition: Rheumatoid Arthritis or Osteoarthritis'
+type: XdToken
+description: Whether the person has rheumatoid arthritis or osteoarthritis (SNOMED CT 69896004, 396275006), on the basis the record states in
+  its Condition Indicator Basis. ICD-9-CM 714 and 715. Carried by CMS SP_RA_OA.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/69896004
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/396275006
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

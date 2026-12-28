@@ -2,7 +2,7 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
-## 4.6.1 (prepared, not released)
+## 4.6.1 (2026-12-28)
 
 There is no 4.6.0 of the demo: its models were published as 4.6.0 and revised as 4.6.1 before a release was made.
 `models-4.6.0.json` and `models-4.6.1.json` record both steps.

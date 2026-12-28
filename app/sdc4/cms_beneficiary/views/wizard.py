@@ -7,6 +7,7 @@ Multi-step wizard for SDC4 data entry with:
 - Step 2: Data Entry - Cluster tree (always shown)
 - Step 3: Review & Attestation (conditional)
 """
+from django.conf import settings
 from django.views import View
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.views.generic import TemplateView, FormView
@@ -251,6 +252,7 @@ class WizardStepView(LoginRequiredMixin, View):
 
         These are submitted as:
         - {ct_id}_ev - Exceptional Value selection
+        - {ct_id}_units - Units
         - {ct_id}_vtb - Valid Time Begin
         - {ct_id}_vte - Valid Time End
         - {ct_id}_tr - Time Recorded
@@ -264,8 +266,8 @@ class WizardStepView(LoginRequiredMixin, View):
             if key.startswith('csrf') or key in ('prev', 'next', 'save_draft'):
                 continue
 
-            # Capture EV fields
-            if key.endswith('_ev'):
+            # Capture EV and units fields
+            if key.endswith(('_ev', '_units')):
                 metadata[key] = value
 
             # Capture temporal metadata fields
@@ -293,16 +295,20 @@ class WizardCompleteView(LoginRequiredMixin, View):
         try:
             # Build XML from wizard data
             instance_id = wizard.get_instance_id()
+            if wizard.has_exceptional_value():
+                # A stated absence is visible in the identifier itself, as bulk import does it
+                instance_id = f"i-ev-{instance_id.removeprefix('i-').removeprefix('ev-')}"
+                wizard.set_instance_id(instance_id)
             xml_content = wizard.build_xml()
 
             # Validate XML against XSD
             dm_ct_id = DMMetadata.CT_ID
-            xsd_path = Path(__file__).parent.parent / 'mediafiles' / 'dmlib' / f'dm-{dm_ct_id}.xsd'
+            xsd_path = Path(settings.MEDIA_ROOT) / 'dmlib' / f'dm-{dm_ct_id}.xsd'
 
             validator = SDCValidator(str(xsd_path))
             result = validator.validate(xml_content)
 
-            validation_status = 'valid'
+            validation_status = 'valid_with_ev' if wizard.has_exceptional_value() else 'valid'
             validation_errors = {}
             auto_corrected_fields = []
 
@@ -312,6 +318,17 @@ class WizardCompleteView(LoginRequiredMixin, View):
                     xml_content,
                     result.errors
                 )
+
+                # Structural errors, and errors no ExceptionalValue can cover (an assertion on a cluster that
+                # requires a member, say), come back with nothing corrected: the record is not stored, as the
+                # API answers 422 for them. The wizard keeps what was entered so it can be fixed.
+                if not auto_corrected_fields:
+                    reasons = '; '.join(
+                        f"{err.get('xpath') or '/'}: {err.get('reason', err)}" for err in result.errors
+                    )
+                    messages.error(request, f"The record was not saved. It has errors that cannot be recovered: {reasons}")
+                    return redirect('cms_beneficiary:wizard-step',
+                                    step=WizardStepConfig.get_visible_steps()[-1])
 
                 # Update instance_id with EV marker
                 if instance_id.startswith('i-') and not instance_id.startswith('i-ev-'):
@@ -358,10 +375,17 @@ class WizardCompleteView(LoginRequiredMixin, View):
                 instance.save(update_fields=['rdf_sync_status'])
 
             # Clear wizard state
+            unrecorded = wizard.unrecorded_entries()
             wizard.clear()
+            if unrecorded:
+                messages.warning(
+                    request,
+                    f"The record does not include what was entered under {' and '.join(unrecorded)}: "
+                    "this application does not write those entries into the record."
+                )
 
             # Success message
-            if validation_status == 'valid_with_ev':
+            if auto_corrected_fields:
                 messages.warning(
                     request,
                     f"Instance created with Exceptional Values applied to: {', '.join(auto_corrected_fields)}"

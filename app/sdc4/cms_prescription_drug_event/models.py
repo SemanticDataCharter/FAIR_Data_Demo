@@ -26,7 +26,7 @@ class CmsPrescriptionDrugEventInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: ivxef4mw9zbocfvguzj3j7rw
+    DM CT_ID: wb5zqa6g9ishu3v9ggoskqf1
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class CmsPrescriptionDrugEventInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'ivxef4mw9zbocfvguzj3j7rw'
+    DM_CT_ID = 'wb5zqa6g9ishu3v9ggoskqf1'
     DM_LABEL = 'CmsPrescriptionDrugEvent'
 
     class Meta:

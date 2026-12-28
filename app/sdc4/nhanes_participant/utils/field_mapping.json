@@ -55,42 +55,42 @@
     "type": "XdString",
     "label": "System Location Name"
   },
-  "o77vwg7rktjazt7tdxhx7juk": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_o77vwg7rktjazt7tdxhx7juk",
-    "ct_id": "o77vwg7rktjazt7tdxhx7juk",
-    "adapter_ctid": "plg03hgzkalsgngm73kl0iwq",
+  "onf0uh541aijlr6j5b2q05l3": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_onf0uh541aijlr6j5b2q05l3",
+    "ct_id": "onf0uh541aijlr6j5b2q05l3",
+    "adapter_ctid": "t7n6qxnjs1eb6mfsoqf3g7vb",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Audit Event Action"
   },
-  "orfh3fk40nv9ofmsosafgp1v": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_orfh3fk40nv9ofmsosafgp1v",
-    "ct_id": "orfh3fk40nv9ofmsosafgp1v",
-    "adapter_ctid": "bjy4us39xsm7lseocnaqp5ib",
+  "ksobwkqrx6rblj6czeahefbp": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_ksobwkqrx6rblj6czeahefbp",
+    "ct_id": "ksobwkqrx6rblj6czeahefbp",
+    "adapter_ctid": "qk3eog4ud3o7ccmpfwm4pes0",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Audit Event Outcome"
   },
-  "x5axon2x8uymw61i9npwjry9": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_x5axon2x8uymw61i9npwjry9",
-    "ct_id": "x5axon2x8uymw61i9npwjry9",
-    "adapter_ctid": "cl3lpghhxas4z0wpbkghudsh",
+  "yncglp51maok8xs5qsppaomb": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_yncglp51maok8xs5qsppaomb",
+    "ct_id": "yncglp51maok8xs5qsppaomb",
+    "adapter_ctid": "nthuf4irq29f7tdda5sgo2gw",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Confidentiality"
   },
-  "z8khthbfgqvxxc6jkp6r9mdl": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_z8khthbfgqvxxc6jkp6r9mdl",
-    "ct_id": "z8khthbfgqvxxc6jkp6r9mdl",
-    "adapter_ctid": "d10u0ffbh9gmqnx60eohw48u",
+  "cf1cwvvronw7zbzjor4mu4fd": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_cf1cwvvronw7zbzjor4mu4fd",
+    "ct_id": "cf1cwvvronw7zbzjor4mu4fd",
+    "adapter_ctid": "d7fuwm47pqafsbvu9gic0ueo",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Provenance Agent Type"
   },
-  "q1dmrnj9tdcoxcvjd0348mpr": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_q1dmrnj9tdcoxcvjd0348mpr",
-    "ct_id": "q1dmrnj9tdcoxcvjd0348mpr",
-    "adapter_ctid": "nzpe8ggsfd8gp3c1yqprwkkn",
+  "xy4wnrskgkbpj03g519g6yqh": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_xy4wnrskgkbpj03g519g6yqh",
+    "ct_id": "xy4wnrskgkbpj03g519g6yqh",
+    "adapter_ctid": "lqm41dtjd4meq0upukexbuew",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Purpose of Use"
@@ -111,82 +111,82 @@
     "type": "XdString",
     "label": "Respondent Sequence Number (SEQN)"
   },
-  "nwzreagoq7rjg5wup9v24l35": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_nwzreagoq7rjg5wup9v24l35",
-    "ct_id": "nwzreagoq7rjg5wup9v24l35",
-    "adapter_ctid": "ccebaz49i2ksgd7oive8sb88",
+  "buvskjzd7akcpe6crtpxhes4": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_buvskjzd7akcpe6crtpxhes4",
+    "ct_id": "buvskjzd7akcpe6crtpxhes4",
+    "adapter_ctid": "lfizm70ahhrlrm3fuv22a038",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Arm Selected (BPAARM)"
   },
-  "hjw41wp8nyn6sjt7k4v2xzre": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_hjw41wp8nyn6sjt7k4v2xzre",
-    "ct_id": "hjw41wp8nyn6sjt7k4v2xzre",
-    "adapter_ctid": "izq0zkt1y9nugkjr67j3zgqj",
+  "i9al1qskfnb6su5n7afgn6vx": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_i9al1qskfnb6su5n7afgn6vx",
+    "ct_id": "i9al1qskfnb6su5n7afgn6vx",
+    "adapter_ctid": "rgadweopgx4ktkbhax783evx",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Coded Cuff Size (BPACSZ)"
   },
-  "cce6d21tlt5bokuwgyw11j29": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_cce6d21tlt5bokuwgyw11j29",
-    "ct_id": "cce6d21tlt5bokuwgyw11j29",
-    "adapter_ctid": "zxdxwbq3qi3ruszctz1x47s1",
+  "eo2sjs5uywvt9v0akm8n2z26": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_eo2sjs5uywvt9v0akm8n2z26",
+    "ct_id": "eo2sjs5uywvt9v0akm8n2z26",
+    "adapter_ctid": "t1d9ly3shkj2p1w7jrxehvsa",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Pulse Regular or Irregular (BPXPULS)"
   },
-  "txjn2bktuo2rpq34sx9jf50c": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_txjn2bktuo2rpq34sx9jf50c",
-    "ct_id": "txjn2bktuo2rpq34sx9jf50c",
-    "adapter_ctid": "z3r34jqi8tw66u65n96mpxti",
+  "jo50bph2rmq6y8yp4kub4as5": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_jo50bph2rmq6y8yp4kub4as5",
+    "ct_id": "jo50bph2rmq6y8yp4kub4as5",
+    "adapter_ctid": "rfek4ud48pxksu7b3yfwvpf8",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Heart Rate"
   },
-  "r493514xykrtgyz8dyyqjcxg": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_r493514xykrtgyz8dyyqjcxg",
-    "ct_id": "r493514xykrtgyz8dyyqjcxg",
+  "drtcg1ijuyab5usxwryg4qm3": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_drtcg1ijuyab5usxwryg4qm3",
+    "ct_id": "drtcg1ijuyab5usxwryg4qm3",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Rate"
   },
-  "kh07o88q1mn7cyjhmki0wdui": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_kh07o88q1mn7cyjhmki0wdui",
-    "ct_id": "kh07o88q1mn7cyjhmki0wdui",
-    "adapter_ctid": "cfwp4msqr9llwb4w0o5zywzh",
+  "egk4zp7hmyr0k6xc0mfdyhkl": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_egk4zp7hmyr0k6xc0mfdyhkl",
+    "ct_id": "egk4zp7hmyr0k6xc0mfdyhkl",
+    "adapter_ctid": "vwtztq15xly7d7rk6yhu3pl0",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Maximum Inflation Level (BPXML1)"
   },
-  "an4r6ds6zhk334liqf3uhses": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_an4r6ds6zhk334liqf3uhses",
-    "ct_id": "an4r6ds6zhk334liqf3uhses",
+  "v2t29yvbcl3devx6kgc5fvfn": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_v2t29yvbcl3devx6kgc5fvfn",
+    "ct_id": "v2t29yvbcl3devx6kgc5fvfn",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Pressure"
   },
-  "e7isr4fnssug5j1v6jvf3rcq": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_e7isr4fnssug5j1v6jvf3rcq",
-    "ct_id": "e7isr4fnssug5j1v6jvf3rcq",
-    "adapter_ctid": "br0y2ymqzh63rhia9k1ozgtt",
+  "vtmlg7z128roob4fri3mccvq": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_vtmlg7z128roob4fri3mccvq",
+    "ct_id": "vtmlg7z128roob4fri3mccvq",
+    "adapter_ctid": "k4mhvr1kg7z2qfamn40siuuy",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Observation Status"
   },
-  "l6c8c63zfuuur6hoy3mbje5e": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_l6c8c63zfuuur6hoy3mbje5e",
-    "ct_id": "l6c8c63zfuuur6hoy3mbje5e",
-    "adapter_ctid": "f23cgikmnzpit20rrdoni9cf",
+  "dq4elb15e4g66gmqauua4cgm": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_dq4elb15e4g66gmqauua4cgm",
+    "ct_id": "dq4elb15e4g66gmqauua4cgm",
+    "adapter_ctid": "y8rf778v0cahfcazsdo2573q",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Diastolic Blood Pressure"
   },
-  "rh1qa9pnic6px4p68wy4n3g0": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_rh1qa9pnic6px4p68wy4n3g0",
-    "ct_id": "rh1qa9pnic6px4p68wy4n3g0",
-    "adapter_ctid": "x3h03jzlhlexxbthz00b7dwo",
+  "fpt3z9us817us78ksr84zz91": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_fpt3z9us817us78ksr84zz91",
+    "ct_id": "fpt3z9us817us78ksr84zz91",
+    "adapter_ctid": "zip2upsky0no7zrz1d528qeo",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Systolic Blood Pressure"
@@ -223,834 +223,930 @@
     "type": "XdString",
     "label": "Code Display Text"
   },
-  "z3dy86uraka0bmuuvfdzf0ev": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_z3dy86uraka0bmuuvfdzf0ev",
-    "ct_id": "z3dy86uraka0bmuuvfdzf0ev",
-    "adapter_ctid": "e1nq3z0aenooyq8tjf6wzxv1",
+  "fhn0txvj7ea1ogrkp31c6mi6": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_fhn0txvj7ea1ogrkp31c6mi6",
+    "ct_id": "fhn0txvj7ea1ogrkp31c6mi6",
+    "adapter_ctid": "xof18is9m80wrsd29s1c3szj",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Are you pregnant now?"
   },
-  "foc9u5tdelz00c8duj4da09q": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_foc9u5tdelz00c8duj4da09q",
-    "ct_id": "foc9u5tdelz00c8duj4da09q",
-    "adapter_ctid": "v420ouj8aldq290pils4fz3f",
+  "swb66s0z5o4wdtzp9dyt3lss": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_swb66s0z5o4wdtzp9dyt3lss",
+    "ct_id": "swb66s0z5o4wdtzp9dyt3lss",
+    "adapter_ctid": "pfdj9tngu6gq82xmayl2u631",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Current Educational Attainment"
   },
-  "epkiv5tjehgc94m17sxyi4g6": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_epkiv5tjehgc94m17sxyi4g6",
-    "ct_id": "epkiv5tjehgc94m17sxyi4g6",
-    "adapter_ctid": "pd4trv8sfipelo4eely15dng",
+  "a3mm93hv6zc05vxxi19r3nvz": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_a3mm93hv6zc05vxxi19r3nvz",
+    "ct_id": "a3mm93hv6zc05vxxi19r3nvz",
+    "adapter_ctid": "ecxjim0x2e29cw39pbg6i2b4",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Marital Status"
   },
-  "lasx9q9q5wgyvtnwtzjth55m": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_lasx9q9q5wgyvtnwtzjth55m",
-    "ct_id": "lasx9q9q5wgyvtnwtzjth55m",
-    "adapter_ctid": "m2twe1c9tc207xlz463pixi6",
+  "atui5jlnlhe66zl6stvma68u": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_atui5jlnlhe66zl6stvma68u",
+    "ct_id": "atui5jlnlhe66zl6stvma68u",
+    "adapter_ctid": "zzrm4yyb8dsgz9n1st9dxl5k",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Race/Ethnicity Self-Identification"
   },
-  "j35e9ihctdprbn07h7p6t81v": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_j35e9ihctdprbn07h7p6t81v",
-    "ct_id": "j35e9ihctdprbn07h7p6t81v",
-    "adapter_ctid": "fuds7ebf4kik7n0lmfc09mhi",
+  "vkljtcznazm03r168icv0vnj": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_vkljtcznazm03r168icv0vnj",
+    "ct_id": "vkljtcznazm03r168icv0vnj",
+    "adapter_ctid": "e587s8h3eif6o7r6w6bmazwa",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Annual Household Income (INDHHIN2)"
   },
-  "env0o044ggo3oabtzzx9ldj7": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_env0o044ggo3oabtzzx9ldj7",
-    "ct_id": "env0o044ggo3oabtzzx9ldj7",
-    "adapter_ctid": "eyqph73l0lmgfp5esypdmavv",
+  "mohjoka69irqkwxt01ybeatq": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_mohjoka69irqkwxt01ybeatq",
+    "ct_id": "mohjoka69irqkwxt01ybeatq",
+    "adapter_ctid": "lvk91ps61nx5m2jxdkenlg5u",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Citizenship Status (DMDCITZN)"
   },
-  "s05ed5djo5r9jhgrbgqk21gl": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_s05ed5djo5r9jhgrbgqk21gl",
-    "ct_id": "s05ed5djo5r9jhgrbgqk21gl",
-    "adapter_ctid": "edr5qcz07jr1wuxgj2afsfpy",
+  "e8e9cjuiuks2fpm5m7t43z54": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_e8e9cjuiuks2fpm5m7t43z54",
+    "ct_id": "e8e9cjuiuks2fpm5m7t43z54",
+    "adapter_ctid": "zdsb7n2omqgwjwwzg9yg5fyf",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Country of Birth (DMDBORN4)"
   },
-  "olnr1coww9up2f7pc1ctph28": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_olnr1coww9up2f7pc1ctph28",
-    "ct_id": "olnr1coww9up2f7pc1ctph28",
-    "adapter_ctid": "fjpaiy0ypgfn7osdtn8bf8hr",
+  "xca6e8fe8ijf9cvvxhbv6yn2": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_xca6e8fe8ijf9cvvxhbv6yn2",
+    "ct_id": "xca6e8fe8ijf9cvvxhbv6yn2",
+    "adapter_ctid": "jp1j41a4zvunfwfb6dsc3b2g",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Education Level - Adults 20+ (DMDEDUC2)"
   },
-  "zb388y0gdititg5ggmdesekj": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_zb388y0gdititg5ggmdesekj",
-    "ct_id": "zb388y0gdititg5ggmdesekj",
-    "adapter_ctid": "m76aperd4bko6erw0bx78ap3",
+  "r2puibebss1kg26x6g31c9hs": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_r2puibebss1kg26x6g31c9hs",
+    "ct_id": "r2puibebss1kg26x6g31c9hs",
+    "adapter_ctid": "ry80n9utzniq989nutvaluyp",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Gender (RIAGENDR)"
   },
-  "p11iqbcgmawvodnrdtjlqrur": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_p11iqbcgmawvodnrdtjlqrur",
-    "ct_id": "p11iqbcgmawvodnrdtjlqrur",
-    "adapter_ctid": "cidmdy0hyicxfxh85zq8uoyz",
+  "l5j5bgtmesg1lkr2q0ebbyeb": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_l5j5bgtmesg1lkr2q0ebbyeb",
+    "ct_id": "l5j5bgtmesg1lkr2q0ebbyeb",
+    "adapter_ctid": "fmwcbp9f92gzi2droygetu9i",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Marital Status (DMDMARTL)"
   },
-  "mmflee84yxbfwpszosy1oqz4": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_mmflee84yxbfwpszosy1oqz4",
-    "ct_id": "mmflee84yxbfwpszosy1oqz4",
-    "adapter_ctid": "zshaau5nxrgfpr7gch46c2cw",
+  "nfl93v64jo06mwyqubrirx4y": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_nfl93v64jo06mwyqubrirx4y",
+    "ct_id": "nfl93v64jo06mwyqubrirx4y",
+    "adapter_ctid": "zxxy3d2jrpqkbdezv7u364yy",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Pregnancy Status at Exam (RIDEXPRG)"
   },
-  "az73ghp07h6sgtebgfb87gm2": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_az73ghp07h6sgtebgfb87gm2",
-    "ct_id": "az73ghp07h6sgtebgfb87gm2",
-    "adapter_ctid": "hzbsxmsfaddgqhml50t2gi47",
+  "xxxxd052i9kpyhdbwzi1nqfb": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_xxxxd052i9kpyhdbwzi1nqfb",
+    "ct_id": "xxxxd052i9kpyhdbwzi1nqfb",
+    "adapter_ctid": "w57gow5b8ghibkaukah8dtxw",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Race/Hispanic Origin with NH Asian (RIDRETH3)"
   },
-  "e57oiwd36dqgjfs25bxakvyy": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_e57oiwd36dqgjfs25bxakvyy",
-    "ct_id": "e57oiwd36dqgjfs25bxakvyy",
-    "adapter_ctid": "bphy8thw915ek8mqadcud1y1",
+  "zzfz87h2h6dsgngg8pmiewk7": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_zzfz87h2h6dsgngg8pmiewk7",
+    "ct_id": "zzfz87h2h6dsgngg8pmiewk7",
+    "adapter_ctid": "t9lldayrpmzzfwxvfetw6zog",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Veteran Status"
   },
-  "z9rwcfn0e4esjq6nx1m50rh1": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_z9rwcfn0e4esjq6nx1m50rh1",
-    "ct_id": "z9rwcfn0e4esjq6nx1m50rh1",
-    "adapter_ctid": "kum1ik4284xvatbn08z6we2p",
+  "wntfb7n5q8d2p2hqaq13zqcn": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_wntfb7n5q8d2p2hqaq13zqcn",
+    "ct_id": "wntfb7n5q8d2p2hqaq13zqcn",
+    "adapter_ctid": "i9ko8ij3lqodrro7ffgqgvwe",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Administrative Gender"
   },
-  "nhj0abes33kf3ku6jypw87ib": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_nhj0abes33kf3ku6jypw87ib",
-    "ct_id": "nhj0abes33kf3ku6jypw87ib",
-    "adapter_ctid": "ewk1m2digml98hsdsv9148xz",
+  "yvnug8v3613r2vpy69ql7xik": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_yvnug8v3613r2vpy69ql7xik",
+    "ct_id": "yvnug8v3613r2vpy69ql7xik",
+    "adapter_ctid": "ywfu6jozt6zh3glr2q4ugur1",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Age"
   },
-  "t6znwhu1i6tg52lv4v3upb10": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_t6znwhu1i6tg52lv4v3upb10",
-    "ct_id": "t6znwhu1i6tg52lv4v3upb10",
+  "zza2x6ezezx5irh3ztfg46ca": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_zza2x6ezezx5irh3ztfg46ca",
+    "ct_id": "zza2x6ezezx5irh3ztfg46ca",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "years or months"
   },
-  "wb5dp7gb6lsohx0wub7n9cbw": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_wb5dp7gb6lsohx0wub7n9cbw",
-    "ct_id": "wb5dp7gb6lsohx0wub7n9cbw",
-    "adapter_ctid": "yggu53l4e3p0ve6jxiyvqwvo",
+  "meu1u2lf7pypz5tqh4ksudni": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_meu1u2lf7pypz5tqh4ksudni",
+    "ct_id": "meu1u2lf7pypz5tqh4ksudni",
+    "adapter_ctid": "e8epadherx4qtsp9r9bk4ehl",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Age in Months at Screening (RIDAGEMN)"
   },
-  "uixgck0xt60055m4bdcxkhyj": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_uixgck0xt60055m4bdcxkhyj",
-    "ct_id": "uixgck0xt60055m4bdcxkhyj",
+  "x0djb32xpblxoragzphn5emk": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_x0djb32xpblxoragzphn5emk",
+    "ct_id": "x0djb32xpblxoragzphn5emk",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Months"
   },
-  "ezssru8s1wrait5sdgzxy7y7": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_ezssru8s1wrait5sdgzxy7y7",
-    "ct_id": "ezssru8s1wrait5sdgzxy7y7",
-    "adapter_ctid": "jn2vxksytyj41pmi1fx4bphj",
+  "o7o9m3qd46jjyqjclwus47pr": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_o7o9m3qd46jjyqjclwus47pr",
+    "ct_id": "o7o9m3qd46jjyqjclwus47pr",
+    "adapter_ctid": "sep2ond60kxt8ldz568ou3pk",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Total Number of People in the Household (DMDHHSIZ)"
   },
-  "c3ycqqk7ns1bvmsc0ricnsbn": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_c3ycqqk7ns1bvmsc0ricnsbn",
-    "ct_id": "c3ycqqk7ns1bvmsc0ricnsbn",
+  "eywzcoohk0viv966bfojhsns": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_eywzcoohk0viv966bfojhsns",
+    "ct_id": "eywzcoohk0viv966bfojhsns",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Items"
   },
-  "jucdtbcxs7cn7a66ryt8t3el": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_jucdtbcxs7cn7a66ryt8t3el",
-    "ct_id": "jucdtbcxs7cn7a66ryt8t3el",
-    "adapter_ctid": "m30blgyzn3ncvcu3zqn28rk7",
+  "wr2i4nk68zqlwkkha4xzfwky": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_wr2i4nk68zqlwkkha4xzfwky",
+    "ct_id": "wr2i4nk68zqlwkkha4xzfwky",
+    "adapter_ctid": "cktf6l9wuincgkb9j97ceuy1",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Ratio of Family Income to Poverty (INDFMPIR)"
   },
-  "warylvhshpbc5eqkt0n9mz30": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_warylvhshpbc5eqkt0n9mz30",
-    "ct_id": "warylvhshpbc5eqkt0n9mz30",
+  "evrn4a9jn2u09tkm1khakvn1": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_evrn4a9jn2u09tkm1khakvn1",
+    "ct_id": "evrn4a9jn2u09tkm1khakvn1",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Sample Weight"
   },
-  "jv6owtgvha1ui1zq8fo7hss3": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_jv6owtgvha1ui1zq8fo7hss3",
-    "ct_id": "jv6owtgvha1ui1zq8fo7hss3",
-    "adapter_ctid": "qhqbq7ev10idy60mnjf2543y",
+  "kq4dhd98fa1jh5g5yzplfjmt": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_kq4dhd98fa1jh5g5yzplfjmt",
+    "ct_id": "kq4dhd98fa1jh5g5yzplfjmt",
+    "adapter_ctid": "lmk5f2btptvsc2vhhchrep5b",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Basophils Number"
   },
-  "ebtwma3vz90nci5or2gtxx0d": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_ebtwma3vz90nci5or2gtxx0d",
-    "ct_id": "ebtwma3vz90nci5or2gtxx0d",
+  "dbjb6hbxy2yspov4wc1gna7d": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_dbjb6hbxy2yspov4wc1gna7d",
+    "ct_id": "dbjb6hbxy2yspov4wc1gna7d",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Thousands per Microlitre"
   },
-  "fvdb0ll3pk87p12179hxrytv": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_fvdb0ll3pk87p12179hxrytv",
-    "ct_id": "fvdb0ll3pk87p12179hxrytv",
-    "adapter_ctid": "dsjayg9v41o5w94ixvkpyxww",
+  "qw8hck8tzs4w25rv3odz55jf": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_qw8hck8tzs4w25rv3odz55jf",
+    "ct_id": "qw8hck8tzs4w25rv3odz55jf",
+    "adapter_ctid": "yz886stnx6bluoplbocgn309",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Basophils Percent"
   },
-  "bvz91uwa2c28sr0k5u85zx04": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_bvz91uwa2c28sr0k5u85zx04",
-    "ct_id": "bvz91uwa2c28sr0k5u85zx04",
+  "bc5cbc6w45uhj5x7tmex5n8o": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_bc5cbc6w45uhj5x7tmex5n8o",
+    "ct_id": "bc5cbc6w45uhj5x7tmex5n8o",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Percentage"
   },
-  "fxbeha44a40v6lysuhv46817": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_fxbeha44a40v6lysuhv46817",
-    "ct_id": "fxbeha44a40v6lysuhv46817",
-    "adapter_ctid": "xbde20wu6gop7g52xc5j36m0",
+  "x6gx23v383a2atm7gtep8078": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_x6gx23v383a2atm7gtep8078",
+    "ct_id": "x6gx23v383a2atm7gtep8078",
+    "adapter_ctid": "p0v13e7f7o6wc8f9sbubuvjt",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Eosinophils Number"
   },
-  "y2hbecck3potysxnja0nlp2a": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_y2hbecck3potysxnja0nlp2a",
-    "ct_id": "y2hbecck3potysxnja0nlp2a",
-    "adapter_ctid": "t1xz1hildjh4wqadata1yg4b",
+  "odivh4ajwadzum8aqe9xo7pe": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_odivh4ajwadzum8aqe9xo7pe",
+    "ct_id": "odivh4ajwadzum8aqe9xo7pe",
+    "adapter_ctid": "qg16j7h35frnhss6yxapxsd8",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Eosinophils Percent"
   },
-  "vvp913j0e1ow3xvlum9o93jg": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_vvp913j0e1ow3xvlum9o93jg",
-    "ct_id": "vvp913j0e1ow3xvlum9o93jg",
-    "adapter_ctid": "a4v8tkyt1q0iax50570cg5w0",
+  "fr8w9wc46qkkxj5lio6mgo0y": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_fr8w9wc46qkkxj5lio6mgo0y",
+    "ct_id": "fr8w9wc46qkkxj5lio6mgo0y",
+    "adapter_ctid": "dumfslp4ik1ebkmn2nuohpgy",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Hematocrit"
   },
-  "is13ds6u4lml2xo2wsplcimn": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_is13ds6u4lml2xo2wsplcimn",
-    "ct_id": "is13ds6u4lml2xo2wsplcimn",
-    "adapter_ctid": "ddgjlk2eyo38417dr48o8ssk",
+  "aqkdbn0pvieirsx1wir0yc9f": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_aqkdbn0pvieirsx1wir0yc9f",
+    "ct_id": "aqkdbn0pvieirsx1wir0yc9f",
+    "adapter_ctid": "i3bkvefvtmwhaiea04fxl34w",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Hemoglobin"
   },
-  "gj5enh9y0km64ww0oa5vk7v3": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_gj5enh9y0km64ww0oa5vk7v3",
-    "ct_id": "gj5enh9y0km64ww0oa5vk7v3",
+  "wwu39xmw1wmc2byz22qoe7dk": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_wwu39xmw1wmc2byz22qoe7dk",
+    "ct_id": "wwu39xmw1wmc2byz22qoe7dk",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Grams per Decilitre"
   },
-  "hhvsz5l18j9sxxzccla2eowg": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_hhvsz5l18j9sxxzccla2eowg",
-    "ct_id": "hhvsz5l18j9sxxzccla2eowg",
-    "adapter_ctid": "gcyty8gfnr5tn8mclf3gq48a",
+  "uts05lbk2gk602sfmwkvp4cn": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_uts05lbk2gk602sfmwkvp4cn",
+    "ct_id": "uts05lbk2gk602sfmwkvp4cn",
+    "adapter_ctid": "pmjtkr61k29urqujgeldalko",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Lymphocyte Number"
   },
-  "cgrdtonuzmgsy69g6inglmj8": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_cgrdtonuzmgsy69g6inglmj8",
-    "ct_id": "cgrdtonuzmgsy69g6inglmj8",
-    "adapter_ctid": "sk8nrh5drldqubu50e0m4dsj",
+  "rhqjzla9r4qsft8ekaleih7b": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_rhqjzla9r4qsft8ekaleih7b",
+    "ct_id": "rhqjzla9r4qsft8ekaleih7b",
+    "adapter_ctid": "tuzhgad1h87otesr3kfgjird",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Lymphocyte Percent"
   },
-  "jfmip2fvao81ztwaph86apiw": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_jfmip2fvao81ztwaph86apiw",
-    "ct_id": "jfmip2fvao81ztwaph86apiw",
-    "adapter_ctid": "ul87f8th57gfc2bsyln1wsuw",
+  "b74ec3xm277u7n8d7dbq4jki": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_b74ec3xm277u7n8d7dbq4jki",
+    "ct_id": "b74ec3xm277u7n8d7dbq4jki",
+    "adapter_ctid": "r59i5tesfdeh7si4qeaxcwiw",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Mean Cell Hemoglobin"
   },
-  "pwew1ssov8df0h199h7r1d0v": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_pwew1ssov8df0h199h7r1d0v",
-    "ct_id": "pwew1ssov8df0h199h7r1d0v",
+  "qebda269wfnalrp53hrkbcvn": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_qebda269wfnalrp53hrkbcvn",
+    "ct_id": "qebda269wfnalrp53hrkbcvn",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Picograms"
   },
-  "aa9sc5ff6aacknhwnnsvsdil": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_aa9sc5ff6aacknhwnnsvsdil",
-    "ct_id": "aa9sc5ff6aacknhwnnsvsdil",
-    "adapter_ctid": "io90kfb65bdmfu9vgw52moza",
+  "v8hmbpq4c9ks2mdoaxfly3k4": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_v8hmbpq4c9ks2mdoaxfly3k4",
+    "ct_id": "v8hmbpq4c9ks2mdoaxfly3k4",
+    "adapter_ctid": "enj4stb04k7aqicctamwemtu",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Mean Cell Hemoglobin Concentration"
   },
-  "gcpfb0uq2uiyq51hjlgn34ou": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_gcpfb0uq2uiyq51hjlgn34ou",
-    "ct_id": "gcpfb0uq2uiyq51hjlgn34ou",
-    "adapter_ctid": "y5csr7qghqti35lavnowc5j4",
+  "cmse5llvddslllljbr25a59w": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_cmse5llvddslllljbr25a59w",
+    "ct_id": "cmse5llvddslllljbr25a59w",
+    "adapter_ctid": "tuel19j2g2bvipje4fcavcxo",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Mean Cell Volume"
   },
-  "u9ijfragaqhnsuqzaajjrz2m": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_u9ijfragaqhnsuqzaajjrz2m",
-    "ct_id": "u9ijfragaqhnsuqzaajjrz2m",
+  "yhb5exgc7rk53zsrwxfpf951": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_yhb5exgc7rk53zsrwxfpf951",
+    "ct_id": "yhb5exgc7rk53zsrwxfpf951",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Femtolitres"
   },
-  "mlyijmjj1pjb8zz2gk0u4puc": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_mlyijmjj1pjb8zz2gk0u4puc",
-    "ct_id": "mlyijmjj1pjb8zz2gk0u4puc",
-    "adapter_ctid": "dbqrl6vqoserlrrsrsu4vuxu",
+  "ekyke7on9ymyza0rrp1h1se7": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_ekyke7on9ymyza0rrp1h1se7",
+    "ct_id": "ekyke7on9ymyza0rrp1h1se7",
+    "adapter_ctid": "ulc81ycxwrcpt3h564c1tgr1",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Mean Platelet Volume"
   },
-  "qhqvf8l5ob8w5622xt4517cz": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_qhqvf8l5ob8w5622xt4517cz",
-    "ct_id": "qhqvf8l5ob8w5622xt4517cz",
-    "adapter_ctid": "qcbd96nnzx103p47y2cyw3xe",
+  "dwrpu1oo9ssv4cp9pff5iea7": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_dwrpu1oo9ssv4cp9pff5iea7",
+    "ct_id": "dwrpu1oo9ssv4cp9pff5iea7",
+    "adapter_ctid": "cnf0jkdo1dtglogax4ymf671",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Monocyte Number"
   },
-  "gedr5mkk7skf6alhcdf54mpi": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_gedr5mkk7skf6alhcdf54mpi",
-    "ct_id": "gedr5mkk7skf6alhcdf54mpi",
-    "adapter_ctid": "g1nlla7e3farfzpbh8vbqhoi",
+  "b9usj6t3iyjsjb9qy4x8otvy": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_b9usj6t3iyjsjb9qy4x8otvy",
+    "ct_id": "b9usj6t3iyjsjb9qy4x8otvy",
+    "adapter_ctid": "uxczin7ftguzjmmxqz0rap6k",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Monocyte Percent"
   },
-  "t2wg1wocog0ive160rugxs3x": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_t2wg1wocog0ive160rugxs3x",
-    "ct_id": "t2wg1wocog0ive160rugxs3x",
-    "adapter_ctid": "xeru8ekcfsrfstr7ol1s8cz3",
+  "k2b486p0zc0jdgkw8clss8x5": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_k2b486p0zc0jdgkw8clss8x5",
+    "ct_id": "k2b486p0zc0jdgkw8clss8x5",
+    "adapter_ctid": "g3dzyb5556z9i5202ce4plgq",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Nucleated Red Blood Cells"
   },
-  "ezm3xazl3vdpmykpasxccal0": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_ezm3xazl3vdpmykpasxccal0",
-    "ct_id": "ezm3xazl3vdpmykpasxccal0",
+  "ug5oxqaxfrjrszsghvizdk1p": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_ug5oxqaxfrjrszsghvizdk1p",
+    "ct_id": "ug5oxqaxfrjrszsghvizdk1p",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Per 100 Cells"
   },
-  "d5i0nplynfqcztzm3tzu6bvl": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_d5i0nplynfqcztzm3tzu6bvl",
-    "ct_id": "d5i0nplynfqcztzm3tzu6bvl",
-    "adapter_ctid": "beq5k4ifwz4tsyva0y0otrpf",
+  "zvnz3evmq1zsphy1tbqnbw1e": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_zvnz3evmq1zsphy1tbqnbw1e",
+    "ct_id": "zvnz3evmq1zsphy1tbqnbw1e",
+    "adapter_ctid": "gd0axypetg7qypmy0tbmgrez",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Platelet Count"
   },
-  "k5bpz0wbna0wo0yht4631cgo": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_k5bpz0wbna0wo0yht4631cgo",
-    "ct_id": "k5bpz0wbna0wo0yht4631cgo",
-    "adapter_ctid": "erz55zf19k8mjkbx4aszmvpk",
+  "z9zgp55l1nan45vfszzxua6g": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_z9zgp55l1nan45vfszzxua6g",
+    "ct_id": "z9zgp55l1nan45vfszzxua6g",
+    "adapter_ctid": "wdsxn5azhbe419q2si50uoh5",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Red Blood Cell Count"
   },
-  "nqxrp9pb7b9rdzn0fh3y2gs4": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_nqxrp9pb7b9rdzn0fh3y2gs4",
-    "ct_id": "nqxrp9pb7b9rdzn0fh3y2gs4",
+  "be8g8lyr88gs8cfcj2gn1kwm": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_be8g8lyr88gs8cfcj2gn1kwm",
+    "ct_id": "be8g8lyr88gs8cfcj2gn1kwm",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Millions per Microlitre"
   },
-  "vm2cpuli8h0l3rl9dtsc51vp": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_vm2cpuli8h0l3rl9dtsc51vp",
-    "ct_id": "vm2cpuli8h0l3rl9dtsc51vp",
-    "adapter_ctid": "cl507wvsoqir2x1p3fncvrkx",
+  "gnrbx5lgxgp1cfcs2k3pussr": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_gnrbx5lgxgp1cfcs2k3pussr",
+    "ct_id": "gnrbx5lgxgp1cfcs2k3pussr",
+    "adapter_ctid": "efc6l3alsgeqfn6eulr8vod4",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Red Cell Distribution Width"
   },
-  "x2kv4o9xae7k1g8vkn0a1qx6": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_x2kv4o9xae7k1g8vkn0a1qx6",
-    "ct_id": "x2kv4o9xae7k1g8vkn0a1qx6",
-    "adapter_ctid": "a2gfkdw0lsij6o2gezz79gzz",
+  "vv21jt530xbk82x0crmxut81": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_vv21jt530xbk82x0crmxut81",
+    "ct_id": "vv21jt530xbk82x0crmxut81",
+    "adapter_ctid": "i8q0uqtcnge6fthuej9kmdrv",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Segmented Neutrophils Number"
   },
-  "yee8sf6h8ppyq9gczt0ibf96": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_yee8sf6h8ppyq9gczt0ibf96",
-    "ct_id": "yee8sf6h8ppyq9gczt0ibf96",
-    "adapter_ctid": "be3arrjgqgaefbeuvhul7e0d",
+  "uf1oe50fwh7rplg54j80s3gj": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_uf1oe50fwh7rplg54j80s3gj",
+    "ct_id": "uf1oe50fwh7rplg54j80s3gj",
+    "adapter_ctid": "ys18o5fikqheedqsctx1f0ny",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Segmented Neutrophils Percent"
   },
-  "veu7ceoc3yp5rfkpn4hk7kmd": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_veu7ceoc3yp5rfkpn4hk7kmd",
-    "ct_id": "veu7ceoc3yp5rfkpn4hk7kmd",
-    "adapter_ctid": "w69bgy29ojjdf5scz16atgvu",
+  "xb2o5j3eglfirlvl9x5ubpop": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_xb2o5j3eglfirlvl9x5ubpop",
+    "ct_id": "xb2o5j3eglfirlvl9x5ubpop",
+    "adapter_ctid": "r3lc7hgfmqm3wi364alnpkmi",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Total Cholesterol"
   },
-  "rpu89r6jz2mhu8yoiuv2j6k5": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_rpu89r6jz2mhu8yoiuv2j6k5",
-    "ct_id": "rpu89r6jz2mhu8yoiuv2j6k5",
+  "xc6hgtdxo34dykxedsxwdkuq": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_xc6hgtdxo34dykxedsxwdkuq",
+    "ct_id": "xc6hgtdxo34dykxedsxwdkuq",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Milligrams per Decilitre"
   },
-  "sv5t41bdwgcemru4vzl085rw": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_sv5t41bdwgcemru4vzl085rw",
-    "ct_id": "sv5t41bdwgcemru4vzl085rw",
-    "adapter_ctid": "mm7u11vbclwbykleo7a7za4b",
+  "asiv1kih4rnf26wtlq3id8q0": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_asiv1kih4rnf26wtlq3id8q0",
+    "ct_id": "asiv1kih4rnf26wtlq3id8q0",
+    "adapter_ctid": "tfear2g8pqko208lmsedyn9h",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Total Cholesterol (SI)"
   },
-  "xpa0i073e6fml5g0sz794dfs": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_xpa0i073e6fml5g0sz794dfs",
-    "ct_id": "xpa0i073e6fml5g0sz794dfs",
+  "o357mjhqowg3f9nz1wziynop": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_o357mjhqowg3f9nz1wziynop",
+    "ct_id": "o357mjhqowg3f9nz1wziynop",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Millimoles per Litre"
   },
-  "u19in3mtvc80ey0btm8jq37j": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_u19in3mtvc80ey0btm8jq37j",
-    "ct_id": "u19in3mtvc80ey0btm8jq37j",
-    "adapter_ctid": "go1qb76a0m4jxxoxbt3vgurz",
+  "u5nqxvh8yzv4gh5bzyuay3j8": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_u5nqxvh8yzv4gh5bzyuay3j8",
+    "ct_id": "u5nqxvh8yzv4gh5bzyuay3j8",
+    "adapter_ctid": "uqvucwbauwk6fthkvzsj0znr",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "White Blood Cell Count"
   },
-  "tuoxjwesx337ee65ujl5h00p": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_tuoxjwesx337ee65ujl5h00p",
-    "ct_id": "tuoxjwesx337ee65ujl5h00p",
-    "adapter_ctid": "wjiv8ap5nap3ojgg3jvn5ows",
+  "non8buft3z9v6r1b9y449buo": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_non8buft3z9v6r1b9y449buo",
+    "ct_id": "non8buft3z9v6r1b9y449buo",
+    "adapter_ctid": "ybcle6zo6zi5qkjufa718oks",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Doctor Ever Said You Were Overweight (MCQ080)"
   },
-  "s79uf84fbo3o4azofr9jefsf": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_s79uf84fbo3o4azofr9jefsf",
-    "ct_id": "s79uf84fbo3o4azofr9jefsf",
-    "adapter_ctid": "zsr9m1ge2q3z7xrj4397i8sm",
+  "jqejkoau515p6sj74hj94qpr": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_jqejkoau515p6sj74hj94qpr",
+    "ct_id": "jqejkoau515p6sj74hj94qpr",
+    "adapter_ctid": "tuzs8d9mc2mc5gax0w6m6qs5",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Still Have Asthma (MCQ035)"
   },
-  "nto479q2wb1v88xgx5wrabq5": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_nto479q2wb1v88xgx5wrabq5",
-    "ct_id": "nto479q2wb1v88xgx5wrabq5",
-    "adapter_ctid": "yly6801zdr7g7ydy3jtqqzj8",
+  "qnb1sg7b1zps3ue3pf59odt2": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_qnb1sg7b1zps3ue3pf59odt2",
+    "ct_id": "qnb1sg7b1zps3ue3pf59odt2",
+    "adapter_ctid": "ye0t9ssbs4vfdeubaqmjzb3v",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Alzheimer"
   },
-  "j6yvuajlufg912b5yh0qlsap": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_j6yvuajlufg912b5yh0qlsap",
-    "ct_id": "j6yvuajlufg912b5yh0qlsap",
-    "adapter_ctid": "vzpx0eq70p35926puaizv30l",
+  "lwn7je31l4rxugq4isqii8xi": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_lwn7je31l4rxugq4isqii8xi",
+    "ct_id": "lwn7je31l4rxugq4isqii8xi",
+    "adapter_ctid": "dte7kthc5lbbvp2f706rtmzq",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Angina"
   },
-  "pz3hm1xw6934t1ypypmljvnw": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_pz3hm1xw6934t1ypypmljvnw",
-    "ct_id": "pz3hm1xw6934t1ypypmljvnw",
-    "adapter_ctid": "m5vsdcvdjubbs06q5gatarcd",
+  "jt2v7omaxkqlyei64ji52bjl": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_jt2v7omaxkqlyei64ji52bjl",
+    "ct_id": "jt2v7omaxkqlyei64ji52bjl",
+    "adapter_ctid": "alcrxn55ed80ym25pdjz0uja",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Angina or Coronary Heart Disease"
+  },
+  "sqjtfj5rwnw03k4a8pq1acgv": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_sqjtfj5rwnw03k4a8pq1acgv",
+    "ct_id": "sqjtfj5rwnw03k4a8pq1acgv",
+    "adapter_ctid": "q2e7s9bkzw34bs0w149hq8lj",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Arthritis"
   },
-  "qbjcujtims84q9neeh8561li": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_qbjcujtims84q9neeh8561li",
-    "ct_id": "qbjcujtims84q9neeh8561li",
-    "adapter_ctid": "n9ceektjn3iad3t2hsp7ug8p",
+  "a7126rgxdkrk0tzn83kqxkej": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_a7126rgxdkrk0tzn83kqxkej",
+    "ct_id": "a7126rgxdkrk0tzn83kqxkej",
+    "adapter_ctid": "ieyav5jl32l5vhxbq6u10k4z",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Arthritis, Gout, Lupus or Fibromyalgia"
+  },
+  "hakj1nd12dt7a2z166sck7m0": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_hakj1nd12dt7a2z166sck7m0",
+    "ct_id": "hakj1nd12dt7a2z166sck7m0",
+    "adapter_ctid": "r7p3wqn5mic4ufs4968klhrg",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Asthma"
   },
-  "inuyw1b44xj8oqwcv0xhrqow": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_inuyw1b44xj8oqwcv0xhrqow",
-    "ct_id": "inuyw1b44xj8oqwcv0xhrqow",
-    "adapter_ctid": "dg9w3kvxr568cv5xjr23e7dt",
+  "e6924jtds3juj82lfb2dbun6": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_e6924jtds3juj82lfb2dbun6",
+    "ct_id": "e6924jtds3juj82lfb2dbun6",
+    "adapter_ctid": "squw9w8307np6khakwm88k8m",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Breast, Colorectal, Prostate or Lung Cancer"
+  },
+  "e74u2zu97qgi1ral829shepp": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_e74u2zu97qgi1ral829shepp",
+    "ct_id": "e74u2zu97qgi1ral829shepp",
+    "adapter_ctid": "ghztu9ne4s620n6pcsd42px8",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Cancer"
   },
-  "vdaoheqhq8e9jrx73r56rx3f": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_vdaoheqhq8e9jrx73r56rx3f",
-    "ct_id": "vdaoheqhq8e9jrx73r56rx3f",
-    "adapter_ctid": "ri7dyssx8nyegnc3qw8lc8mc",
+  "vjgcuviq4gwmyejg40leaj7u": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_vjgcuviq4gwmyejg40leaj7u",
+    "ct_id": "vjgcuviq4gwmyejg40leaj7u",
+    "adapter_ctid": "h257tm6etdvjbx92k7hy3z1o",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Cancer Other Than Non-Melanoma Skin Cancer"
+  },
+  "rp31ahg0x1kmmifhc76rasn6": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_rp31ahg0x1kmmifhc76rasn6",
+    "ct_id": "rp31ahg0x1kmmifhc76rasn6",
+    "adapter_ctid": "emgd0aog0kpge9rbi8a8res2",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Chronic Bronchitis"
   },
-  "o07iiqjgn8g0f7phjrsktkaw": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_o07iiqjgn8g0f7phjrsktkaw",
-    "ct_id": "o07iiqjgn8g0f7phjrsktkaw",
-    "adapter_ctid": "x06kidv0s0lztg6ho21qc4bu",
+  "c8gw725tzk4ihefmd7dxv4hs": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_c8gw725tzk4ihefmd7dxv4hs",
+    "ct_id": "c8gw725tzk4ihefmd7dxv4hs",
+    "adapter_ctid": "t66lvx8kfib9r3mjzaxxw1e2",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Chronic Kidney Disease"
+  },
+  "whzegrwi2h49pwrral83grg1": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_whzegrwi2h49pwrral83grg1",
+    "ct_id": "whzegrwi2h49pwrral83grg1",
+    "adapter_ctid": "oprdcgct8jcleosl5yk2tr9k",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Congestive Heart Failure"
   },
-  "wfjyxu8bnw2aggwtnhl805i8": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_wfjyxu8bnw2aggwtnhl805i8",
-    "ct_id": "wfjyxu8bnw2aggwtnhl805i8",
-    "adapter_ctid": "npv9b7z5qafr0i2mruem6dj6",
+  "evkr1oatsnfmeh1p3rw5fwp4": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_evkr1oatsnfmeh1p3rw5fwp4",
+    "ct_id": "evkr1oatsnfmeh1p3rw5fwp4",
+    "adapter_ctid": "m1x5216a4qfjngekioozomne",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: COPD"
   },
-  "jmo8nz2e7f655nhlf5psynlc": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_jmo8nz2e7f655nhlf5psynlc",
-    "ct_id": "jmo8nz2e7f655nhlf5psynlc",
-    "adapter_ctid": "oeucgdjwwsfls8kc9xke97mt",
+  "vbd4znhwcszdj5iy9jdki0m9": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_vbd4znhwcszdj5iy9jdki0m9",
+    "ct_id": "vbd4znhwcszdj5iy9jdki0m9",
+    "adapter_ctid": "f1pe5y1uexko2lhpeijk8ghj",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: COPD, Emphysema, Chronic Bronchitis or Bronchiectasis"
+  },
+  "vckxe2o602e3jcioh1sba68z": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_vckxe2o602e3jcioh1sba68z",
+    "ct_id": "vckxe2o602e3jcioh1sba68z",
+    "adapter_ctid": "xgiajtkho5abs4j0j8vywyfp",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: COPD, Emphysema or Chronic Bronchitis"
+  },
+  "hrcykzojf24dat9botkeyvrf": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_hrcykzojf24dat9botkeyvrf",
+    "ct_id": "hrcykzojf24dat9botkeyvrf",
+    "adapter_ctid": "zxu2p4sljidc9f3k8hxcim7a",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Coronary Heart Disease"
   },
-  "kq2x1sgy3wjwp5hbcucw2y5r": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_kq2x1sgy3wjwp5hbcucw2y5r",
-    "ct_id": "kq2x1sgy3wjwp5hbcucw2y5r",
-    "adapter_ctid": "gz7b6ffqmq6yc2w456231h73",
+  "l6d386901mctrgr1m207x8lj": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_l6d386901mctrgr1m207x8lj",
+    "ct_id": "l6d386901mctrgr1m207x8lj",
+    "adapter_ctid": "ly6gsv0htvm0snjb05skqyy3",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Depression"
   },
-  "bq1848nkj1vztl5ej911rqqs": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_bq1848nkj1vztl5ej911rqqs",
-    "ct_id": "bq1848nkj1vztl5ej911rqqs",
-    "adapter_ctid": "e87kr7flrdvo7vocprcrojx5",
+  "k2ml9pv4vrzi2aty3809zk4a": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_k2ml9pv4vrzi2aty3809zk4a",
+    "ct_id": "k2ml9pv4vrzi2aty3809zk4a",
+    "adapter_ctid": "b9j3sre7jiy247xkxw1u9u0y",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Depression or Bipolar Disorder"
+  },
+  "hnagitqufjif3d7lge2b3vuf": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_hnagitqufjif3d7lge2b3vuf",
+    "ct_id": "hnagitqufjif3d7lge2b3vuf",
+    "adapter_ctid": "smnimogxheitlpvlus4ton40",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Diabetes"
   },
-  "u70io4uc9cye55b6bgefa01t": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_u70io4uc9cye55b6bgefa01t",
-    "ct_id": "u70io4uc9cye55b6bgefa01t",
-    "adapter_ctid": "ihlff0uf9x9lvawwnvdp2gfw",
+  "bt3fru5teu3z957710en54r9": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_bt3fru5teu3z957710en54r9",
+    "ct_id": "bt3fru5teu3z957710en54r9",
+    "adapter_ctid": "zi4v93b7pm7d03q1mive9ut8",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Emphysema"
   },
-  "o93ekm0cj6z7d8tzu3ekcd0g": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_o93ekm0cj6z7d8tzu3ekcd0g",
-    "ct_id": "o93ekm0cj6z7d8tzu3ekcd0g",
-    "adapter_ctid": "snmndzi01eqhtra6lnhb9f0f",
+  "ila7kaxmpi0s5edpt8pjc9ab": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_ila7kaxmpi0s5edpt8pjc9ab",
+    "ct_id": "ila7kaxmpi0s5edpt8pjc9ab",
+    "adapter_ctid": "qfhaxkjci701oafoeynw9xmm",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Heart Attack"
   },
-  "zqfomrayrkb176ridrwllplg": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_zqfomrayrkb176ridrwllplg",
-    "ct_id": "zqfomrayrkb176ridrwllplg",
-    "adapter_ctid": "g791rsz4vzcuf1x7tsbgc06v",
+  "kjr3iybttqtxfprlfveol110": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_kjr3iybttqtxfprlfveol110",
+    "ct_id": "kjr3iybttqtxfprlfveol110",
+    "adapter_ctid": "hjymsoneb4cqan8jvwazk57l",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Heart Failure"
+  },
+  "xho2mtqqy5rcksx2ieygsyot": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_xho2mtqqy5rcksx2ieygsyot",
+    "ct_id": "xho2mtqqy5rcksx2ieygsyot",
+    "adapter_ctid": "w3hnpoj05r85rz52kdiy0dn7",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: High Blood Pressure"
   },
-  "gb85czzxxb20vxe2idzxcnt1": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_gb85czzxxb20vxe2idzxcnt1",
-    "ct_id": "gb85czzxxb20vxe2idzxcnt1",
-    "adapter_ctid": "zjwof513dnpafavxnrvqto4j",
+  "fgsvqc3kae43j15altr21rgv": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_fgsvqc3kae43j15altr21rgv",
+    "ct_id": "fgsvqc3kae43j15altr21rgv",
+    "adapter_ctid": "cimqqhvi0uquf71ep1jdj7nj",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: High Cholesterol"
   },
-  "t1xexhu8x793xjanwmrm56dq": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_t1xexhu8x793xjanwmrm56dq",
-    "ct_id": "t1xexhu8x793xjanwmrm56dq",
-    "adapter_ctid": "fumxwpunnrcl0nnre47abpmj",
+  "wm8ai78bka9f163785u3pm28": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_wm8ai78bka9f163785u3pm28",
+    "ct_id": "wm8ai78bka9f163785u3pm28",
+    "adapter_ctid": "igj2d1h4ek2dped7bvul7fee",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition Indicator Basis"
   },
-  "fec7opy5hdofd8a97mwcaxjj": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_fec7opy5hdofd8a97mwcaxjj",
-    "ct_id": "fec7opy5hdofd8a97mwcaxjj",
-    "adapter_ctid": "fgwlzjihc2naljhx99xrinui",
+  "efzpkyznq73z8vvqy9y6kb96": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_efzpkyznq73z8vvqy9y6kb96",
+    "ct_id": "efzpkyznq73z8vvqy9y6kb96",
+    "adapter_ctid": "w963dcbrazw8g958zw6fsn3f",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Ischemic Heart Disease"
+  },
+  "mo0dcakk83lfr6blxma1mimy": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_mo0dcakk83lfr6blxma1mimy",
+    "ct_id": "mo0dcakk83lfr6blxma1mimy",
+    "adapter_ctid": "d4bvl7usilx1uznyqb44eq47",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Kidney Disease"
   },
-  "lidib2jgemps6wh9ykln9wuq": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_lidib2jgemps6wh9ykln9wuq",
-    "ct_id": "lidib2jgemps6wh9ykln9wuq",
-    "adapter_ctid": "n67w84clg8rzhuvnoi2mze7v",
+  "i01ibbuo7yot571lmtc5ebui": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_i01ibbuo7yot571lmtc5ebui",
+    "ct_id": "i01ibbuo7yot571lmtc5ebui",
+    "adapter_ctid": "z5fonwoaa20upg37ojn2rt7g",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Liver Condition"
   },
-  "tned4ih6v3471mhs6j7fx5ey": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_tned4ih6v3471mhs6j7fx5ey",
-    "ct_id": "tned4ih6v3471mhs6j7fx5ey",
-    "adapter_ctid": "cim1hcq2kcmv9cqqsuv6emox",
+  "ag3s55kvjoyljqc8acy2u1qs": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_ag3s55kvjoyljqc8acy2u1qs",
+    "ct_id": "ag3s55kvjoyljqc8acy2u1qs",
+    "adapter_ctid": "npaaquauvft4ir0a8533skcl",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Osteoporosis"
   },
-  "ub3s17jv5dwkl2774jxzvjpd": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_ub3s17jv5dwkl2774jxzvjpd",
-    "ct_id": "ub3s17jv5dwkl2774jxzvjpd",
-    "adapter_ctid": "dvllk61meoow2b4ujwnh5adr",
+  "rx1pumr4jf1x4xabyihnuc9i": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_rx1pumr4jf1x4xabyihnuc9i",
+    "ct_id": "rx1pumr4jf1x4xabyihnuc9i",
+    "adapter_ctid": "v2yt682h4zuv7sm2im1pu5li",
     "element_name": "xdtoken-value",
     "type": "XdToken",
-    "label": "Condition: Skin Cancer"
+    "label": "Condition: Rheumatoid Arthritis or Osteoarthritis"
   },
-  "moqy6wwo2lailptfr29d4jgv": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_moqy6wwo2lailptfr29d4jgv",
-    "ct_id": "moqy6wwo2lailptfr29d4jgv",
-    "adapter_ctid": "q4u3ybdt34p2iyb6qgx69yku",
+  "cgx6ghv2zmqcpht0scf1xosm": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_cgx6ghv2zmqcpht0scf1xosm",
+    "ct_id": "cgx6ghv2zmqcpht0scf1xosm",
+    "adapter_ctid": "euftsfo10b5v9fuswt5nuyit",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Skin Cancer Other Than Melanoma"
+  },
+  "y4o5ecn7gd9wnenvxeoag1yj": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_y4o5ecn7gd9wnenvxeoag1yj",
+    "ct_id": "y4o5ecn7gd9wnenvxeoag1yj",
+    "adapter_ctid": "yah4ulxrh84t42ic6m22u09u",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Stroke"
   },
-  "ixjb8fmwbvq7j7yzrs9eene9": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_ixjb8fmwbvq7j7yzrs9eene9",
-    "ct_id": "ixjb8fmwbvq7j7yzrs9eene9",
-    "adapter_ctid": "ea1q3sfyd2tl9qquzcg5lwtv",
+  "ivviutshpddix6g2j1xzlnp8": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_ivviutshpddix6g2j1xzlnp8",
+    "ct_id": "ivviutshpddix6g2j1xzlnp8",
+    "adapter_ctid": "tbj92i9j29igp2pt0zog7tes",
+    "element_name": "xdtoken-value",
+    "type": "XdToken",
+    "label": "Condition: Stroke or Transient Ischemic Attack"
+  },
+  "wfucvzw2gw87uwt84kmb36hw": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_wfucvzw2gw87uwt84kmb36hw",
+    "ct_id": "wfucvzw2gw87uwt84kmb36hw",
+    "adapter_ctid": "gcu0xqi3zzqa9q128v0l8mc4",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Condition: Thyroid Problem"
   },
-  "h749b1r7shn8ncbam46kc3ww": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_h749b1r7shn8ncbam46kc3ww",
-    "ct_id": "h749b1r7shn8ncbam46kc3ww",
-    "adapter_ctid": "urfbtkssy1kim3nfka5y9zd5",
+  "zk8adqrl87z31o1ojfk0n5wz": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_zk8adqrl87z31o1ojfk0n5wz",
+    "ct_id": "zk8adqrl87z31o1ojfk0n5wz",
+    "adapter_ctid": "s0b11xa7dqwtzc8vcdt7wqge",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Dressing Yourself (PFQ061L)"
   },
-  "r1mlexoh99jb17nnd3ul5w04": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_r1mlexoh99jb17nnd3ul5w04",
-    "ct_id": "r1mlexoh99jb17nnd3ul5w04",
-    "adapter_ctid": "v3m6w8pc8wn1dikgfsvfpoy3",
+  "sjyo73kqjxmt3dw4n0egxitt": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_sjyo73kqjxmt3dw4n0egxitt",
+    "ct_id": "sjyo73kqjxmt3dw4n0egxitt",
+    "adapter_ctid": "at7nuwr17lmumxi88zamgi7j",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Getting In and Out of Bed (PFQ061J)"
   },
-  "aoo04rc3jskpwaxl3gz0j5r5": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_aoo04rc3jskpwaxl3gz0j5r5",
-    "ct_id": "aoo04rc3jskpwaxl3gz0j5r5",
-    "adapter_ctid": "e04gz3mhpoaoeirglxzgcpba",
+  "jzupxc0uwz0oai42rvcaus14": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_jzupxc0uwz0oai42rvcaus14",
+    "ct_id": "jzupxc0uwz0oai42rvcaus14",
+    "adapter_ctid": "wr994anetjjpaoal7lbtnoqb",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Lifting or Carrying (PFQ061E)"
   },
-  "oksfm2wamrgvd3srdh2i4n1m": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_oksfm2wamrgvd3srdh2i4n1m",
-    "ct_id": "oksfm2wamrgvd3srdh2i4n1m",
-    "adapter_ctid": "vlmhhkji1btu4ip8dbcjdepb",
+  "n9rfciqwzezn16jrsk8yp4zh": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_n9rfciqwzezn16jrsk8yp4zh",
+    "ct_id": "n9rfciqwzezn16jrsk8yp4zh",
+    "adapter_ctid": "siii9hz33mhej6d8l93d5ner",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Standing for Long Periods (PFQ061M)"
   },
-  "kuw26mutrhtbvks0g426k52r": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_kuw26mutrhtbvks0g426k52r",
-    "ct_id": "kuw26mutrhtbvks0g426k52r",
-    "adapter_ctid": "o8rm6ya845rk0vb83kxfecnh",
+  "v9v85z7pvi0umljb9b0el6j7": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_v9v85z7pvi0umljb9b0el6j7",
+    "ct_id": "v9v85z7pvi0umljb9b0el6j7",
+    "adapter_ctid": "qbhneimak1f4grh8hdr5apb6",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Standing Up from an Armless Chair (PFQ061I)"
   },
-  "e42s717fobl0vp39lsiuegm8": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_e42s717fobl0vp39lsiuegm8",
-    "ct_id": "e42s717fobl0vp39lsiuegm8",
-    "adapter_ctid": "kvnqqepnt4b1ahxlad3u9k5r",
+  "tu31sc2msq2qazc4trz7nfut": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_tu31sc2msq2qazc4trz7nfut",
+    "ct_id": "tu31sc2msq2qazc4trz7nfut",
+    "adapter_ctid": "bnb10h3ujaz4ya4j064uasdg",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Stooping, Crouching or Kneeling (PFQ061D)"
   },
-  "yu4fm4ter9vxnhlanxnrs51o": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_yu4fm4ter9vxnhlanxnrs51o",
-    "ct_id": "yu4fm4ter9vxnhlanxnrs51o",
-    "adapter_ctid": "t7zjlwrn9gzbwrq2535upgxh",
+  "navqzjcqf0pogo4j0n0kcrj3": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_navqzjcqf0pogo4j0n0kcrj3",
+    "ct_id": "navqzjcqf0pogo4j0n0kcrj3",
+    "adapter_ctid": "dng5f0683g7kz4t4mylyn48e",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Walking a Quarter Mile (PFQ061B)"
   },
-  "ex5sfg8jt173kt0147b4stic": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_ex5sfg8jt173kt0147b4stic",
-    "ct_id": "ex5sfg8jt173kt0147b4stic",
-    "adapter_ctid": "ub3btvmp637348oj5f0jambk",
+  "lh10kyl7u5nva9dksbf4r94c": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_lh10kyl7u5nva9dksbf4r94c",
+    "ct_id": "lh10kyl7u5nva9dksbf4r94c",
+    "adapter_ctid": "a9fc6n3eg47cfp1r35ptbt8i",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Walking Between Rooms (PFQ061H)"
   },
-  "ht7kuqooa0txxoz0ox5xgek8": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_ht7kuqooa0txxoz0ox5xgek8",
-    "ct_id": "ht7kuqooa0txxoz0ox5xgek8",
-    "adapter_ctid": "ivepf3nxu6qxaj5orzctchok",
+  "pyknsl5o2i2netiyv9iuhqnp": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_pyknsl5o2i2netiyv9iuhqnp",
+    "ct_id": "pyknsl5o2i2netiyv9iuhqnp",
+    "adapter_ctid": "vohasps8wc9t5lt32jsu3p3d",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Difficulty Walking Up Ten Stairs (PFQ061C)"
   },
-  "l18pe64y8lta65jwarmjvva6": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_l18pe64y8lta65jwarmjvva6",
-    "ct_id": "l18pe64y8lta65jwarmjvva6",
-    "adapter_ctid": "jzo36l1bm7ziy2wkorudixfu",
+  "jkqkvrqdi68j2shmhuhrhshw": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_jkqkvrqdi68j2shmhuhrhshw",
+    "ct_id": "jkqkvrqdi68j2shmhuhrhshw",
+    "adapter_ctid": "wm5pjk6lz5e21z11ve2luibz",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Experience Confusion or Memory Problems (PFQ057)"
   },
-  "ldrgdej7yldiss6dkliwpa94": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_ldrgdej7yldiss6dkliwpa94",
-    "ct_id": "ldrgdej7yldiss6dkliwpa94",
-    "adapter_ctid": "lu1mg68djghr8p6b5l7qpf0r",
+  "wz91ng8qdnnmlc3c1xw83i6r": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_wz91ng8qdnnmlc3c1xw83i6r",
+    "ct_id": "wz91ng8qdnnmlc3c1xw83i6r",
+    "adapter_ctid": "ukb2wvtf6jflq32320o41u0n",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Limitations Keeping You from Working (PFQ049)"
   },
-  "y6ennwxtw90x1mytsueajs4v": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_y6ennwxtw90x1mytsueajs4v",
-    "ct_id": "y6ennwxtw90x1mytsueajs4v",
-    "adapter_ctid": "jae4mzh3gzu335mool35872o",
+  "abn1p169nkujbpej2evihi1n": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_abn1p169nkujbpej2evihi1n",
+    "ct_id": "abn1p169nkujbpej2evihi1n",
+    "adapter_ctid": "ogezzh186l0xtuyz2kuynwwj",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Need Special Equipment to Walk (PFQ054)"
   },
-  "zailozocifa4ml3rre5l9mfk": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_zailozocifa4ml3rre5l9mfk",
-    "ct_id": "zailozocifa4ml3rre5l9mfk",
-    "adapter_ctid": "bemgkvkmuotpm4omoz2iq9g4",
+  "imdqixdp38t3c5jqy9sk8moe": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_imdqixdp38t3c5jqy9sk8moe",
+    "ct_id": "imdqixdp38t3c5jqy9sk8moe",
+    "adapter_ctid": "hdud2qhubfz4wqxe9kxxbbua",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Do You Now Smoke Cigarettes (SMQ040)"
   },
-  "lnyp04zo1wb50yf2v6xs4ftn": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_lnyp04zo1wb50yf2v6xs4ftn",
-    "ct_id": "lnyp04zo1wb50yf2v6xs4ftn",
-    "adapter_ctid": "iuyan1xpmi5zaa94mw128hl4",
+  "usdg1bl4iiven5eiol2xxlt6": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_usdg1bl4iiven5eiol2xxlt6",
+    "ct_id": "usdg1bl4iiven5eiol2xxlt6",
+    "adapter_ctid": "nngyqmar477dxs7l5d3m9br3",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Ever Used an E-cigarette (SMQ900)"
   },
-  "x8rqr0llv2lzgr1so87zl8rd": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_x8rqr0llv2lzgr1so87zl8rd",
-    "ct_id": "x8rqr0llv2lzgr1so87zl8rd",
-    "adapter_ctid": "fz71misyt99ure35u2a2q9j6",
+  "loptbqt33dk3vhvnh9ji05wc": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_loptbqt33dk3vhvnh9ji05wc",
+    "ct_id": "loptbqt33dk3vhvnh9ji05wc",
+    "adapter_ctid": "ec06h2c838ustxcz8gn662j4",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Smoked at Least 100 Cigarettes in Life (SMQ020)"
   },
-  "fwel10t0k8pnxnpvh0sc3fug": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_fwel10t0k8pnxnpvh0sc3fug",
-    "ct_id": "fwel10t0k8pnxnpvh0sc3fug",
-    "adapter_ctid": "wa3g7uqz6otaju4955o92mmz",
+  "ux0ja75r42wwxr0zaa7f821t": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_ux0ja75r42wwxr0zaa7f821t",
+    "ct_id": "ux0ja75r42wwxr0zaa7f821t",
+    "adapter_ctid": "gvomueb79ukl583t6qhl6aed",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Smoking Status"
   },
-  "a864gylon7k1fhg5jhxuljhc": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_a864gylon7k1fhg5jhxuljhc",
-    "ct_id": "a864gylon7k1fhg5jhxuljhc",
-    "adapter_ctid": "v022jklkkn3vjiydus77q6oj",
+  "egunhcuplwluu33eiukh8plv": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_egunhcuplwluu33eiukh8plv",
+    "ct_id": "egunhcuplwluu33eiukh8plv",
+    "adapter_ctid": "n5md9dv81jyul8k967ai5r5m",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Age Started Smoking Cigarettes Regularly (SMD030)"
   },
-  "skxvr3cdab7dmc5y66zr3mr0": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_skxvr3cdab7dmc5y66zr3mr0",
-    "ct_id": "skxvr3cdab7dmc5y66zr3mr0",
+  "g63579zwb7rcis0crgmfmw39": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_g63579zwb7rcis0crgmfmw39",
+    "ct_id": "g63579zwb7rcis0crgmfmw39",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Years"
   },
-  "pmrq553ipp07szt8nvsijgz0": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_pmrq553ipp07szt8nvsijgz0",
-    "ct_id": "pmrq553ipp07szt8nvsijgz0",
-    "adapter_ctid": "h53i2bb4jb58o2skmojm7l7n",
+  "ed83flw22fukx3uo6f4ciisp": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_ed83flw22fukx3uo6f4ciisp",
+    "ct_id": "ed83flw22fukx3uo6f4ciisp",
+    "adapter_ctid": "l0dl4tfgq8znp5qi2bw77if6",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Average Cigarettes per Day, Past 30 Days (SMD650)"
   },
-  "x5usbr8d1n8gd0ojbzbgp6m2": {
-    "placeholder": "__PLACEHOLDER__xdstring-value_x5usbr8d1n8gd0ojbzbgp6m2",
-    "ct_id": "x5usbr8d1n8gd0ojbzbgp6m2",
+  "glgr6oze0q1q3iw1sf4t5l92": {
+    "placeholder": "__PLACEHOLDER__xdstring-value_glgr6oze0q1q3iw1sf4t5l92",
+    "ct_id": "glgr6oze0q1q3iw1sf4t5l92",
     "adapter_ctid": null,
     "element_name": "xdstring-value",
     "type": "XdString",
     "label": "Cigarettes"
   },
-  "v4j9662hs054w9gt471fywg1": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_v4j9662hs054w9gt471fywg1",
-    "ct_id": "v4j9662hs054w9gt471fywg1",
-    "adapter_ctid": "ulmqmdnw7xc0r2trxgv7jvgy",
+  "gdxhxy8oolzvax9o9xg1n1ag": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_gdxhxy8oolzvax9o9xg1n1ag",
+    "ct_id": "gdxhxy8oolzvax9o9xg1n1ag",
+    "adapter_ctid": "i4xnv368bnkj9sx23xnd9t67",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Data Release Cycle (SDDSRVYR)"
   },
-  "l1gg2de8itb9p1spbelfa8xz": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_l1gg2de8itb9p1spbelfa8xz",
-    "ct_id": "l1gg2de8itb9p1spbelfa8xz",
-    "adapter_ctid": "uckkz7a7x9tbsv8i3bgwh4js",
+  "lgz1e3supy9qohgoa3k6naza": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_lgz1e3supy9qohgoa3k6naza",
+    "ct_id": "lgz1e3supy9qohgoa3k6naza",
+    "adapter_ctid": "ic0cn03z69ft4a1puayb6m6a",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Interview/Examination Status (RIDSTATR)"
   },
-  "hlidm9k5ttzdbc3jhwxoj55n": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_hlidm9k5ttzdbc3jhwxoj55n",
-    "ct_id": "hlidm9k5ttzdbc3jhwxoj55n",
-    "adapter_ctid": "pg8uap2628kaoex87elmtd4u",
+  "o5g4gb45r0e1afipmcepdtph": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_o5g4gb45r0e1afipmcepdtph",
+    "ct_id": "o5g4gb45r0e1afipmcepdtph",
+    "adapter_ctid": "rdvra74kj0naq96zlw8yowju",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Masked Variance Pseudo-PSU (SDMVPSU)"
   },
-  "i1cfrjujhvvcaxdvjrpodz6r": {
-    "placeholder": "__PLACEHOLDER__xdcount-value_i1cfrjujhvvcaxdvjrpodz6r",
-    "ct_id": "i1cfrjujhvvcaxdvjrpodz6r",
-    "adapter_ctid": "dy7rn6iq4gi46o24rucndxq9",
+  "cjgbarb10kuinn3m0winu0ma": {
+    "placeholder": "__PLACEHOLDER__xdcount-value_cjgbarb10kuinn3m0winu0ma",
+    "ct_id": "cjgbarb10kuinn3m0winu0ma",
+    "adapter_ctid": "lx08jo3zw5pr7ogfj54dyble",
     "element_name": "xdcount-value",
     "type": "XdCount",
     "label": "Masked Variance Pseudo-Stratum (SDMVSTRA)"
   },
-  "r2ynjdpnfwg505gdwz8qim4x": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_r2ynjdpnfwg505gdwz8qim4x",
-    "ct_id": "r2ynjdpnfwg505gdwz8qim4x",
-    "adapter_ctid": "psdhgr1csjm0gyipyddvjjqu",
+  "l5c0p5nqcd6vnv49j0r6810t": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_l5c0p5nqcd6vnv49j0r6810t",
+    "ct_id": "l5c0p5nqcd6vnv49j0r6810t",
+    "adapter_ctid": "qgl1i6i5sqsg7dema51lhlro",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Full Sample 2 Year Interview Weight (WTINT2YR)"
   },
-  "h5qzx1nhbcdwo1u3d2mcmyj8": {
-    "placeholder": "__PLACEHOLDER__xdquantity-value_h5qzx1nhbcdwo1u3d2mcmyj8",
-    "ct_id": "h5qzx1nhbcdwo1u3d2mcmyj8",
-    "adapter_ctid": "tjny0wd3msl6jr3fkqoxhjwd",
+  "nf69x1pyl8txrjfkm422x1wc": {
+    "placeholder": "__PLACEHOLDER__xdquantity-value_nf69x1pyl8txrjfkm422x1wc",
+    "ct_id": "nf69x1pyl8txrjfkm422x1wc",
+    "adapter_ctid": "wqhl02bo4b3ulohsbwdo17y9",
     "element_name": "xdquantity-value",
     "type": "XdQuantity",
     "label": "Full Sample 2 Year MEC Exam Weight (WTMEC2YR)"
@@ -1151,10 +1247,10 @@
     "type": "XdString",
     "label": "Was Started By Reference"
   },
-  "lt8gq0d1x5bdff7zrs7zz4ew": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_lt8gq0d1x5bdff7zrs7zz4ew",
-    "ct_id": "lt8gq0d1x5bdff7zrs7zz4ew",
-    "adapter_ctid": "v7yflshuhala1dbco5x0c74q",
+  "ekmosaqqds7ibefqlxfms6pr": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_ekmosaqqds7ibefqlxfms6pr",
+    "ct_id": "ekmosaqqds7ibefqlxfms6pr",
+    "adapter_ctid": "yhkbm46ap9ng1tp0e51xv9m6",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "Activity Status"
@@ -1239,10 +1335,10 @@
     "type": "XdString",
     "label": "Software Version"
   },
-  "qnu4571wlhiqe1w451vjqix2": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_qnu4571wlhiqe1w451vjqix2",
-    "ct_id": "qnu4571wlhiqe1w451vjqix2",
-    "adapter_ctid": "n5ro54e4l6jhkac0jtwt852g",
+  "zqe8l1nwljmettzojqus9hut": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_zqe8l1nwljmettzojqus9hut",
+    "ct_id": "zqe8l1nwljmettzojqus9hut",
+    "adapter_ctid": "xakuxqtx17me5mde67t8tr46",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "PROV Agent Type"
@@ -1351,18 +1447,18 @@
     "type": "XdString",
     "label": "Was Revision Of Reference"
   },
-  "quojfccbkk4sp20pdk76vsgn": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_quojfccbkk4sp20pdk76vsgn",
-    "ct_id": "quojfccbkk4sp20pdk76vsgn",
-    "adapter_ctid": "bwt7j2kllehfbatzemb7pi0n",
+  "whr6oh3hvsifyabbwwrsgfk5": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_whr6oh3hvsifyabbwwrsgfk5",
+    "ct_id": "whr6oh3hvsifyabbwwrsgfk5",
+    "adapter_ctid": "i51l6zgixq6nhjr77wetby1z",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "PROV Derivation Type"
   },
-  "nl0mwmfibpkq2gbworew99fb": {
-    "placeholder": "__PLACEHOLDER__xdtoken-value_nl0mwmfibpkq2gbworew99fb",
-    "ct_id": "nl0mwmfibpkq2gbworew99fb",
-    "adapter_ctid": "wszbtps0arzw4i4k7evd3yut",
+  "cu6r2jl5mabr3o3q8pza6omb": {
+    "placeholder": "__PLACEHOLDER__xdtoken-value_cu6r2jl5mabr3o3q8pza6omb",
+    "ct_id": "cu6r2jl5mabr3o3q8pza6omb",
+    "adapter_ctid": "avkngepztii1xfk3mpv4ei2e",
     "element_name": "xdtoken-value",
     "type": "XdToken",
     "label": "PROV Entity Type"

@@ -1,7 +1,7 @@
 # Django Core
-Django==5.2.17  # Security: CVE-2026-5766/6907/35192 + 35193/48587/48588/6873/7666/8404/53877/53878
+Django==5.2.20  # Security: 5.2.20 (2026-12-02): SQL injection in range/in lookups, RasterField file write, truncatechars_html XSS, admin changelist leaks
 psycopg2-binary==2.9.12
-djangorestframework==3.18.0
+djangorestframework==3.18.3  # Security: Accept-header CPU burn, JSONParser attacker-named codec, TokenProxy.delete() revoking nothing (fixed in 3.18.2)
 gunicorn==23.0.0
 
 # Django Extensions
@@ -27,10 +27,10 @@ rdflib==7.6.0
 pyshacl==0.30.0
 
 # XML Processing
-lxml==6.1.0  # Security: CVE-2026-41066 (XXE in default iterparse config)
-sdcvalidator==4.5.0  # XSD 1.1 substitution-group restriction support (>=4.4.0) + ExceptionalValue recovery (>=4.3.0); 4.1.x/4.2.x are structural-only
+lxml==6.1.3  # Security: CVE-2026-41066 (XXE in default iterparse config)
+sdcvalidator==4.7.1  # 4.7.1: a cluster that lacks a member it requires is refused, not recovered. XSD 1.1 substitution-group restriction and ExceptionalValue recovery
 sdcgovernance==4.1.0  # governed execution (DMN decisions + tamper-evident receipts) over the v2 ProvGov/Audit components
 
 # SirixDB client (HTTPS requests)
 httpx==0.28.1
-urllib3==2.7.0  # Security: CVE-2026-44431/44432
+urllib3==2.8.0  # Security: CVE-2026-44431/44432

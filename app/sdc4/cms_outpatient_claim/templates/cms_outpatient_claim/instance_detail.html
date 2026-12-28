@@ -87,7 +87,7 @@
 
             <!-- Validation Details -->
             <div class="col-md-8 mb-4">
-                {% if instance.validation_status == 'valid_with_ev' %}
+                {% if instance.auto_corrected_fields %}
                 <div class="card border-warning mb-3">
                     <div class="card-header bg-warning text-dark">
                         <h6 class="mb-0"><i class="bi bi-exclamation-triangle"></i> Auto-Corrected Fields</h6>

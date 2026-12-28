@@ -59,5 +59,5 @@ def with_label_prefix(prefix: str) -> List[str]:
 
 
 def reifier_iri(component_ct: str, instance_iri: str) -> str:
-    """The reifier of one component in one record, from the instance IRI ``.../i-<id>``."""
-    return f'{REIFIER_BASE}{component_ct}_{instance_iri.rsplit("/i-", 1)[-1]}'
+    """The reifier of one component in one record, from the instance IRI ``.../i-<id>`` (``.../i-ev-<id>`` when it states an absence)."""
+    return f'{REIFIER_BASE}{component_ct}_{instance_iri.rsplit("/i-", 1)[-1].removeprefix("ev-")}'

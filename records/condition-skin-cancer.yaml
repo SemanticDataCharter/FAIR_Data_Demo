@@ -1,12 +1,12 @@
 key: condition-skin-cancer
-label: 'Condition: Skin Cancer'
+label: 'Condition: Skin Cancer Other Than Melanoma'
 type: XdToken
-description: 'Whether the person has skin cancer (Skin Cancer, SNOMED CT 372130007), on the basis the record states in its Condition Indicator
-  Basis: told by a health professional, or found in claims. Carried by BRFSS CHCSCNC1.'
+description: Whether the person has skin cancer other than melanoma (part of SNOMED CT 372130007), on the basis the record states in its Condition
+  Indicator Basis. Melanoma is asked with the other cancers (CHCOCNC1). Carried by BRFSS CHCSCNC1.
 source:
   name: FAIR Data Demo
 links:
-- predicate: dcterms:subject
+- predicate: skos:broadMatch
   iri: http://snomed.info/id/372130007
   basis: concept
 enumeration:
@@ -14,3 +14,4 @@ enumeration:
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: ub3s17jv5dwkl2774jxzvjpd

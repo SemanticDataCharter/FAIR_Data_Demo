@@ -26,7 +26,7 @@ class CmsInpatientClaimInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: hsf1h3w6ltspa1u75zxiyqpk
+    DM CT_ID: yqkg9o23dby293pycivymr1t
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class CmsInpatientClaimInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'hsf1h3w6ltspa1u75zxiyqpk'
+    DM_CT_ID = 'yqkg9o23dby293pycivymr1t'
     DM_LABEL = 'CmsInpatientClaim'
 
     class Meta:

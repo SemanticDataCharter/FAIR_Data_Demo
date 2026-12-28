@@ -76,6 +76,21 @@ Expected context:
                 <div class="col-md-8">
                     <div class="input-group">
                         {{ field }}
+                        {% if component.units %}
+                        {% with key=component.ct_id|add:"_units" %}{% with chosen=form|entered:key %}
+                        {% if component.units.symbols %}
+                        <select name="{{ key }}" class="form-select" aria-label="{{ component.label }} units" style="max-width: 12rem;">
+                            {% if component.units.symbols|length != 1 %}<option value="">-- Units --</option>{% endif %}
+                            {% for symbol in component.units.symbols %}
+                            <option value="{{ symbol }}"{% if symbol == chosen %} selected{% endif %}>{{ symbol }}</option>
+                            {% endfor %}
+                        </select>
+                        {% else %}
+                        <input type="text" name="{{ key }}" value="{{ chosen }}" class="form-control" placeholder="Units"
+                               aria-label="{{ component.label }} units" style="max-width: 12rem;">
+                        {% endif %}
+                        {% endwith %}{% endwith %}
+                        {% endif %}
                         <!-- EV Button -->
                         <button type="button" class="btn btn-outline-warning ev-toggle"
                                 data-bs-toggle="collapse"
@@ -99,20 +114,22 @@ Expected context:
                             <label class="form-label form-label-sm">Exceptional Value</label>
                         </div>
                         <div class="col-md-8">
-                            <select name="{{ component.ct_id }}_ev" class="form-select form-select-sm ev-selector"
-                                    data-field-id="{{ field.id_for_label }}">
+                            {% with key=component.ct_id|add:"_ev" %}{% with chosen=form|entered:key %}
+                            <select name="{{ key }}" class="form-select form-select-sm ev-selector"
+                                    {% if component.type != 'XdBoolean' and component.type != 'XdOrdinal' and component.type != 'XdLink' %}data-field-id="{{ field.id_for_label }}"{% endif %}>
                                 <option value="">-- Select if data unavailable --</option>
-                                <option value="NI">NI - No Information</option>
-                                <option value="MSK">MSK - Masked</option>
-                                <option value="INV">INV - Invalid</option>
-                                <option value="UNK">UNK - Unknown</option>
-                                <option value="NASK">NASK - Not Asked</option>
-                                <option value="ASKR">ASKR - Asked and Refused</option>
-                                <option value="NAV">NAV - Not Available</option>
-                                <option value="NA">NA - Not Applicable</option>
-                                <option value="ASKU">ASKU - Asked but Unknown</option>
-                                <option value="OTH">OTH - Other</option>
+                                <option value="NI"{% if chosen == "NI" %} selected{% endif %}>NI - No Information</option>
+                                <option value="MSK"{% if chosen == "MSK" %} selected{% endif %}>MSK - Masked</option>
+                                <option value="INV"{% if chosen == "INV" %} selected{% endif %}>INV - Invalid</option>
+                                <option value="UNK"{% if chosen == "UNK" %} selected{% endif %}>UNK - Unknown</option>
+                                <option value="NASK"{% if chosen == "NASK" %} selected{% endif %}>NASK - Not Asked</option>
+                                <option value="ASKR"{% if chosen == "ASKR" %} selected{% endif %}>ASKR - Asked and Refused</option>
+                                <option value="NAV"{% if chosen == "NAV" %} selected{% endif %}>NAV - Not Available</option>
+                                <option value="NA"{% if chosen == "NA" %} selected{% endif %}>NA - Not Applicable</option>
+                                <option value="ASKU"{% if chosen == "ASKU" %} selected{% endif %}>ASKU - Asked but Unknown</option>
+                                <option value="OTH"{% if chosen == "OTH" %} selected{% endif %}>OTH - Other</option>
                             </select>
+                            {% endwith %}{% endwith %}
                             <small class="form-text text-muted">
                                 Select an exceptional value code when the actual data cannot be provided
                             </small>
@@ -130,7 +147,7 @@ Expected context:
                         {% if component.allow_vtb %}
                         <div class="col-md-6">
                             <label class="form-label form-label-sm mb-1">Valid Time Begin (VTB)</label>
-                            <input type="datetime-local" name="{{ component.ct_id }}_vtb"
+                            <input type="datetime-local" name="{{ component.ct_id }}_vtb" value="{% with key=component.ct_id|add:"_vtb" %}{{ form|entered:key }}{% endwith %}"
                                    class="form-control form-control-sm">
                             <small class="form-text text-muted">When this value became valid</small>
                         </div>
@@ -138,7 +155,7 @@ Expected context:
                         {% if component.allow_vte %}
                         <div class="col-md-6">
                             <label class="form-label form-label-sm mb-1">Valid Time End (VTE)</label>
-                            <input type="datetime-local" name="{{ component.ct_id }}_vte"
+                            <input type="datetime-local" name="{{ component.ct_id }}_vte" value="{% with key=component.ct_id|add:"_vte" %}{{ form|entered:key }}{% endwith %}"
                                    class="form-control form-control-sm">
                             <small class="form-text text-muted">When this value expires</small>
                         </div>
@@ -166,7 +183,7 @@ Expected context:
                         {% if component.allow_latitude %}
                         <div class="col-md-6">
                             <label class="form-label form-label-sm mb-1">Latitude</label>
-                            <input type="number" step="any" name="{{ component.ct_id }}_latitude"
+                            <input type="number" step="any" name="{{ component.ct_id }}_latitude" value="{% with key=component.ct_id|add:"_latitude" %}{{ form|entered:key }}{% endwith %}"
                                    class="form-control form-control-sm"
                                    min="-90" max="90" placeholder="-90 to 90">
                         </div>
@@ -174,7 +191,7 @@ Expected context:
                         {% if component.allow_longitude %}
                         <div class="col-md-6">
                             <label class="form-label form-label-sm mb-1">Longitude</label>
-                            <input type="number" step="any" name="{{ component.ct_id }}_longitude"
+                            <input type="number" step="any" name="{{ component.ct_id }}_longitude" value="{% with key=component.ct_id|add:"_longitude" %}{{ form|entered:key }}{% endwith %}"
                                    class="form-control form-control-sm"
                                    min="-180" max="180" placeholder="-180 to 180">
                         </div>
@@ -186,7 +203,7 @@ Expected context:
             {% endif %}
         </div>
         {% else %}
-        <p class="text-muted mb-0"><i class="bi bi-exclamation-circle"></i> Field not found: {{ component.ct_id }}</p>
+        <p class="text-muted mb-0"><i class="bi bi-exclamation-circle"></i> This form cannot record {{ component.type }} values. Use bulk import for records that need this one.</p>
         {% endif %}
         {% endwith %}
     </div>

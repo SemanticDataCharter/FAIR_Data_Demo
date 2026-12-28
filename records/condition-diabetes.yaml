@@ -1,8 +1,9 @@
 key: condition-diabetes
 label: 'Condition: Diabetes'
 type: XdToken
-description: 'Whether the person has diabetes (Diabetes, SNOMED CT 73211009), on the basis the record states in its Condition Indicator Basis:
-  told by a health professional, or found in claims. Carried by BRFSS DIABETE4, CMS SP_DIABETES.'
+description: Whether the person has diabetes (SNOMED CT 73211009), on the basis the record states in its Condition Indicator Basis. Diabetes only
+  during pregnancy, and pre-diabetes or borderline diabetes, are recorded as No here, because CMS's codes leave them out; a BRFSS record keeps
+  the agency's own answer in Diabetes Status (DIABETE4). Carried by BRFSS DIABETE4, CMS SP_DIABETES.
 source:
   name: FAIR Data Demo
 links:
@@ -14,3 +15,4 @@ enumeration:
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: bq1848nkj1vztl5ej911rqqs

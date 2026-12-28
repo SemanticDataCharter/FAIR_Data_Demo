@@ -27,6 +27,7 @@ def index(request):
         'rest_framework',
         'django_htmx',
         'widget_tweaks',
+        'api',  # its URLs are under /api/v1/ and take a key: there is no page to open
     ]
 
     # Get data model apps

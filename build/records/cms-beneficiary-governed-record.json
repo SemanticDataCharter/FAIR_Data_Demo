@@ -33,7 +33,7 @@
     }
   ],
   "identity_status": "exact",
-  "supersedes_ct_id": "ovmmbdy2c30qbjopzbdhtuje",
+  "supersedes_ct_id": null,
   "members": [
     "cms-beneficiary",
     "https://axius-sdc.com/library/provgov/prov-activity",

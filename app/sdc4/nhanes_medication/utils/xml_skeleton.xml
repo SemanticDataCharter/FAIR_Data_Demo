@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sdc4:dm-d2gn54secwgfuc02zjecjags
+<sdc4:dm-tndwtr3a7jjpqts8sfelkqac
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:sdc4="https://semanticdatacharter.com/ns/sdc4/"
-  xsi:schemaLocation="https://semanticdatacharter.com/ns/sdc4/ https://semanticdatacharter.com/dmlib/dm-d2gn54secwgfuc02zjecjags.xsd">
+  xsi:schemaLocation="https://semanticdatacharter.com/ns/sdc4/ https://semanticdatacharter.com/dmlib/dm-tndwtr3a7jjpqts8sfelkqac.xsd">
 
-  <dm-label>NHANES Medication 4.5.0</dm-label>
+  <dm-label>NHANES Medication 4.6.0</dm-label>
   <dm-language>en-US</dm-language>
   <dm-encoding>utf-8</dm-encoding>
   <creation_timestamp>_PH_</creation_timestamp>
-  <instance_id>su02a6k3kg7d59j6roogr5gj</instance_id>
+  <instance_id>jaep2unpyby8zxsksg6hl03p</instance_id>
   <instance_version>_PH_</instance_version>
   <source_instance_id>_OPT_PH_</source_instance_id>
   <source_version_id>_OPT_PH_</source_version_id>
   <current-state>_OPT_PH_</current-state>
-  <sdc4:ms-eszoa4tzvdmgz08mbsqpj4n9>
+  <sdc4:ms-cr29n88yonlzgwtdfj9drphx>
     <label>NHANES Medication Governed Record</label>
-  <sdc4:ms-xdi5zn4v7qusx3sxuevhn0pz>
+  <sdc4:ms-aozkd96zk9u4t9z05668k8l1>
     <label>Audit Event</label>
   <sdc4:ms-pi1v5dhhfg01gi0dwi8zi2yh>
     <sdc4:ms-lbz0n3t5ggbamot6ktib1vd0>
@@ -115,8 +115,8 @@
       <xdstring-language>_OPT_PH_</xdstring-language>
     </sdc4:ms-eh0rrl3vu0lppj2gsx75bdz2>
   </sdc4:ms-rd277n68s7p226fy9v6tafp1>
-  <sdc4:ms-plg03hgzkalsgngm73kl0iwq>
-    <sdc4:ms-o77vwg7rktjazt7tdxhx7juk>
+  <sdc4:ms-t7n6qxnjs1eb6mfsoqf3g7vb>
+    <sdc4:ms-onf0uh541aijlr6j5b2q05l3>
       <label>Audit Event Action</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -127,10 +127,10 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-o77vwg7rktjazt7tdxhx7juk>
-  </sdc4:ms-plg03hgzkalsgngm73kl0iwq>
-  <sdc4:ms-bjy4us39xsm7lseocnaqp5ib>
-    <sdc4:ms-orfh3fk40nv9ofmsosafgp1v>
+    </sdc4:ms-onf0uh541aijlr6j5b2q05l3>
+  </sdc4:ms-t7n6qxnjs1eb6mfsoqf3g7vb>
+  <sdc4:ms-qk3eog4ud3o7ccmpfwm4pes0>
+    <sdc4:ms-ksobwkqrx6rblj6czeahefbp>
       <label>Audit Event Outcome</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -141,10 +141,10 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-orfh3fk40nv9ofmsosafgp1v>
-  </sdc4:ms-bjy4us39xsm7lseocnaqp5ib>
-  <sdc4:ms-cl3lpghhxas4z0wpbkghudsh>
-    <sdc4:ms-x5axon2x8uymw61i9npwjry9>
+    </sdc4:ms-ksobwkqrx6rblj6czeahefbp>
+  </sdc4:ms-qk3eog4ud3o7ccmpfwm4pes0>
+  <sdc4:ms-nthuf4irq29f7tdda5sgo2gw>
+    <sdc4:ms-yncglp51maok8xs5qsppaomb>
       <label>Confidentiality</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -155,10 +155,10 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-x5axon2x8uymw61i9npwjry9>
-  </sdc4:ms-cl3lpghhxas4z0wpbkghudsh>
-  <sdc4:ms-d10u0ffbh9gmqnx60eohw48u>
-    <sdc4:ms-z8khthbfgqvxxc6jkp6r9mdl>
+    </sdc4:ms-yncglp51maok8xs5qsppaomb>
+  </sdc4:ms-nthuf4irq29f7tdda5sgo2gw>
+  <sdc4:ms-d7fuwm47pqafsbvu9gic0ueo>
+    <sdc4:ms-cf1cwvvronw7zbzjor4mu4fd>
       <label>Provenance Agent Type</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -169,10 +169,10 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-z8khthbfgqvxxc6jkp6r9mdl>
-  </sdc4:ms-d10u0ffbh9gmqnx60eohw48u>
-  <sdc4:ms-nzpe8ggsfd8gp3c1yqprwkkn>
-    <sdc4:ms-q1dmrnj9tdcoxcvjd0348mpr>
+    </sdc4:ms-cf1cwvvronw7zbzjor4mu4fd>
+  </sdc4:ms-d7fuwm47pqafsbvu9gic0ueo>
+  <sdc4:ms-lqm41dtjd4meq0upukexbuew>
+    <sdc4:ms-xy4wnrskgkbpj03g519g6yqh>
       <label>Purpose of Use</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -183,8 +183,8 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-q1dmrnj9tdcoxcvjd0348mpr>
-  </sdc4:ms-nzpe8ggsfd8gp3c1yqprwkkn>
+    </sdc4:ms-xy4wnrskgkbpj03g519g6yqh>
+  </sdc4:ms-lqm41dtjd4meq0upukexbuew>
   <sdc4:ms-pon6urtn1wwjkwmt8wm48u26>
     <sdc4:ms-xhwniq5a43lg0f3e8yu7bydv>
       <label>Audit Recorded At</label>
@@ -199,8 +199,8 @@
       <xdtemporal-datetime>_PH_</xdtemporal-datetime>
     </sdc4:ms-xhwniq5a43lg0f3e8yu7bydv>
   </sdc4:ms-pon6urtn1wwjkwmt8wm48u26>
-  </sdc4:ms-xdi5zn4v7qusx3sxuevhn0pz>
-  <sdc4:ms-k9n4p9q0o2w7nd7fqsrtq5ti>
+  </sdc4:ms-aozkd96zk9u4t9z05668k8l1>
+  <sdc4:ms-guh0sqgs5u9uot18eycav3jo>
     <label>NHANES Medication</label>
   <sdc4:ms-li9c52artsec4a19r0ydfj93>
     <label>Medication Reason 1</label>
@@ -529,8 +529,8 @@
       <xdstring-language>_OPT_PH_</xdstring-language>
     </sdc4:ms-f0rsytc7qo3amp4fg4mkiv09>
   </sdc4:ms-lflmi31ph2mr6qq0i3uf2pys>
-  <sdc4:ms-zgbkzoyvbm651gjaazmfmmdh>
-    <sdc4:ms-dzwgxkvdg5qjj16cqih8qw45>
+  <sdc4:ms-nfjrdmk3zn89olbz73cx03gi>
+    <sdc4:ms-yuidgw6we053akcxi5aks0io>
       <label>Taken Prescription Medicine, Past Month (RXDUSE)</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -541,10 +541,10 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-dzwgxkvdg5qjj16cqih8qw45>
-  </sdc4:ms-zgbkzoyvbm651gjaazmfmmdh>
-  <sdc4:ms-k70txe6zyjaofmwl14nyxthq>
-    <sdc4:ms-jybwb4302jxgp028dyk2cgmt>
+    </sdc4:ms-yuidgw6we053akcxi5aks0io>
+  </sdc4:ms-nfjrdmk3zn89olbz73cx03gi>
+  <sdc4:ms-tiivna6duuyk3ij6m6pjbnf3>
+    <sdc4:ms-it0ma6skq1mcmgitje0u01nv>
       <label>Number of Days Taken Medicine (RXDDAYS)</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -562,10 +562,10 @@
         <label>Days</label>
         <xdstring-value>_PH_</xdstring-value>
       </xdcount-units>
-    </sdc4:ms-jybwb4302jxgp028dyk2cgmt>
-  </sdc4:ms-k70txe6zyjaofmwl14nyxthq>
-  <sdc4:ms-gx0pq4uvzt1j7luvr8rv0l6c>
-    <sdc4:ms-g0mreugfa2hr91yt7ropuuix>
+    </sdc4:ms-it0ma6skq1mcmgitje0u01nv>
+  </sdc4:ms-tiivna6duuyk3ij6m6pjbnf3>
+  <sdc4:ms-a3wup8era5lcikxjtly8eusk>
+    <sdc4:ms-b1uxmxi0um19mx1ij0u4nnnq>
       <label>Number of Prescription Medicines Taken (RXDCOUNT)</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -583,10 +583,10 @@
         <label>Items</label>
         <xdstring-value>_PH_</xdstring-value>
       </xdcount-units>
-    </sdc4:ms-g0mreugfa2hr91yt7ropuuix>
-  </sdc4:ms-gx0pq4uvzt1j7luvr8rv0l6c>
-  </sdc4:ms-k9n4p9q0o2w7nd7fqsrtq5ti>
-  <sdc4:ms-u6vp5b222b9jcd63wovly6rj>
+    </sdc4:ms-b1uxmxi0um19mx1ij0u4nnnq>
+  </sdc4:ms-a3wup8era5lcikxjtly8eusk>
+  </sdc4:ms-guh0sqgs5u9uot18eycav3jo>
+  <sdc4:ms-obi1l10rrrw70oquyiq2w5xe>
     <label>PROV Activity</label>
   <sdc4:ms-n8aq058xe801gm8kgfste26k>
     <sdc4:ms-urbto5aks1vceh8evrhzziep>
@@ -756,8 +756,8 @@
       <xdstring-language>_OPT_PH_</xdstring-language>
     </sdc4:ms-z6b6bm8vwva4qxaylwunz5im>
   </sdc4:ms-seqbnmn5bohaxs4m5nrty38o>
-  <sdc4:ms-v7yflshuhala1dbco5x0c74q>
-    <sdc4:ms-lt8gq0d1x5bdff7zrs7zz4ew>
+  <sdc4:ms-yhkbm46ap9ng1tp0e51xv9m6>
+    <sdc4:ms-ekmosaqqds7ibefqlxfms6pr>
       <label>Activity Status</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -768,8 +768,8 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-lt8gq0d1x5bdff7zrs7zz4ew>
-  </sdc4:ms-v7yflshuhala1dbco5x0c74q>
+    </sdc4:ms-ekmosaqqds7ibefqlxfms6pr>
+  </sdc4:ms-yhkbm46ap9ng1tp0e51xv9m6>
   <sdc4:ms-nuwgrrztfqo7l2f2ic9x0hje>
     <sdc4:ms-fwffccxv8esthcgff02lf1z3>
       <label>Ended At</label>
@@ -798,8 +798,8 @@
       <xdtemporal-datetime>_PH_</xdtemporal-datetime>
     </sdc4:ms-jzo85vycye8l4vdshgrgpbm1>
   </sdc4:ms-uirmri2oq3bcjc584agou1df>
-  </sdc4:ms-u6vp5b222b9jcd63wovly6rj>
-  <sdc4:ms-s7h1g0a5mndprwfk38ypflwu>
+  </sdc4:ms-obi1l10rrrw70oquyiq2w5xe>
+  <sdc4:ms-vo10c7o9j3d7zwhuebsr6wxt>
     <label>PROV Agent</label>
   <sdc4:ms-peqfvufkk135yhm7cxayn8cj>
     <sdc4:ms-g59d6kmh6yzt1o2ljjbwd1m1>
@@ -913,8 +913,8 @@
       <xdstring-language>_OPT_PH_</xdstring-language>
     </sdc4:ms-tyqb17v2attbuu35cvpd07vy>
   </sdc4:ms-fenvfhjnry0ebnk2cxmdrvle>
-  <sdc4:ms-n5ro54e4l6jhkac0jtwt852g>
-    <sdc4:ms-qnu4571wlhiqe1w451vjqix2>
+  <sdc4:ms-xakuxqtx17me5mde67t8tr46>
+    <sdc4:ms-zqe8l1nwljmettzojqus9hut>
       <label>PROV Agent Type</label>
       <act>_OPT_PH_</act>
       <vtb>_OPT_PH_</vtb>
@@ -925,11 +925,11 @@
       <longitude>_OPT_PH_</longitude>
       <xdtoken-value>_PH_</xdtoken-value>
       <xdtoken-language>_OPT_PH_</xdtoken-language>
-    </sdc4:ms-qnu4571wlhiqe1w451vjqix2>
-  </sdc4:ms-n5ro54e4l6jhkac0jtwt852g>
-  </sdc4:ms-s7h1g0a5mndprwfk38ypflwu>
-  </sdc4:ms-eszoa4tzvdmgz08mbsqpj4n9>
-  <sdc4:ms-kwokild192nq1h41g57hoqda>
+    </sdc4:ms-zqe8l1nwljmettzojqus9hut>
+  </sdc4:ms-xakuxqtx17me5mde67t8tr46>
+  </sdc4:ms-vo10c7o9j3d7zwhuebsr6wxt>
+  </sdc4:ms-cr29n88yonlzgwtdfj9drphx>
+  <sdc4:ms-xsv7c5o5zbrcm0ds8sh9j4o3>
     <label>FAIR Pipeline Audit</label>
     <system-id>
       <label>FAIR Pipeline Identifier</label>
@@ -942,5 +942,5 @@
       <label>FAIR Source File</label>
     </location>
     <timestamp>2024-01-01T00:00:00</timestamp>
-  </sdc4:ms-kwokild192nq1h41g57hoqda>
-</sdc4:dm-d2gn54secwgfuc02zjecjags>
+  </sdc4:ms-xsv7c5o5zbrcm0ds8sh9j4o3>
+</sdc4:dm-tndwtr3a7jjpqts8sfelkqac>

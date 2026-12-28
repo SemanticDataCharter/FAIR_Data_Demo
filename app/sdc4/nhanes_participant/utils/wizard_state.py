@@ -277,6 +277,24 @@ class WizardState:
         )
         return builder.build_from_wizard(instance_id, all_data)
 
+    def has_exceptional_value(self) -> bool:
+        """Whether an Exceptional Value was chosen for any component."""
+        return any(key.endswith('_ev') and value for key, value in self.get_step_data(2).items())
+
+    def unrecorded_entries(self) -> List[str]:
+        """
+        The steps holding entries the record does not carry: the application collects the context (subject, provider,
+        participations) and the review (audit, attestation), and does not yet write either into the record.
+        """
+        from .wizard_config import WizardStepConfig
+        names = WizardStepConfig.get_step_names()
+        typed = {
+            1: any(v for k, v in self.get_step_data(1).items() if not k.endswith(('_type', '_mode'))),
+            3: any(v for k, v in self.get_step_data(3).items()
+                   if k not in ('confirm_submission', 'audit_change_type', 'attestation_view')),
+        }
+        return [names[step] for step, entered in typed.items() if entered and step in names]
+
     # =========================================================================
     # Debugging
     # =========================================================================

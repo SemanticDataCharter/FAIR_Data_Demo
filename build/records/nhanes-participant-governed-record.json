@@ -33,7 +33,7 @@
     }
   ],
   "identity_status": "exact",
-  "supersedes_ct_id": "rpwfemq2mts42x09nn050hi4",
+  "supersedes_ct_id": null,
   "members": [
     "nhanes-participant",
     "https://axius-sdc.com/library/provgov/prov-activity",

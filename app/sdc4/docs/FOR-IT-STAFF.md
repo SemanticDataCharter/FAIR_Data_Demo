@@ -26,7 +26,7 @@ make demo
 ```
 
 That starts the stack, generates the sampled dataset from the source rows and
-loads it. Generation takes about three minutes; loading takes about 107 minutes,
+loads it. Generation takes about three minutes; loading takes about 125 minutes,
 almost all of it validation and the write into both stores. Then open
 `http://localhost:18100/console/`.
 
@@ -123,10 +123,11 @@ marital status, income, insurance and employment; FHIR for blood pressure,
 vital signs, laboratory results, encounters, coverage and medication orders;
 ProvGov for provenance and audit. What the studies share and no library holds
 is authored once in this project: smoking status on the LOINC 72166-2 answer
-list, twenty-one chronic-condition indicators each with a SNOMED CT subject
+list, thirty-three chronic-condition indicators each linked to SNOMED CT
 and a companion basis component ("told by a health professional" or "found in
-claims"), general health, veteran status. Every study that measures one
-composes the same one.
+claims"), general health, veteran status. Studies that ask the same thing
+compose the same component; where the question or the code list differs, each
+has its own.
 
 Measured on the loaded store by the console's first question:
 
@@ -135,31 +136,24 @@ Measured on the loaded store by the console's first question:
 | Administrative Gender | BRFSS, CMS, NHANES | 15,254 |
 | Condition Indicator Basis | BRFSS, CMS, NHANES | 14,897 |
 | Race/Ethnicity Self-Identification | BRFSS, CMS, NHANES | 14,438 |
-| Condition: Stroke | BRFSS, CMS, NHANES | 11,544 |
-| Condition: Cancer | BRFSS, CMS, NHANES | 11,539 |
-| Condition: COPD | BRFSS, CMS, NHANES | 11,532 |
-| Condition: Arthritis | BRFSS, CMS, NHANES | 11,513 |
-| Condition: Coronary Heart Disease | BRFSS, CMS, NHANES | 11,492 |
 | Age | BRFSS, NHANES | 14,254 |
-| Condition: Asthma | BRFSS, NHANES | 13,863 |
+| Condition: Asthma | BRFSS, NHANES | 13,897 |
 | Observation Status | BRFSS, NHANES | 11,420 |
-| Veteran Status | BRFSS, NHANES | 10,925 |
-| Condition: Heart Attack | BRFSS, NHANES | 10,516 |
-| Marital Status | BRFSS, NHANES | 10,495 |
+| Veteran Status | BRFSS, NHANES | 10,949 |
+| Condition: Heart Attack | BRFSS, NHANES | 10,569 |
+| Condition: Stroke | BRFSS, NHANES | 10,569 |
+| Marital Status | BRFSS, NHANES | 10,563 |
 | Smoking Status | BRFSS, NHANES | 10,457 |
-| Condition: Congestive Heart Failure | CMS, NHANES | 6,552 |
-| Condition: Diabetes | BRFSS, CMS | 5,988 |
-| Condition: Depression | BRFSS, CMS | 5,969 |
-| Condition: Kidney Disease | BRFSS, CMS | 5,967 |
-| Are you pregnant now? | BRFSS, NHANES | 1,980 |
+| Condition: Diabetes | BRFSS, CMS | 6,000 |
+| Are you pregnant now? | BRFSS, NHANES | 1,988 |
 
-20 components across more than one study, 8 across all three; 18 more are
+13 components across more than one study, 3 across all three; 18 more are
 shared between one study's own models.
 
 Counted from the records in GraphDB, not from the schemas or the generators:
 the query groups field reifiers by the component in their IRI and counts the
 distinct models and records carrying each. The page prints it. The first visit
-after a load computes it (about two minutes over 33 million triples, with the
+after a load computes it (about 20 seconds over 33 million triples, with the
 conditions question after it); the answers are cached, keyed by the record
 count, until the next load.
 

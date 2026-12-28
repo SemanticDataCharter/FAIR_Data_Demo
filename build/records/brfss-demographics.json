@@ -33,7 +33,7 @@
     }
   ],
   "identity_status": "exact",
-  "supersedes_ct_id": "orywhiwtxp7meups9u64b0vp",
+  "supersedes_ct_id": null,
   "members": [
     "https://axius-sdc.com/library/default/administrative-gender",
     "brfss-sex-of-respondent",

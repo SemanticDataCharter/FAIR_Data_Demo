@@ -23,7 +23,7 @@ import time
 from engine import EV, Quantity
 from shared import ASKR, ASKU, DEMO_SCALE, SAMPLE, code, import_dir, number, qty, read_csv, record, seeded_sample, write_record
 
-TITLE = "BRFSS Respondent 4.5.0"   # the 4.5.0 revision (CHANGELOG 4.5.0)
+TITLE = "BRFSS Respondent 4.6.1"   # the 4.6.1 revision (CHANGELOG 4.6.1)
 AGENCY = "Centers for Disease Control and Prevention"
 SOURCE = "LLCP2022"
 OUTPUT_DIR = import_dir("brfss_respondent")
@@ -69,11 +69,13 @@ SMOKDAY2 = {"1": "Every day", "2": "Some days", "3": "Not at all"}
 SMOKER3 = {"1": "Current smoker - now smokes every day", "2": "Current smoker - now smokes some days", "3": "Former smoker", "4": "Never smoked"}
 ECIGNOW2 = {"1": "Never used e-cigarettes in your entire life", "2": "Use them every day", "3": "Use them some days", "4": "Not at all (right now)"}
 BMI5CAT = {"1": "Underweight", "2": "Normal Weight", "3": "Overweight", "4": "Obese"}
-# Diabetes: yes, and yes only during pregnancy, are Yes; no, and pre-diabetes or borderline, are No.
-DIABETE4 = {"1": "Yes", "2": "Yes", "3": "No", "4": "No"}
-# The condition indicators the 2022 questionnaire asks, in the order of the section, each the shared component.
-CONDITIONS = [("ASTHMA3", "Asthma", YESNO), ("HAVARTH4", "Arthritis", YESNO), ("CVDCRHD4", "Coronary Heart Disease", YESNO), ("CVDINFR4", "Heart Attack", YESNO), ("CVDSTRK3", "Stroke", YESNO),
-              ("CHCCOPD3", "COPD", YESNO), ("CHCOCNC1", "Cancer", YESNO), ("CHCSCNC1", "Skin Cancer", YESNO), ("ADDEPEV3", "Depression", YESNO), ("CHCKDNY2", "Kidney Disease", YESNO), ("DIABETE4", "Diabetes", DIABETE4)]
+# Diabetes: the shared indicator is diabetes outside pregnancy, as CMS's codes define it, so only code 1 is Yes. Told only during
+# pregnancy, and pre-diabetes or borderline, are No there and keep the agency's own answer in Diabetes Status (DIABETE4).
+DIABETE4 = {"1": "Yes", "2": "No", "3": "No", "4": "No"}
+DIABETE4_STATUS = {"1": "Yes", "2": "Yes, but only during pregnancy", "3": "No", "4": "No, pre-diabetes or borderline diabetes"}
+# The condition indicators the 2022 questionnaire asks, in the order of the section, each the component that covers what it asks (build/author.py, CONDITIONS).
+CONDITIONS = [("ASTHMA3", "Asthma", YESNO), ("HAVARTH4", "Arthritis, Gout, Lupus or Fibromyalgia", YESNO), ("CVDCRHD4", "Angina or Coronary Heart Disease", YESNO), ("CVDINFR4", "Heart Attack", YESNO), ("CVDSTRK3", "Stroke", YESNO),
+              ("CHCCOPD3", "COPD, Emphysema or Chronic Bronchitis", YESNO), ("CHCOCNC1", "Cancer Other Than Non-Melanoma Skin Cancer", YESNO), ("CHCSCNC1", "Skin Cancer Other Than Melanoma", YESNO), ("ADDEPEV3", "Depression", YESNO), ("CHCKDNY2", "Kidney Disease", YESNO), ("DIABETE4", "Diabetes", DIABETE4)]
 # BPHIGH6 and TOLDHI3 are not in the 2022 core file (the hypertension and cholesterol module runs in odd years), so High Blood Pressure and High
 # Cholesterol are not carried by this study in this release.
 
@@ -223,6 +225,7 @@ def build_instance(row: dict) -> str:
         HEALTH + "Exercise in Past 30 Days (EXERANY2)": ans("EXERANY2", row["EXERANY2"], YESNO),
         # chronic conditions: the shared indicators on a self-report basis
         COND + "Condition Indicator Basis": "Self-report of a professional diagnosis",
+        "BRFSS Chronic Conditions/Diabetes Status (DIABETE4)": ans("DIABETE4", row["DIABETE4"], DIABETE4_STATUS),
         "BRFSS Chronic Conditions/Still Have Asthma (ASTHNOW)": ans("ASTHNOW", row["ASTHNOW"], YESNO),
         # body measures: the agency's codes and the FHIR vital signs panel
         BODY + "Reported Height in Feet and Inches (HEIGHT3)": br_ev("HEIGHT3", row["HEIGHT3"], ("7777", "9999")) or (row["HEIGHT3"] or None),

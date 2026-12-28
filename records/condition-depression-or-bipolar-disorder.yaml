@@ -1,0 +1,20 @@
+key: condition-depression-or-bipolar-disorder
+label: 'Condition: Depression or Bipolar Disorder'
+type: XdToken
+description: Whether the person has depression or bipolar disorder (SNOMED CT 35489007, 13746004), on the basis the record states in its Condition
+  Indicator Basis. The codes count depressive disorders and, of the bipolar disorders, those whose latest episode was depressed or mixed and the
+  other bipolar disorders (ICD-9-CM 296.5, 296.6, 296.89). Carried by CMS SP_DEPRESSN.
+source:
+  name: FAIR Data Demo
+links:
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/35489007
+  basis: concept
+- predicate: dcterms:subject
+  iri: http://snomed.info/id/13746004
+  basis: concept
+enumeration:
+- value: 'Yes'
+  definition: https://loinc.org/LA33-6/
+- value: 'No'
+  definition: https://loinc.org/LA32-8/

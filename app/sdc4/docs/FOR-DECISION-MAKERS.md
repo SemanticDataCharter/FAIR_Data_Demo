@@ -88,18 +88,18 @@ record. A reviewer who doubts a value can go to the row.
 ### 5. Ask the cross-study question, `/console/question/`
 
 The page asks the store which components records of more than one study
-carry. It answers with a table: 20 components carried by more than
-one study, 8 of them by all three. Smoking status, the
+carry. It answers with a table: 13 components carried by more than
+one study, 3 of them by all three. Smoking status, four
 chronic conditions, gender, race and ethnicity, age, marital status, veteran
 status. Each row opens a record.
 
 The figure to hold onto is the third one: **zero mapping tables consulted.**
-The three studies agree on what a diabetes indicator is because they compose
-the same published component, not three local conventions that somebody
+BRFSS and CMS agree on what a diabetes indicator is because they compose
+the same published component, not two local conventions that somebody
 reconciles later. Scroll down: the second question asks what each study says
 about each condition, and on what basis. A survey records that a doctor said
-so. A claims file records that a claim was paid. Both are answers to the same
-component, and the record says which kind it is, so nobody has to remember
+so. A claims file records that a claim was paid. The record says which kind of
+answer it is, so nobody has to remember
 that a CMS "yes" and a BRFSS "yes" were established differently.
 
 In most estates this question is a project. Here it is a query, and the query

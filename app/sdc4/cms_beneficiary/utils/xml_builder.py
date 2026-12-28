@@ -76,7 +76,7 @@ class XMLBuilder:
     OPTIONAL_ELEMENTS = {
         'act', 'vtb', 'vte', 'tr', 'modified', 'latitude', 'longitude',
         'normal-status', 'magnitude-status', 'accuracy_margin', 'precision_digits',
-        'xdstring-language'
+        'xdstring-language', 'xdtoken-language'
     }
 
     # Container elements that should be removed if they're empty or only have comments/placeholders
@@ -830,387 +830,175 @@ class XMLBuilder:
                         units_value = units_info['symbols'][0]
                     etree.SubElement(units_elem, "xdstring-value").text = str(units_value)
 
+    # The element each component type's value goes in. XdTemporal, XdBoolean and XdOrdinal are handled by name.
+    VALUE_ELEMENTS = {
+        'XdString': 'xdstring-value', 'XdToken': 'xdtoken-value', 'XdCount': 'xdcount-value',
+        'XdQuantity': 'xdquantity-value', 'XdFloat': 'xdfloat-value', 'XdDouble': 'xddouble-value',
+    }
+
+    # The elements every component may begin with, in schema order; 'ev' stands for the Exceptional Value.
+    LEADING_ELEMENTS = ('label', 'act', 'ev', 'vtb', 'vte', 'tr', 'modified', 'latitude', 'longitude')
+
     def build_from_wizard(self, instance_id: str, wizard_data: Dict[str, Any]) -> str:
         """
-        Build XML from wizard step data.
+        Build the record from what was entered in the wizard.
 
-        This method consolidates data from all wizard steps and generates
-        the final XML instance.
+        A component left blank is left out: the published schema makes every component optional, and one that is
+        present must carry a value or an Exceptional Value. What the wizard cannot fill is left out too, so that
+        no sample text or placeholder reaches a stored record.
 
         Args:
             instance_id: The instance ID (e.g., i-{cuid2})
-            wizard_data: Dictionary containing data from all wizard steps:
-                {
-                    'instance_id': str,
-                    'setup': dict,      # Step 0 data
-                    'context': dict,    # Step 1 data (optional)
-                    'data': dict,       # Step 2 data (main data entry)
-                    'review': dict,     # Step 3 data (optional)
-                }
+            wizard_data: The data of each step: 'setup' and 'data' are written. 'context' and 'review' are not yet
+                part of the record (see WizardState.unrecorded_entries).
 
-        Returns:
-            str: The generated XML string
+        Raises:
+            ValueError: what was entered cannot be written as a record.
         """
-        # Extract setup data
-        setup_data = wizard_data.get('setup', {})
-        context_data = wizard_data.get('context', {})
-        data_entry_data = wizard_data.get('data', {})
-        review_data = wizard_data.get('review', {})
-
-        # Build form_data dict combining all relevant data
-        form_data = {}
-        metadata = {}
-
-        # Add data entry fields (Step 2)
-        form_data.update(data_entry_data)
-
-        # Add setup fields (Step 0) - these go into metadata/instance elements
-        instance_version = setup_data.get('instance_version', '1')
-        current_state = setup_data.get('current_state', 'draft')
-
-        # Build the XML using skeleton approach
         if not self._skeleton_xml:
-            logger.warning("Skeleton not available, falling back to programmatic generation")
-            return self._build_from_wizard_fallback(instance_id, wizard_data)
+            raise ValueError('The record template (utils/xml_skeleton.xml) is missing from this application.')
+        root = etree.fromstring(self._skeleton_xml.encode('utf-8'))
+        setup, data = wizard_data.get('setup') or {}, wizard_data.get('data') or {}
 
-        try:
-            # Start with the skeleton XML
-            xml_content = self._skeleton_xml
+        # The published sample carries an ID of its own, and the model's default state, as ordinary text
+        for name, value in (
+            ('creation_timestamp', timezone.now().isoformat()),
+            ('instance_id', instance_id),
+            ('instance_version', setup.get('instance_version') or '1'),
+            ('current-state', setup.get('current_state') or ''),
+        ):
+            element = root.find(name)
+            if element is not None:
+                element.text = str(value)
 
-            # Replace standard metadata placeholders
-            xml_content = self._replace_metadata_placeholders(xml_content, instance_id)
+        for ct_id, meta in self.field_metadata.items():
+            for component in root.findall(f'.//{{{self.SDC4_NS}}}ms-{ct_id}'):
+                self._fill_component(component, ct_id, meta, data)
 
-            # Replace instance version and current state
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}instance_version',
-                str(instance_version)
-            )
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}current-state',
-                str(current_state)
-            )
+        self._remove_unfilled_slots(root)
+        unused = []
+        self._find_placeholder_elements(root, unused)
+        for element in unused:
+            element.getparent().remove(element)
+        self._prune_empty_containers(root)
+        self._remove_comments(root)
 
-            # Handle context data (Step 1) - Subject, Provider, Participations
-            xml_content = self._replace_context_placeholders(xml_content, context_data)
+        left = [e.tag for e in root.iter() if e.text in (self.PLACEHOLDER_PREFIX, self.OPT_PLACEHOLDER_PREFIX)]
+        if left:
+            raise ValueError(f"No value was entered for {', '.join(sorted(set(left)))}.")
+        return etree.tostring(root, pretty_print=True, encoding='UTF-8', xml_declaration=True).decode('utf-8')
 
-            # Handle audit/attestation data (Step 3)
-            xml_content = self._replace_review_placeholders(xml_content, review_data)
+    def _fill_component(self, component, ct_id: str, meta: Dict[str, Any], data: Dict[str, Any]):
+        """Write one component's value, units, Exceptional Value, times and place; remove it if none was given."""
+        kind, label = meta.get('type'), meta.get('label') or ct_id
+        value, ev = data.get(ct_id), data.get(f'{ct_id}_ev')
+        blank = value is None or value == ''
+        constraints = meta.get('constraints') or {}
 
-            # Replace field value placeholders from data entry
-            xml_content = self._replace_field_placeholders(xml_content, form_data, metadata)
-
-            # Process Exceptional Values and prune unused optional elements
-            xml_content = self._process_ev_and_prune(xml_content, form_data, metadata)
-
-            return xml_content
-
-        except Exception as e:
-            logger.error(f"Error building XML from wizard: {e}")
-            raise
-
-    def _replace_context_placeholders(self, xml_content: str, context_data: Dict[str, Any]) -> str:
-        """
-        Replace context-related placeholders (subject, provider, participations).
-
-        Context data maps to SDC4 DMType elements:
-        - subject -> PartyType element
-        - provider -> PartyType element
-        - participations -> Participation elements (list)
-        """
-        # =======================================================================
-        # Subject Party
-        # =======================================================================
-        if context_data.get('subject_name'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}subject_name',
-                self._escape_xml(context_data['subject_name'])
-            )
-        if context_data.get('subject_type'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}subject_type',
-                self._escape_xml(context_data['subject_type'])
-            )
-        if context_data.get('subject_id'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}subject_id',
-                self._escape_xml(context_data['subject_id'])
-            )
-        if context_data.get('subject_id_scheme'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}subject_id_scheme',
-                self._escape_xml(context_data['subject_id_scheme'])
-            )
-        if context_data.get('subject_external_ref'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}subject_external_ref',
-                self._escape_xml(context_data['subject_external_ref'])
-            )
-
-        # =======================================================================
-        # Provider Party
-        # =======================================================================
-        if context_data.get('provider_name'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}provider_name',
-                self._escape_xml(context_data['provider_name'])
-            )
-        if context_data.get('provider_type'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}provider_type',
-                self._escape_xml(context_data['provider_type'])
-            )
-        if context_data.get('provider_id'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}provider_id',
-                self._escape_xml(context_data['provider_id'])
-            )
-        if context_data.get('provider_id_scheme'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}provider_id_scheme',
-                self._escape_xml(context_data['provider_id_scheme'])
-            )
-        if context_data.get('provider_external_ref'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}provider_external_ref',
-                self._escape_xml(context_data['provider_external_ref'])
-            )
-
-        # =======================================================================
-        # Participations (dynamic list)
-        # =======================================================================
-        # Participations are handled dynamically since they're a repeating structure
-        # The form sends them as participation_0_name, participation_0_function, etc.
-        participations = self._extract_participations(context_data)
-        if participations:
-            xml_content = self._insert_participations(xml_content, participations)
-
-        return xml_content
-
-    def _extract_participations(self, context_data: Dict[str, Any]) -> List[Dict[str, Any]]:
-        """
-        Extract participation data from form submission.
-
-        Form data comes as:
-        - participation_0_name, participation_0_function, participation_0_mode, etc.
-        - participation_1_name, participation_1_function, participation_1_mode, etc.
-        """
-        participations = []
-        idx = 0
-
-        while True:
-            prefix = f'participation_{idx}_'
-            name = context_data.get(f'{prefix}name')
-
-            if not name:
-                # Check for alternate naming convention
-                alt_prefix = f'participation_{idx}'
-                name = context_data.get(f'{alt_prefix}_name')
-                if not name:
-                    break
-
-            participation = {
-                'name': name,
-                'function': context_data.get(f'{prefix}function', context_data.get(f'{prefix}role', '')),
-                'mode': context_data.get(f'{prefix}mode', 'face-to-face'),
-                'time': context_data.get(f'{prefix}time', ''),
-                'id': context_data.get(f'{prefix}id', ''),
-            }
-            participations.append(participation)
-            idx += 1
-
-        return participations
-
-    def _insert_participations(self, xml_content: str, participations: List[Dict[str, Any]]) -> str:
-        """
-        Insert participation elements into the XML.
-
-        Participations in SDC4 follow the structure:
-        <Participation>
-            <performer>
-                <label>Participant Name</label>
-            </performer>
-            <function>Role/Function</function>
-            <mode>Mode of participation</mode>
-            <time>Timestamp</time>
-        </Participation>
-        """
-        # Build participation XML elements
-        participation_xml_parts = []
-        for p in participations:
-            parts = [
-                '  <Participation>',
-                '    <performer>',
-                f'      <label>{self._escape_xml(p["name"])}</label>',
-            ]
-
-            # Add external ID if present
-            if p.get('id'):
-                parts.append(f'      <external_ref>')
-                parts.append(f'        <xdlink-value>{self._escape_xml(p["id"])}</xdlink-value>')
-                parts.append(f'      </external_ref>')
-
-            parts.append('    </performer>')
-
-            if p.get('function'):
-                parts.append(f'    <function>{self._escape_xml(p["function"])}</function>')
-
-            if p.get('mode'):
-                parts.append(f'    <mode>{self._escape_xml(p["mode"])}</mode>')
-
-            if p.get('time'):
-                parts.append(f'    <time>{self._escape_xml(str(p["time"]))}</time>')
-
-            parts.append('  </Participation>')
-            participation_xml_parts.append('\n'.join(parts))
-
-        participation_xml = '\n'.join(participation_xml_parts)
-
-        # Find where to insert participations (after provider or subject, before cluster)
-        # Look for the placeholder or insert point
-        if f'{self.PLACEHOLDER_PREFIX}participations' in xml_content:
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}participations',
-                participation_xml
-            )
+        if kind == 'XdLink':
+            pass  # the model fixes the link and its relation: the sample already carries them
+        elif blank and not ev:
+            return self._remove_component(component)
+        elif kind == 'XdBoolean':
+            if blank:
+                raise ValueError(f'{label} needs a value beside its Exceptional Value.')
+            # The model's own words for true and false
+            name = 'true-value' if str(value) in constraints.get('trues', ['true']) else 'false-value'
+            for element in [e for e in component if e.tag in self.BOOLEAN_VALUE_ELEMENTS]:
+                component.remove(element)
+            self._place(component, name, value)
+        elif kind == 'XdOrdinal':
+            if blank:
+                raise ValueError(f'{label} needs a value beside its Exceptional Value.')
+            self._place(component, 'ordinal', constraints['ordinals'][constraints['choices'].index(value)])
+            self._place(component, 'symbol', value)
+        elif kind == 'XdTemporal':
+            for element in [e for e in component if str(e.tag).startswith('xdtemporal-')]:
+                component.remove(element)
+            if not blank:
+                form = constraints.get('temporal_type', 'date')
+                self._place(component, f"xdtemporal-{form.replace('_', '-')}", self._format_temporal_value(value, form))
+        elif kind in self.VALUE_ELEMENTS:
+            name = self.VALUE_ELEMENTS[kind]
+            if not blank:
+                self._place(component, name, value)
+            elif component.find(name) is not None:
+                component.remove(component.find(name))
         else:
-            # Try to find a good insertion point - before the first cluster element
-            # This is a fallback approach
-            cluster_pattern = re.compile(r'(<sdc4:ms-[a-z0-9]+>)')
-            match = cluster_pattern.search(xml_content)
-            if match:
-                insert_pos = match.start()
-                xml_content = xml_content[:insert_pos] + participation_xml + '\n' + xml_content[insert_pos:]
+            return self._remove_component(component)
 
-        return xml_content
+        for units in [e for e in component if str(e.tag).endswith('-units')]:
+            symbols = (meta.get('units') or {}).get('symbols') or []
+            chosen = data.get(f'{ct_id}_units') or (symbols[0] if len(symbols) == 1 else None)
+            if not chosen:
+                raise ValueError(f'{label} needs its units.')
+            self._place(units, 'xdstring-value', chosen)
 
-    def _replace_review_placeholders(self, xml_content: str, review_data: Dict[str, Any]) -> str:
+        if ev:
+            if ev not in self.EV_CODES:
+                raise ValueError(f'{ev} is not an Exceptional Value.')
+            element = etree.Element(f'{{{self.SDC4_NS}}}{ev}')
+            etree.SubElement(element, 'ev-name').text = self.EV_CODES[ev]
+            self._insert_leading(component, element, 'ev')
+        for name in ('vtb', 'vte', 'latitude', 'longitude'):
+            if data.get(f'{ct_id}_{name}') not in (None, ''):
+                self._place(component, name, self._with_seconds(data[f'{ct_id}_{name}']))
+        # The form shows these two as set on save
+        for name, allowed in (('tr', 'allow_tr'), ('modified', 'allow_modified')):
+            if meta.get(allowed):
+                self._place(component, name, timezone.now().isoformat())
+
+    def _place(self, component, name: str, value: Any):
+        """Set a child element's text, adding the element where the schema expects it if the sample lacks it."""
+        element = component.find(name)
+        if element is None:
+            element = etree.Element(name)
+            units = next((e for e in component if str(e.tag).endswith('-units')), None)
+            if name in self.LEADING_ELEMENTS:
+                self._insert_leading(component, element, name)
+            elif units is not None:
+                units.addprevious(element)
+            else:
+                component.append(element)
+        element.text = str(value)
+
+    def _insert_leading(self, component, element, name: str):
+        """Insert one of LEADING_ELEMENTS after those that come before it."""
+        before = self.LEADING_ELEMENTS[:self.LEADING_ELEMENTS.index(name)]
+        index = 0
+        for position, child in enumerate(component, 1):
+            if child.tag in before or ('ev' in before and not callable(child.tag) and child.find('ev-name') is not None):
+                index = position
+        component.insert(index, element)
+
+    @staticmethod
+    def _with_seconds(value: Any) -> str:
+        """A browser's date and time field leaves the seconds out when they are zero; xsd:dateTime needs them."""
+        return re.sub(r'^(\d{4}-\d\d-\d\dT\d\d:\d\d)$', r'\1:00', str(value))
+
+    @staticmethod
+    def _remove_component(component):
+        """Remove a component with its adapter, the wrapper that holds nothing else."""
+        adapter = component.getparent()
+        target = adapter if adapter.find('label') is None and len(adapter) == 1 else component
+        target.getparent().remove(target)
+
+    def _remove_unfilled_slots(self, root):
         """
-        Replace review/audit/attestation placeholders.
+        Remove the optional parts beside the record's data that the wizard has nothing real for.
 
-        SDC4 Audit Structure:
-        - system_id: Identifier of the recording system
-        - time_committed: When the data was committed
-        - change_type: Type of change (creation, amendment, correction, etc.)
-        - description: Optional description of the commit
-        - committer: Party who committed the data
-
-        SDC4 Attestation Structure:
-        - attested_view: What view was attested (full, partial, amended)
-        - proof: Digital signature or proof
-        - reason: Reason for attestation
-        - is_pending: Whether attestation is pending
-        - attester: Party who attested
+        The published sample shows each participation and audit with example times, an attestation as given, and
+        placeholders where a value belongs. None of that is a statement about this record.
         """
-        # =======================================================================
-        # Audit fields
-        # =======================================================================
-        if review_data.get('audit_system'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_system',
-                self._escape_xml(review_data['audit_system'])
-            )
-
-        if review_data.get('audit_change_type'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_change_type',
-                self._escape_xml(review_data['audit_change_type'])
-            )
-
-        if review_data.get('audit_location'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_location',
-                self._escape_xml(review_data['audit_location'])
-            )
-
-        if review_data.get('audit_committer'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_committer',
-                self._escape_xml(review_data['audit_committer'])
-            )
-
-        if review_data.get('audit_description'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_description',
-                self._escape_xml(review_data['audit_description'])
-            )
-
-        # Handle time_committed (auto-generated if not provided)
-        time_committed = review_data.get('audit_time_committed')
-        if time_committed:
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_time_committed',
-                self._escape_xml(str(time_committed))
-            )
-        elif review_data.get('audit_system'):
-            # If audit is being recorded, set time_committed to now
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}audit_time_committed',
-                timezone.now().isoformat()
-            )
-
-        # =======================================================================
-        # Attestation fields
-        # =======================================================================
-        if review_data.get('attestation_view'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}attestation_view',
-                self._escape_xml(review_data['attestation_view'])
-            )
-
-        if review_data.get('attester_name'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}attester_name',
-                self._escape_xml(review_data['attester_name'])
-            )
-
-        if review_data.get('attestation_reason'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}attestation_reason',
-                self._escape_xml(review_data['attestation_reason'])
-            )
-
-        if review_data.get('attestation_proof'):
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}attestation_proof',
-                self._escape_xml(review_data['attestation_proof'])
-            )
-
-        # Handle is_pending (boolean)
-        is_pending = review_data.get('attestation_pending', False)
-        xml_content = xml_content.replace(
-            f'{self.PLACEHOLDER_PREFIX}attestation_pending',
-            'true' if is_pending else 'false'
-        )
-
-        # Handle attestation_time (auto-generated if not provided)
-        attestation_time = review_data.get('attestation_time')
-        if attestation_time:
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}attestation_time',
-                self._escape_xml(str(attestation_time))
-            )
-        elif review_data.get('attester_name'):
-            # If attestation is being recorded, set time to now
-            xml_content = xml_content.replace(
-                f'{self.PLACEHOLDER_PREFIX}attestation_time',
-                timezone.now().isoformat()
-            )
-
-        return xml_content
-
-    def _build_from_wizard_fallback(self, instance_id: str, wizard_data: Dict[str, Any]) -> str:
-        """
-        Fallback XML generation from wizard data when skeleton is not available.
-        """
-        setup_data = wizard_data.get('setup', {})
-        data_entry_data = wizard_data.get('data', {})
-
-        # Use the existing fallback mechanism
-        return self._build_from_form_fallback(
-            instance_id=instance_id,
-            form_data=data_entry_data,
-            metadata={}
-        )
+        for slot in [e for e in root if not callable(e.tag) and len(e)]:
+            children = {child.tag for child in slot}
+            if slot.tag.startswith('{'):
+                unfilled = 'timestamp' in children or {'start', 'end'} <= children  # an audit, a participation
+            else:
+                unfilled = slot.tag == 'attestation' or any(
+                    e.text in (self.PLACEHOLDER_PREFIX, self.OPT_PLACEHOLDER_PREFIX) for e in slot.iter())
+            if unfilled:
+                root.remove(slot)
 
     # Legacy method for compatibility
     def build(self, instance):

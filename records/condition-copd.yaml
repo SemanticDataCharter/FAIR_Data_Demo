@@ -1,8 +1,8 @@
 key: condition-copd
 label: 'Condition: COPD'
 type: XdToken
-description: 'Whether the person has copd (COPD, SNOMED CT 13645005), on the basis the record states in its Condition Indicator Basis: told by
-  a health professional, or found in claims. Carried by NHANES MCQ160O, BRFSS CHCCOPD3, CMS SP_COPD.'
+description: Whether the person has COPD (SNOMED CT 13645005), on the basis the record states in its Condition Indicator Basis. Emphysema and
+  chronic bronchitis are asked apart (MCQ160G, MCQ160K). Carried by NHANES MCQ160O.
 source:
   name: FAIR Data Demo
 links:
@@ -14,3 +14,4 @@ enumeration:
   definition: https://loinc.org/LA33-6/
 - value: 'No'
   definition: https://loinc.org/LA32-8/
+supersedes: wfjyxu8bnw2aggwtnhl805i8

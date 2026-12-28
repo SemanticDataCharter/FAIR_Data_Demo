@@ -1,7 +1,7 @@
 {
   "tiny_id": "condition-arthritis",
   "label": "Condition: Arthritis",
-  "description": "Whether the person has arthritis (Arthritis, SNOMED CT 3723001), on the basis the record states in its Condition Indicator Basis: told by a health professional, or found in claims. Carried by NHANES MCQ160A, BRFSS HAVARTH4, CMS SP_RA_OA.",
+  "description": "Whether the person has arthritis (SNOMED CT 3723001), on the basis the record states in its Condition Indicator Basis. Asked as arthritis; gout is asked apart (MCQ160N). Carried by NHANES MCQ160A.",
   "sdc_type": "XdToken",
   "excluded": false,
   "constraints": {
@@ -55,7 +55,7 @@
     }
   ],
   "identity_status": "none",
-  "supersedes_ct_id": null,
+  "supersedes_ct_id": "pz3hm1xw6934t1ypypmljvnw",
   "members": [],
   "flags": [],
   "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"

@@ -33,7 +33,7 @@
     }
   ],
   "identity_status": "exact",
-  "supersedes_ct_id": "mp7s7y891cu2qsvp2d1sztbb",
+  "supersedes_ct_id": null,
   "members": [
     "nhanes-respondent-sequence-number",
     "nhanes-survey-design",

@@ -1,0 +1,86 @@
+{
+  "tiny_id": "condition-arthritis-gout-lupus-or-fibromyalgia",
+  "label": "Condition: Arthritis, Gout, Lupus or Fibromyalgia",
+  "description": "Whether the person has arthritis, gout, lupus or fibromyalgia (SNOMED CT 3723001, 69896004, 90560007, 200936003, 203082005), on the basis the record states in its Condition Indicator Basis. Asked as some form of arthritis, rheumatoid arthritis, gout, lupus or fibromyalgia; the interviewer's list also counts tendonitis, bursitis, carpal tunnel syndrome and others. Carried by BRFSS HAVARTH4.",
+  "sdc_type": "XdToken",
+  "excluded": false,
+  "constraints": {
+    "enums": [
+      "Yes",
+      "No"
+    ],
+    "enum_descr": [
+      "Yes",
+      "No"
+    ],
+    "definitions": [
+      "https://loinc.org/LA33-6/",
+      "https://loinc.org/LA32-8/"
+    ]
+  },
+  "enumeration": [
+    {
+      "value": "Yes",
+      "definition": "https://loinc.org/LA33-6/"
+    },
+    {
+      "value": "No",
+      "definition": "https://loinc.org/LA32-8/"
+    }
+  ],
+  "links": [
+    {
+      "predicate": "dcterms:identifier",
+      "iri": "https://axius-sdc.com/library/fair/condition-arthritis-gout-lupus-or-fibromyalgia",
+      "basis": "mechanical",
+      "note": "library slot; stable across revisions"
+    },
+    {
+      "predicate": "dcterms:source",
+      "iri": "https://github.com/SemanticDataCharter/FAIR_Data_Demo",
+      "basis": "mechanical",
+      "note": "FAIR Data Demo"
+    },
+    {
+      "predicate": "dcterms:publisher",
+      "iri": "https://axius-sdc.com",
+      "basis": "mechanical",
+      "note": "Axius SDC, Inc."
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/3723001",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/69896004",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/90560007",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/200936003",
+      "basis": "concept",
+      "note": ""
+    },
+    {
+      "predicate": "dcterms:subject",
+      "iri": "http://snomed.info/id/203082005",
+      "basis": "concept",
+      "note": ""
+    }
+  ],
+  "identity_status": "none",
+  "supersedes_ct_id": null,
+  "members": [],
+  "flags": [],
+  "selection_reason": "FAIR Data Demo 4.2.0 models 2026-09"
+}

@@ -11,7 +11,7 @@ import time
 from cms_common import AGENCY, SUBJECT, sample_ids, usd
 from shared import Quantity, cms_date, import_dir, read_csv, record, write_record
 
-TITLE = "CMS Beneficiary 4.5.0"   # the 4.5.0 revision (CHANGELOG 4.5.0)
+TITLE = "CMS Beneficiary 4.6.1"   # the 4.6.1 revision (CHANGELOG 4.6.1)
 OUTPUT_DIR = import_dir("cms_beneficiary")
 
 SEX = {"1": "Male", "2": "Female"}
@@ -19,10 +19,10 @@ GENDER = {"1": "male", "2": "female"}
 RACE = {"1": "White", "2": "Black", "3": "Others", "5": "Hispanic"}
 RACE_CDE = {"1": "White", "2": "Black or African American", "5": "Hispanic, Latino, or Spanish"}   # Others has no CDE value
 YESNO = {"1": "Yes", "2": "No"}
-CONDITIONS = {   # CMS chronic conditions flag -> the shared indicator
-    "SP_ALZHDMTA": "Condition: Alzheimer's Disease or Related Disorder", "SP_CHF": "Condition: Congestive Heart Failure", "SP_CHRNKIDN": "Condition: Kidney Disease",
-    "SP_CNCR": "Condition: Cancer", "SP_COPD": "Condition: COPD", "SP_DEPRESSN": "Condition: Depression", "SP_DIABETES": "Condition: Diabetes",
-    "SP_ISCHMCHT": "Condition: Coronary Heart Disease", "SP_OSTEOPRS": "Condition: Osteoporosis", "SP_RA_OA": "Condition: Arthritis", "SP_STRKETIA": "Condition: Stroke",
+CONDITIONS = {   # CMS chronic conditions flag -> the indicator that covers what its codes count (build/author.py, CONDITIONS)
+    "SP_ALZHDMTA": "Condition: Alzheimer's Disease or Related Disorder", "SP_CHF": "Condition: Heart Failure", "SP_CHRNKIDN": "Condition: Chronic Kidney Disease",
+    "SP_CNCR": "Condition: Breast, Colorectal, Prostate or Lung Cancer", "SP_COPD": "Condition: COPD, Emphysema, Chronic Bronchitis or Bronchiectasis", "SP_DEPRESSN": "Condition: Depression or Bipolar Disorder", "SP_DIABETES": "Condition: Diabetes",
+    "SP_ISCHMCHT": "Condition: Ischemic Heart Disease", "SP_OSTEOPRS": "Condition: Osteoporosis", "SP_RA_OA": "Condition: Rheumatoid Arthritis or Osteoarthritis", "SP_STRKETIA": "Condition: Stroke or Transient Ischemic Attack",
 }
 ANNUAL = {
     "MEDREIMB_IP": "Inpatient Annual Medicare Reimbursement", "BENRES_IP": "Inpatient Annual Beneficiary Responsibility", "PPPYMT_IP": "Inpatient Annual Primary Payer Reimbursement",

@@ -2,6 +2,14 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
+## 4.6.2 (2026-12-28)
+
+**The first `make demo` builds its image once.** The web server and the task worker share one image, and Docker Compose
+built it for both at the same time. On recent Docker versions the second build could stop with `image already exists`.
+`make up` now builds the image before the stack starts. If 4.6.1 stopped there, running `make demo` again also works.
+
+The models, the records and the applications are those of 4.6.1.
+
 ## 4.6.1 (2026-12-28)
 
 There is no 4.6.0 of the demo: its models were published as 4.6.0 and revised as 4.6.1 before a release was made.

@@ -2,7 +2,18 @@
 
 All notable changes to the FAIR Data Demo. Version numbers follow the SDC4 release line the models are published on.
 
-## 4.6.0 (prepared, not released)
+## 4.6.1 (prepared, not released)
+
+There is no 4.6.0 of the demo: its models were published as 4.6.0 and revised as 4.6.1 before a release was made.
+`models-4.6.0.json` and `models-4.6.1.json` record both steps.
+
+**Every number limit is in the schema.** SDCStudio 4.37.17 writes every limit a component states into the published schema:
+total and fraction digits, exclusive bounds and bounds of zero. Six of the seven models are revised for it; NHANES
+Medication already carried all of its limits and stays at 4.6.0.
+
+- **The survey weights allow the digits the agencies publish:** _LLCPWT, WTINT2YR and WTMEC2YR are 18 digits with 16
+  decimals; they stated 12 and 4.
+- **The FHIR body measures and temperature, and BMI, allow the decimals the records carry.**
 
 **One condition indicator per definition.** Studies shared a condition component wherever the name matched, though the
 questions and code lists behind it differ. BRFSS asks about COPD, emphysema or chronic bronchitis in one question; NHANES
@@ -19,8 +30,7 @@ asks about each apart; CMS's flag adds bronchiectasis. An indicator is now share
 - The basis says that a claims flag is about one year and a survey answer about a lifetime.
 - A test holds each generator to the definitions in `build/author.py`.
 
-The generators name components that are published with this release; until then they do not run against the 4.5.0 models.
-The component ids in query 4 and the counts in the guides are taken from the published models at release.
+The generators, the queries and the entity graph name the published components.
 
 ## 4.5.1 (2026-12-24)
 

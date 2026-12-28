@@ -1,0 +1,54 @@
+{
+ "audit": "xsv7c5o5zbrcm0ds8sh9j4o3",
+ "models": {
+  "BRFSS Respondent 4.6.1": {
+   "ct_id": "nbj8jjou284fnttropldxlxx",
+   "was_revision_of": "hutkp0naj21odlwfviv4zo9z",
+   "app": "brfss_respondent",
+   "study": "BRFSS",
+   "revised_for": "4.6.1: every number limit a component states is in the schema (SDCStudio 4.37.17)"
+  },
+  "CMS Beneficiary 4.6.1": {
+   "ct_id": "rh01ba3d43fede9233iq3p56",
+   "was_revision_of": "qrdmr7j6g9n1mo3rktturtvb",
+   "app": "cms_beneficiary",
+   "study": "CMS",
+   "revised_for": "4.6.1: every number limit a component states is in the schema (SDCStudio 4.37.17)"
+  },
+  "CMS Inpatient Claim 4.6.1": {
+   "ct_id": "yqkg9o23dby293pycivymr1t",
+   "was_revision_of": "ewips32i1pi9svc1uqklel21",
+   "app": "cms_inpatient_claim",
+   "study": "CMS",
+   "revised_for": "4.6.1: every number limit a component states is in the schema (SDCStudio 4.37.17)"
+  },
+  "CMS Outpatient Claim 4.6.1": {
+   "ct_id": "wqw5x9fxarsbwo0ahjnun8dm",
+   "was_revision_of": "gd1rti59u4x0suuwcdvokm2y",
+   "app": "cms_outpatient_claim",
+   "study": "CMS",
+   "revised_for": "4.6.1: every number limit a component states is in the schema (SDCStudio 4.37.17)"
+  },
+  "CMS Prescription Drug Event 4.6.1": {
+   "ct_id": "wb5zqa6g9ishu3v9ggoskqf1",
+   "was_revision_of": "sp22kdgwybaumovmrbpw50tl",
+   "app": "cms_prescription_drug_event",
+   "study": "CMS",
+   "revised_for": "4.6.1: every number limit a component states is in the schema (SDCStudio 4.37.17)"
+  },
+  "NHANES Medication 4.6.0": {
+   "ct_id": "tndwtr3a7jjpqts8sfelkqac",
+   "was_revision_of": "d2gn54secwgfuc02zjecjags",
+   "app": "nhanes_medication",
+   "study": "NHANES",
+   "revised_for": "4.6.0: one condition indicator per definition, and every component the current publisher writes differently (SDCStudio 4.37.15)"
+  },
+  "NHANES Participant 4.6.1": {
+   "ct_id": "eu6yusgq2pgxgrjtyyfxb148",
+   "was_revision_of": "gmlhgjf08z4xitgftov7h4zb",
+   "app": "nhanes_participant",
+   "study": "NHANES",
+   "revised_for": "4.6.1: every number limit a component states is in the schema (SDCStudio 4.37.17)"
+  }
+ }
+}

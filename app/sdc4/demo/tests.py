@@ -47,14 +47,14 @@ PART = f'{SDC4}i-nhanesp0000000000000001'
 MED = f'{SDC4}i-nhanesm0000000000000001'
 RESP = f'{SDC4}i-brfss000000000000000001'
 BENE = f'{SDC4}i-cmsbene00000000000000001'
-DM_PART = f'{SDC4}dm-gmlhgjf08z4xitgftov7h4zb'
+DM_PART = f'{SDC4}dm-eu6yusgq2pgxgrjtyyfxb148'
 DM_MED = f'{SDC4}dm-tndwtr3a7jjpqts8sfelkqac'
-DM_RESP = f'{SDC4}dm-hutkp0naj21odlwfviv4zo9z'
-DM_BENE = f'{SDC4}dm-qrdmr7j6g9n1mo3rktturtvb'
+DM_RESP = f'{SDC4}dm-nbj8jjou284fnttropldxlxx'
+DM_BENE = f'{SDC4}dm-rh01ba3d43fede9233iq3p56'
 SEQN = f'{SDC4}mc-f0rsytc7qo3amp4fg4mkiv09'
 SMOKING = f'{SDC4}mc-ux0ja75r42wwxr0zaa7f821t'
 DIABETES = f'{SDC4}mc-hnagitqufjif3d7lge2b3vuf'
-SYSTOLIC = f'{SDC4}mc-uizk8qqqjc3awwrk8okk5kuf'
+SYSTOLIC = f'{SDC4}mc-fpt3z9us817us78ksr84zz91'
 
 
 def client():
@@ -87,7 +87,7 @@ class EntityGraphTests(SimpleTestCase):
         self.assertEqual(set(by), {PART, MED, RESP, BENE})
         self.assertEqual(by[PART]['title'], '93705')
         self.assertEqual(by[MED]['title'], 'ATORVASTATIN')   # the drug name names the record, the SEQN is the fallback
-        self.assertEqual(by[PART]['console_url'], '/console/instance/gmlhgjf08z4xitgftov7h4zb/i-nhanesp0000000000000001/')
+        self.assertEqual(by[PART]['console_url'], '/console/instance/eu6yusgq2pgxgrjtyyfxb148/i-nhanesp0000000000000001/')
         self.assertEqual(by[MED]['status'], 'invalid')
         self.assertEqual(by[BENE]['workbench_url'],
                          'http://wb.example:7200/graphs-visualizations?uri=' + BENE.replace(':', '%3A').replace('/', '%2F'))

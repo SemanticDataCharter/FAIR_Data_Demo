@@ -15,8 +15,8 @@ import time
 from schema import Schema
 from shared import ASKR, ASKU, EV, Quantity, read_csv, code, number, qty, record, write_record, import_dir, model_ct, DEMO_SCALE
 
-PARTICIPANT = "NHANES Participant 4.6.0"   # the 4.6.0 revision (CHANGELOG 4.6.0)
-MEDICATION = "NHANES Medication 4.6.0"   # the 4.6.0 revision (CHANGELOG 4.6.0)
+PARTICIPANT = "NHANES Participant 4.6.1"   # the 4.6.1 revision (CHANGELOG 4.6.1)
+MEDICATION = "NHANES Medication 4.6.0"   # unchanged by 4.6.1
 AGENCY = "National Center for Health Statistics, Centers for Disease Control and Prevention"
 DROPPED = collections.Counter()   # (variable, null flavor) -> refused / don't-know answers carried as Exceptional Values
 

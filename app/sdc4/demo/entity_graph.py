@@ -60,9 +60,9 @@ SHARED_COMPONENTS: Dict[str, str] = {
     'atui5jlnlhe66zl6stvma68u': 'Race/Ethnicity Self-Identification',
     'wntfb7n5q8d2p2hqaq13zqcn': 'Administrative Gender',
     'yvnug8v3613r2vpy69ql7xik': 'Age',
-    'uizk8qqqjc3awwrk8okk5kuf': 'Systolic Blood Pressure',
-    'atz2jr718f845isodgq7pqpb': 'Diastolic Blood Pressure',
-    'vaao3b5d5xdrmsxlm61p35f8': 'Heart Rate',
+    'fpt3z9us817us78ksr84zz91': 'Systolic Blood Pressure',
+    'dq4elb15e4g66gmqauua4cgm': 'Diastolic Blood Pressure',
+    'jo50bph2rmq6y8yp4kub4as5': 'Heart Rate',
     'a3mm93hv6zc05vxxi19r3nvz': 'Marital Status',
     'swb66s0z5o4wdtzp9dyt3lss': 'Current Educational Attainment',
     'zzfz87h2h6dsgngg8pmiewk7': 'Veteran Status',
@@ -75,13 +75,13 @@ PARTY_REF_PREFIX = 'urn:fair-data-demo:party:'   # no record carries a party ref
 #: Which components name a record on screen, per data model. First present wins,
 #: several are joined with a space (given name + surname).
 TITLE_LABELS: Dict[str, List[List[str]]] = {
-    'gmlhgjf08z4xitgftov7h4zb': [['Respondent Sequence Number (SEQN)']],                       # NHANES Participant
+    'eu6yusgq2pgxgrjtyyfxb148': [['Respondent Sequence Number (SEQN)']],                       # NHANES Participant
     'tndwtr3a7jjpqts8sfelkqac': [['Generic Drug Name (RXDDRUG)'], ['Respondent Sequence Number (SEQN)']],   # NHANES Medication
-    'hutkp0naj21odlwfviv4zo9z': [['Annual Sequence Number (SEQNO)']],                          # BRFSS Respondent
-    'qrdmr7j6g9n1mo3rktturtvb': [['Beneficiary Code (DESYNPUF_ID)']],                          # CMS Beneficiary
-    'ewips32i1pi9svc1uqklel21': [['Claim ID (CLM_ID)']],                                       # CMS Inpatient Claim
-    'gd1rti59u4x0suuwcdvokm2y': [['Claim ID (CLM_ID)']],                                       # CMS Outpatient Claim
-    'sp22kdgwybaumovmrbpw50tl': [['Prescription Drug Event ID (PDE_ID)']],                     # CMS Prescription Drug Event
+    'nbj8jjou284fnttropldxlxx': [['Annual Sequence Number (SEQNO)']],                          # BRFSS Respondent
+    'rh01ba3d43fede9233iq3p56': [['Beneficiary Code (DESYNPUF_ID)']],                          # CMS Beneficiary
+    'yqkg9o23dby293pycivymr1t': [['Claim ID (CLM_ID)']],                                       # CMS Inpatient Claim
+    'wqw5x9fxarsbwo0ahjnun8dm': [['Claim ID (CLM_ID)']],                                       # CMS Outpatient Claim
+    'wb5zqa6g9ishu3v9ggoskqf1': [['Prescription Drug Event ID (PDE_ID)']],                     # CMS Prescription Drug Event
 }
 
 MAX_RECORDS = 150

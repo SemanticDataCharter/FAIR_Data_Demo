@@ -8,7 +8,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dc:   <http://purl.org/dc/elements/1.1/>
 SELECT ?study ?component_label (COUNT(DISTINCT ?inst) AS ?records) (MIN(xsd:decimal(?v)) AS ?lowest) (AVG(xsd:decimal(?v)) AS ?mean) (MAX(xsd:decimal(?v)) AS ?highest) (SAMPLE(?inst) AS ?inst_2)
 WHERE {
-  VALUES ?mc { sdc4:mc-uizk8qqqjc3awwrk8okk5kuf sdc4:mc-atz2jr718f845isodgq7pqpb sdc4:mc-vaao3b5d5xdrmsxlm61p35f8 }
+  VALUES ?mc { sdc4:mc-fpt3z9us817us78ksr84zz91 sdc4:mc-dq4elb15e4g66gmqauua4cgm sdc4:mc-jo50bph2rmq6y8yp4kub4as5 }
   ?r rdf:reifies <<?mc ?vp ?v>> ; sdc4:inInstance ?inst ; sdc4:inDataModel ?dm ; rdfs:label ?component_label .
   ?dm dc:title ?study . FILTER(CONTAINS(?study, " "))
   FILTER(isLiteral(?v) && REGEX(STR(?v), "^[0-9.]+$"))

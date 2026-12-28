@@ -10,6 +10,6 @@ links:
   basis: standard
 constraints:
   units: units-sample-weight
-  total_digits: 12
-  fraction_digits: 4
+  total_digits: 18
+  fraction_digits: 16
   min_inclusive: 0

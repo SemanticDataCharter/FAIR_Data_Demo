@@ -7,7 +7,7 @@
 
 **Three federal health studies, one component library, and a cross-study question that is a join on the component.**
 
-![The FAIR Data Demo dashboard, captured before 4.3.0 at 84,352 records: seven study models, one knowledge graph](docs/images/dashboard.png)
+![The FAIR Data Demo 4.6.1 dashboard: 84,486 records, seven study models, one knowledge graph](docs/images/dashboard.png)
 
 This is version 4.6.1 ([releases](https://github.com/SemanticDataCharter/FAIR_Data_Demo/releases)), the second build of the FAIR Data Demo and the first in which the studies actually share their components. It takes three real federal releases, the CDC's NHANES 2017-2018 and BRFSS 2022 surveys and the CMS DE-SynPUF Medicare claims sample, and models each as [SDC4](https://semanticdatacharter.com) data models composed from the published component libraries: the person, gender and money from the Default library, race, age, education, marital status and insurance from the NIH CDE library, blood pressure, vital signs, laboratory results, encounters, coverage and medication orders from the FHIR library, provenance and audit from the ProvGov library, each named by its identifier slot. What no library holds is authored once in this project with LOINC and SNOMED CT links: smoking status, general health, veteran status, and thirty-three chronic-condition indicators linked to SNOMED CT. Studies that ask the same thing compose the same component. Where the question or the code list differs, each has its own, and the SNOMED CT subject still relates them. What one study alone needs stays that study's, coded as it was recorded: ICD-9-CM, HCPCS and NDC for the 2008-2010 claims, the survey identifiers, weights, strata and the agencies' own codes beside every harmonized value.
 

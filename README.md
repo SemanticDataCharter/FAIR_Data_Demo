@@ -7,7 +7,7 @@
 
 **Three federal health studies, one component library, and a cross-study question that is a join on the component.**
 
-![The FAIR Data Demo dashboard, captured before 4.3.0 at 84,352 records: seven study models, one knowledge graph](docs/images/dashboard.png)
+![The FAIR Data Demo 4.6.1 dashboard: 84,486 records, seven study models, one knowledge graph](docs/images/dashboard.png)
 
 This is version 4.6.1 ([releases](https://github.com/SemanticDataCharter/FAIR_Data_Demo/releases)), the second build of the FAIR Data Demo and the first in which the studies actually share their components. It takes three real federal releases, the CDC's NHANES 2017-2018 and BRFSS 2022 surveys and the CMS DE-SynPUF Medicare claims sample, and models each as [SDC4](https://semanticdatacharter.com) data models composed from the published component libraries: the person, gender and money from the Default library, race, age, education, marital status and insurance from the NIH CDE library, blood pressure, vital signs, laboratory results, encounters, coverage and medication orders from the FHIR library, provenance and audit from the ProvGov library, each named by its identifier slot. What no library holds is authored once in this project with LOINC and SNOMED CT links: smoking status, general health, veteran status, and thirty-three chronic-condition indicators linked to SNOMED CT. Studies that ask the same thing compose the same component. Where the question or the code list differs, each has its own, and the SNOMED CT subject still relates them. What one study alone needs stays that study's, coded as it was recorded: ICD-9-CM, HCPCS and NDC for the 2008-2010 claims, the survey identifiers, weights, strata and the agencies' own codes beside every harmonized value.
 
@@ -52,9 +52,9 @@ The generators are seeded, so every run on every machine produces the same recor
 | Records loaded | **84,486** |
 | Named graphs in GraphDB | **84,486** (one per record, no drift; the loader prints the count per model, and a `COUNT(DISTINCT ?g)` over `GRAPH ?g` in the explorer confirms it) |
 | Models | **7** |
-| Refused | **0** |
+| Stating an absence | **3,118** (NHANES and BRFSS answers that were refused, unknown or not named) |
 
-None refused is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,824 Exceptional Values (BRFSS Respondent 1,659 records and 3,180 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,774, ASKR 1,953, UNK 97). The console lists some of them under "Records the platform refused" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
+Every record is valid, and that is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,824 Exceptional Values (BRFSS Respondent 1,659 records and 3,180 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,774, ASKR 1,953, UNK 97). The console lists some of them under "Records that state an absence" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
 
 ### Choose your dataset
 

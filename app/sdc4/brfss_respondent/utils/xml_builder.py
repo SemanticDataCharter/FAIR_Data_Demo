@@ -76,7 +76,7 @@ class XMLBuilder:
     OPTIONAL_ELEMENTS = {
         'act', 'vtb', 'vte', 'tr', 'modified', 'latitude', 'longitude',
         'normal-status', 'magnitude-status', 'accuracy_margin', 'precision_digits',
-        'xdstring-language'
+        'xdstring-language', 'xdtoken-language'
     }
 
     # Container elements that should be removed if they're empty or only have comments/placeholders

@@ -18,7 +18,7 @@ help:
 	@echo "FAIR Data Demo quickstart:"
 	@echo "  make demo        Start the stack + generate + load the seeded samples: all of NHANES,"
 	@echo "                   5,000 BRFSS respondents, 1,000 CMS beneficiaries with all their claims"
-	@echo "                   (84,486 records; about 107 minutes to load). The default."
+	@echo "                   (84,486 records; about 125 minutes to load). The default."
 	@echo "  make demo-full   Same, but every row of every source file (about 7 million records;"
 	@echo "                   days to load at the measured rate)."
 	@echo "  make up          Start the stack only."

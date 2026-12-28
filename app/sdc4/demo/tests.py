@@ -5,10 +5,18 @@ These tests feed the builder canned triple-store answers and check the shape
 it hands the page.
 """
 import html
+import importlib
 import re
+from importlib.metadata import requires, version
 
 from django.conf import settings
+from django.shortcuts import resolve_url
 from django.test import SimpleTestCase, override_settings
+from django.urls import resolve
+from packaging.requirements import Requirement
+
+from console.question import conditions_query
+from sdc4_shared.utils.dm_components import reifier_iri
 
 from . import entity_graph as eg
 from .sparql_loader import QUERY_CATALOG, load_query
@@ -202,3 +210,40 @@ class ModelFilesTests(SimpleTestCase):
             for name, iri in re.findall(r'^@prefix (\S*:) <([^>]+)> \.', ttl, re.M):     # prov:Plan is <http://www.w3.org/ns/prov#Plan>
                 ttl = re.sub(rf'(?<=\s){re.escape(name)}([\w-]+)', lambda m, iri=iri: f'<{iri}{m.group(1)}>', ttl)
             self.assertEqual([o for _, o in links if f'<{o}>' not in ttl], [], f'{stem}.ttl')
+
+
+class DataEntryTests(SimpleTestCase):
+    """What a data-entry form needs before it can store a record."""
+    APPS = ('brfss_respondent', 'cms_beneficiary', 'cms_inpatient_claim', 'cms_outpatient_claim',
+            'cms_prescription_drug_event', 'nhanes_medication', 'nhanes_participant')
+
+    def test_an_answer_chosen_from_a_list_can_be_written(self):
+        for app in self.APPS:
+            builder = importlib.import_module(f'{app}.utils.xml_builder').XMLBuilder
+            config = importlib.import_module(f'{app}.utils.wizard_config')
+            ct = next(ct for ct, m in config.FIELD_METADATA.items() if m['type'] == 'XdToken')
+            xml = builder(dm_ct_id=config.COMPONENT_TREE['ct_id'], field_metadata=config.FIELD_METADATA).build_from_wizard(
+                'i-test', {'setup': {}, 'data': {ct: 'x'}})
+            self.assertIn('<xdtoken-value>x</xdtoken-value>', xml, app)
+
+    def test_the_largest_form_is_under_the_field_limit(self):
+        self.assertGreaterEqual(settings.DATA_UPLOAD_MAX_NUMBER_FIELDS, 5000)
+
+    def test_the_sign_in_page_exists(self):
+        self.assertTrue(resolve(resolve_url(settings.LOGIN_URL)))
+
+    def test_the_task_queue_accepts_the_redis_client(self):
+        wanted = [Requirement(r) for r in requires('kombu') if r.startswith('redis')]
+        self.assertTrue(wanted)
+        for r in wanted:
+            self.assertIn(version('redis'), r.specifier)
+
+
+class ReifierTests(SimpleTestCase):
+    def test_a_record_that_states_an_absence_has_the_same_address(self):
+        for prefix in ('i-', 'i-ev-'):
+            self.assertEqual(reifier_iri('c' * 24, f'{SDC4}{prefix}abc'), f'https://semanticdatacharter.com/ns/dm/v_{"c" * 24}_abc')
+
+    def test_no_query_builds_an_address_that_keeps_the_ev_prefix(self):
+        for text in [load_query(n) for n in QUERY_CATALOG] + [conditions_query()]:
+            self.assertNotIn('"/i-")', text)

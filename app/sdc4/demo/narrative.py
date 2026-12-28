@@ -40,9 +40,9 @@ BEATS = [
         'color': 'danger',
         'narrative': (
             'NHANES measured blood pressure at the examination center, three readings each as the FHIR '
-            'blood pressure cluster. BRFSS never measured it; it asked whether a professional ever said '
-            'it was high. Both models compose the same FHIR components, so the query joins on them and '
-            'the store shows which study has readings, with their ranges, and which has an indicator.'
+            'blood pressure cluster. BRFSS never measures it, and its 2022 questionnaire did not ask about '
+            'it. The query names the FHIR components, and the store shows which study has readings, with '
+            'their ranges, and which has none, instead of finding a substitute.'
         ),
         'query_label': 'Compare blood pressure',
     },

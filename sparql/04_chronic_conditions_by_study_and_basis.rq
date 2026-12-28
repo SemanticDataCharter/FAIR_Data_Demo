@@ -3,7 +3,8 @@
 # asthma, heart attack and stroke in NHANES and BRFSS) and a component of its own where the
 # questions or the code lists differ; the basis (a professional's diagnosis as the person reports
 # it, or a claims-based algorithm) is stated on each record. The 33 condition components are
-# named, and the basis reifier is reached by the IRI it has in each record.
+# named, and the basis reifier is reached by the IRI it has in each record: the component and the
+# record's identifier without its i- or i-ev- prefix (i-ev- marks a record that states an absence).
 PREFIX sdc4: <https://semanticdatacharter.com/ns/sdc4/>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -20,7 +21,7 @@ WHERE {
                sdc4:mc-rx1pumr4jf1x4xabyihnuc9i sdc4:mc-cgx6ghv2zmqcpht0scf1xosm sdc4:mc-y4o5ecn7gd9wnenvxeoag1yj sdc4:mc-ivviutshpddix6g2j1xzlnp8
                sdc4:mc-wfucvzw2gw87uwt84kmb36hw }
   ?r rdf:reifies <<?mc ?vp ?v>> ; sdc4:inInstance ?inst ; sdc4:inDataModel ?dm ; rdfs:label ?condition .
-  BIND(IRI(CONCAT("https://semanticdatacharter.com/ns/dm/v_wm8ai78bka9f163785u3pm28_", STRAFTER(STR(?inst), "/i-"))) AS ?b)
+  BIND(IRI(CONCAT("https://semanticdatacharter.com/ns/dm/v_wm8ai78bka9f163785u3pm28_", REPLACE(STR(?inst), "^.*/i-(ev-)?", ""))) AS ?b)
   ?b rdf:reifies <<sdc4:mc-wm8ai78bka9f163785u3pm28 ?vpb ?basis>> .
   ?dm dc:title ?study . FILTER(CONTAINS(?study, " "))
 }

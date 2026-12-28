@@ -19,8 +19,8 @@ requests==2.34.2  # Security: fix insecure temp file reuse
 markdown==3.10.3
 
 # Task Queue
-celery==5.6.2
-redis==5.2.1
+celery==5.7.0
+redis==6.4.0  # kombu 5.7 (installed by celery 5.7.0) refuses redis-py < 6.1 and declares redis>=6.4.0,<9 for its Redis transport
 
 # RDF/Semantic Web
 rdflib==7.6.0

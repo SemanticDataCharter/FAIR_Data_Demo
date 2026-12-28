@@ -32,6 +32,20 @@ asks about each apart; CMS's flag adds bronchiectasis. An indicator is now share
 
 The generators, the queries and the entity graph name the published components.
 
+**The seven applications are generated again** by SDCStudio 4.37.17 from the published models.
+
+**Fixes:**
+
+- **Query 4, the console's conditions question and the entity graph left out records that state an absence.** Their
+  identifiers start `i-ev-`, and the address built from them kept the `ev-`. In 4.6.1's records that was 1,659 BRFSS and
+  608 NHANES participants. Every such record is counted and drawn now.
+- **Saving a record from a data-entry form failed.** The image installed a redis client older than its task queue accepts.
+  redis is 6.4.0 and celery 5.7.0.
+- **A form with an answer chosen from a list could not be saved,** and the BRFSS and NHANES Participant forms sent more
+  values than Django accepts by default. Both save; all seven forms were filled and saved.
+- **The sign-in the person-level applications ask for led to a page that does not exist.** It is the admin's sign-in page.
+- The walk-through said BRFSS asked about high blood pressure. The 2022 questionnaire did not.
+
 ## 4.5.1 (2026-12-24)
 
 **The graph files carry the models' concept links.** SDCStudio up to 4.37.3 left the SKOS links out of a model's `.ttl`,

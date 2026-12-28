@@ -68,7 +68,7 @@ SELECT ?condition ?study ?basis (COUNT(DISTINCT ?i) AS ?records) (SUM(IF(?v = "Y
 WHERE {
   VALUES ?mc { %s }
   ?f rdf:reifies <<?mc ?vp ?v>> ; sdc4:inInstance ?i ; sdc4:inDataModel ?dm ; rdfs:label ?condition .
-  BIND(IRI(CONCAT("%s%s_", STRAFTER(STR(?i), "/i-"))) AS ?b)
+  BIND(IRI(CONCAT("%s%s_", REPLACE(STR(?i), "^.*/i-(ev-)?", ""))) AS ?b)
   ?b rdf:reifies <<sdc4:mc-%s ?vpb ?basis>> .
   ?dm dc:title ?study . FILTER(CONTAINS(?study, " "))
 }

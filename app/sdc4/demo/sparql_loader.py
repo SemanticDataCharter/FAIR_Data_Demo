@@ -31,7 +31,7 @@ QUERY_CATALOG = {
     4: {
         'file': '04_chronic_conditions_by_study_and_basis.rq',
         'title': 'Chronic Conditions by Study and Basis',
-        'description': 'Twenty-one condition indicators, each one component, by study and by the basis the study established it on.',
+        'description': 'Every condition indicator, one component per definition, by study and by the basis the study established it on.',
         'domains': ['NHANES', 'BRFSS', 'CMS'],
     },
     5: {

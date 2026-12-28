@@ -15,6 +15,10 @@ Medication already carried all of its limits and stays at 4.6.0.
   decimals; they stated 12 and 4.
 - **The FHIR body measures and temperature, and BMI, allow the decimals the records carry.**
 
+**The console says what a stated absence is.** Its front page listed records that carry an Exceptional Value under
+"Records the platform refused" and called them invalid. They are valid, and the page now counts and explains them as
+records that state an absence.
+
 **One condition indicator per definition.** Studies shared a condition component wherever the name matched, though the
 questions and code lists behind it differ. BRFSS asks about COPD, emphysema or chronic bronchitis in one question; NHANES
 asks about each apart; CMS's flag adds bronchiectasis. An indicator is now shared only where the sources ask the same thing.

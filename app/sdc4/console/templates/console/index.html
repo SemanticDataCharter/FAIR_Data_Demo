@@ -13,7 +13,8 @@
   <div class="counts">
     <div><span class="v">{{ total_records }}</span><span class="k">records</span></div>
     <div><span class="v">{{ domains|length }}</span><span class="k">models</span></div>
-    <div><span class="v">{{ total_invalid }}</span><span class="k">refused</span></div>
+    <div><span class="v">{{ total_stated }}</span><span class="k">stating an absence</span></div>
+    {% if total_invalid %}<div><span class="v">{{ total_invalid }}</span><span class="k">invalid</span></div>{% endif %}
   </div>
 </div>
 
@@ -22,14 +23,14 @@
     <header><span class="t">Models</span></header>
     <table>
       <thead>
-        <tr><th>Model</th><th class="num">Records</th><th class="num">Refused</th><th></th></tr>
+        <tr><th>Model</th><th class="num">Records</th><th class="num">Stating an absence</th><th></th></tr>
       </thead>
       <tbody>
         {% for d in domains %}
           <tr>
             <td>{{ d.label }}<span class="brn">{{ d.ct_id }}</span></td>
             <td class="num">{{ d.count }}</td>
-            <td class="num">{% if d.invalid %}{{ d.invalid }}{% else %}&mdash;{% endif %}</td>
+            <td class="num">{% if d.stated %}{{ d.stated }}{% else %}&mdash;{% endif %}</td>
             <td>
               {% if d.latest %}
                 <a class="why" href="{% url 'console:instance' d.ct_id d.latest %}?pane=table">open a record &rsaquo;</a>
@@ -47,27 +48,26 @@
 
   <aside>
     <section class="card">
-      <header><span class="t">Records the platform refused</span></header>
-      {% if refused %}
+      <header><span class="t">Records that state an absence</span></header>
+      {% if stated %}
         <div class="rel">
-          {% for r in refused %}
+          {% for r in stated %}
             <a href="{% url 'console:instance' r.ct_id r.instance_id %}?pane=table">
               <span>
                 {{ r.label }}<br>
                 <span class="meta">{% for a in r.absences %}{{ a }}{% if not forloop.last %}, {% endif %}{% endfor %}</span>
               </span>
-              <span class="meta">{{ r.status }}</span>
+              <span class="meta">{% if r.status == 'invalid' %}invalid{% else %}passed{% endif %}</span>
             </a>
           {% endfor %}
         </div>
         <div class="note">
-          These instances are <b>invalid, and that is the point</b>. A required value is missing, so
-          the record does not validate. Rather than substituting a stand-in value, it carries an
-          Exceptional Value naming the reason, so the failure explains itself instead of hiding as a
-          zero or a date in 1900.
+          In each of these records <b>a value is missing, and the record says why</b>. Rather than a
+          stand-in value, the field carries an Exceptional Value naming the reason. The model allows
+          that, so the record passes, and the gap cannot be mistaken for a zero or a date in 1900.
         </div>
       {% else %}
-        <div class="note">No refused records in this dataset.</div>
+        <div class="note">No record in this dataset states an absence.</div>
       {% endif %}
     </section>
   </aside>

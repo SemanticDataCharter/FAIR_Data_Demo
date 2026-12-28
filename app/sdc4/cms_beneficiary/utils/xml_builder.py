@@ -539,8 +539,8 @@ class XMLBuilder:
             if tag_name in self.REQUIRED_ELEMENTS_DEFAULTS:
                 # Replace with default value
                 element.text = self.REQUIRED_ELEMENTS_DEFAULTS[tag_name]()
-            elif tag_name in self.OPTIONAL_ELEMENTS:
-                # Mark for removal only if it's explicitly in the optional elements list
+            elif element.text == self.OPT_PLACEHOLDER_PREFIX or tag_name in self.OPTIONAL_ELEMENTS:
+                # The template marks what the schema makes optional: left unfilled, it is not part of the record
                 to_remove.append(element)
                 return  # Don't recurse into elements we're removing
 

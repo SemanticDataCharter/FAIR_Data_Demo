@@ -52,9 +52,9 @@ The generators are seeded, so every run on every machine produces the same recor
 | Records loaded | **84,486** |
 | Named graphs in GraphDB | **84,486** (one per record, no drift; the loader prints the count per model, and a `COUNT(DISTINCT ?g)` over `GRAPH ?g` in the explorer confirms it) |
 | Models | **7** |
-| Refused | **0** |
+| Stating an absence | **3,118** (NHANES and BRFSS answers that were refused, unknown or not named) |
 
-None refused is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,824 Exceptional Values (BRFSS Respondent 1,659 records and 3,180 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,774, ASKR 1,953, UNK 97). The console lists some of them under "Records the platform refused" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
+Every record is valid, and that is not the same as nothing missing. A survey row can lack any answer: NHANES codes a refusal as 7 and a don't-know as 9, BRFSS as 7 and 9 or 77 and 99. Since 4.3.0 the record carries that absence as an ISO 21090 Exceptional Value in place of the answer (`ASKR` for a refusal, `ASKU` for a don't-know, `UNK` for a medicine whose name is unknown), so no 7 is ever averaged as if it were an answer, and the record still validates. In the `make demo` set, 3,118 records carry 4,824 Exceptional Values (BRFSS Respondent 1,659 records and 3,180 values, NHANES Medication 851 and 956, NHANES Participant 608 and 688; ASKU 2,774, ASKR 1,953, UNK 97). The console lists some of them under "Records that state an absence" with the reason each one states, and the counts are printed when the dataset is generated (`make generate`).
 
 ### Choose your dataset
 
